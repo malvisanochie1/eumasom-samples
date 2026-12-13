@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /eumasom-samples/d/
+Disallow: /eumasom-samples/designs/
