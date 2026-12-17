@@ -28,10 +28,10 @@
         <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=e8881b49a7" />
         
         <link rel="stylesheet" href="/eumasom-samples/assets/glam.css?v=19c1f27af4" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=3361fd2c35" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=9da3d3bba6" />
         
         <script src="/eumasom-samples/assets/demo.js?v=377b5063d3" defer></script>
-        <script src="/eumasom-samples/assets/shop.js?v=37d55788cb" defer></script>
+        <script src="/eumasom-samples/assets/shop.js?v=2bb70184aa" defer></script>
       </head>
       <body>
         <div class="sample-bar">
@@ -56,7 +56,9 @@
         </div>
       </div>
       <nav class="glam-nav" aria-label="Sections">
-        <a href="#products">Shop</a>
+        <a  href="#all-products" data-catalog-open
+    >All products</a
+  >
         <a href="#arrivals">New arrivals</a>
         <a href="#ask">Ask us</a>
         <a href="#pay">Payment</a>
@@ -585,6 +587,9 @@
     </button>
   </div>
         </div>
+        <p class="glam-all" data-reveal><a class="glam-button" href="#all-products" data-catalog-open
+    >See all products</a
+  ></p>
       </section>
 
       <section class="glam-split glam-arrivals" id="arrivals" aria-labelledby="arrivals-title">
@@ -1513,7 +1518,9 @@
       <div class="glam-footer-cols">
         <div>
           <h3>Shop</h3>
-          <a href="#products">All products</a><a href="#arrivals">New arrivals</a>
+          <a  href="#all-products" data-catalog-open
+    >All products</a
+  ><a href="#arrivals">New arrivals</a>
         </div>
         <div>
           <h3>Help</h3>
@@ -1547,7 +1554,9 @@
         <img src="" alt="" data-viewer-photo />
         <figcaption>
           <span><strong data-viewer-name></strong><em data-viewer-price></em></span>
-          <button class="glam-button" type="button" data-viewer-add>Add to bag</button>
+          <button class="glam-button viewer-add" type="button" data-viewer-add>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-viewer-add-label>Add to bag</span>
+  </button>
         </figcaption>
       </figure>
       <button
@@ -1560,7 +1569,461 @@
       </button>
     </dialog>
 
-    <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
+    <dialog
+    class="catalog"
+    id="all-products"
+    data-catalog
+    aria-labelledby="catalog-title"
+  >
+    <header class="catalog-bar">
+      <button class="catalog-back" type="button" data-catalog-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span>Back to shop</span>
+      </button>
+      <p class="catalog-shop">The Denimcity</p>
+      <button class="catalog-bag" type="button" data-cart-open aria-label="Bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <div class="catalog-body">
+      <div class="catalog-head">
+        <div>
+          <h2 id="catalog-title">All products</h2>
+          <p>16 pieces. Tap a photo to see it in full.</p>
+        </div>
+        <div class="catalog-sort" role="group" aria-label="Sort products">
+          <button type="button" data-catalog-sort="featured" aria-pressed="true">Featured</button>
+          <button type="button" data-catalog-sort="low" aria-pressed="false">Lowest price</button>
+          <button type="button" data-catalog-sort="high" aria-pressed="false">Highest price</button>
+        </div>
+      </div>
+
+      <ul class="catalog-grid" data-catalog-grid>
+        <li
+              data-order="0"
+              data-price="12500"
+              style="--i: 0"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="0"
+                  aria-label="See Blue top and denim shorts in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="0"
+                  aria-label="Add Blue top and denim shorts to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Blue top and denim shorts</h3>
+              <p>₦12,500</p>
+            </li><li
+              data-order="1"
+              data-price="35000"
+              style="--i: 1"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="1"
+                  aria-label="See Denim jumpsuit in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="1"
+                  aria-label="Add Denim jumpsuit to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Denim jumpsuit</h3>
+              <p>₦35,000</p>
+            </li><li
+              data-order="2"
+              data-price="34000"
+              style="--i: 2"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="2"
+                  aria-label="See Draw-string Maxi Denim pants in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="2"
+                  aria-label="Add Draw-string Maxi Denim pants to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Draw-string Maxi Denim pants</h3>
+              <p>₦34,000</p>
+            </li><li
+              data-order="3"
+              data-price="26000"
+              style="--i: 3"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="3"
+                  aria-label="See Wide leg denim pants in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="3"
+                  aria-label="Add Wide leg denim pants to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Wide leg denim pants</h3>
+              <p>₦26,000</p>
+            </li><li
+              data-order="4"
+              data-price="30000"
+              style="--i: 4"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="4"
+                  aria-label="See Grey denim pants in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="4"
+                  aria-label="Add Grey denim pants to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Grey denim pants</h3>
+              <p>₦30,000</p>
+            </li><li
+              data-order="5"
+              data-price="18000"
+              style="--i: 5"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="5"
+                  aria-label="See Denim pants in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="5"
+                  aria-label="Add Denim pants to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Denim pants</h3>
+              <p>₦18,000</p>
+            </li><li
+              data-order="6"
+              data-price="35000"
+              style="--i: 6"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="6"
+                  aria-label="See Wide leg jeans in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="6"
+                  aria-label="Add Wide leg jeans to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Wide leg jeans</h3>
+              <p>₦35,000</p>
+            </li><li
+              data-order="7"
+              data-price="24000"
+              style="--i: 7"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="7"
+                  aria-label="See Fitted flared jeans in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="7"
+                  aria-label="Add Fitted flared jeans to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Fitted flared jeans</h3>
+              <p>₦24,000</p>
+            </li><li
+              data-order="8"
+              data-price="34000"
+              style="--i: 8"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="8"
+                  aria-label="See Wide leg denim trousers in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="8"
+                  aria-label="Add Wide leg denim trousers to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Wide leg denim trousers</h3>
+              <p>₦34,000</p>
+            </li><li
+              data-order="9"
+              data-price="27000"
+              style="--i: 9"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="9"
+                  aria-label="See Flared jeans with eyelets in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="9"
+                  aria-label="Add Flared jeans with eyelets to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Flared jeans with eyelets</h3>
+              <p>₦27,000</p>
+            </li><li
+              data-order="10"
+              data-price="34000"
+              style="--i: 10"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="10"
+                  aria-label="See Wide leg blue jeans in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="10"
+                  aria-label="Add Wide leg blue jeans to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Wide leg blue jeans</h3>
+              <p>₦34,000</p>
+            </li><li
+              data-order="11"
+              data-price="15000"
+              style="--i: 11"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="11"
+                  aria-label="See Black wide leg jeans in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="11"
+                  aria-label="Add Black wide leg jeans to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Black wide leg jeans</h3>
+              <p>₦15,000*</p>
+            </li><li
+              data-order="12"
+              data-price="35000"
+              style="--i: 11"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="12"
+                  aria-label="See Barrel jeans in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="12"
+                  aria-label="Add Barrel jeans to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Barrel jeans</h3>
+              <p>₦35,000</p>
+            </li><li
+              data-order="13"
+              data-price="34000"
+              style="--i: 11"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="13"
+                  aria-label="See Statement embellished jeans in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="13"
+                  aria-label="Add Statement embellished jeans to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Statement embellished jeans</h3>
+              <p>₦34,000</p>
+            </li><li
+              data-order="14"
+              data-price="25000"
+              style="--i: 11"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="14"
+                  aria-label="See Denim shorts in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="14"
+                  aria-label="Add Denim shorts to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Denim shorts</h3>
+              <p>₦25,000</p>
+            </li><li
+              data-order="15"
+              data-price="34000"
+              style="--i: 11"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="15"
+                  aria-label="See Wide leg denim pants in full"
+                >
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="15"
+                  aria-label="Add Wide leg denim pants to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Wide leg denim pants</h3>
+              <p>₦34,000</p>
+            </li>
+      </ul>
+    </div>
+
+    <p class="catalog-toast" data-catalog-toast role="status" aria-live="polite">
+      <span data-catalog-toast-text>Added to your bag</span>
+      <button type="button" data-cart-open>View bag</button>
+    </p>
+  </dialog> <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
     <div class="shop-checkout-head">
       <h2 id="checkout-title" data-checkout-title>Your bag</h2>
       <button type="button" data-checkout-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
