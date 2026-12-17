@@ -24,12 +24,12 @@
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;display=swap" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=e8881b49a7" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=a439cc190f" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=d1d93c293d" />
         <link rel="stylesheet" href="/eumasom-samples/assets/bite.css?v=09ef248fea" />
         
         
-        <script src="/eumasom-samples/assets/demo.js?v=8a2b6f857f" defer></script>
+        <script src="/eumasom-samples/assets/demo.js?v=f0143de8c4" defer></script>
         <script src="/eumasom-samples/assets/shop.js?v=417d65a97e" defer></script>
       </head>
       <body>
@@ -101,7 +101,7 @@
         <section class="bt-about" id="about">
           <img class="bt-art bt-chef" src="/eumasom-samples/designs/bite/art/chef1.webp" alt="" loading="lazy" />
           <div class="bt-about-inner">
-            <div class="bt-polaroids">
+            <div class="bt-polaroids" data-lightbox>
               <img src="/eumasom-samples/designs/bite/reference/a1.jpg" alt="" loading="lazy" />
               <img src="/eumasom-samples/designs/bite/reference/a2.jpg" alt="" loading="lazy" />
             </div>
@@ -382,7 +382,7 @@
                   <p>Indulge in the perfect balance of crispy and cheesy with our Cheesy Crunch Wrap. Melted cheese meets fresh veggies and a touch of spice, all wrapped in a warm tortilla or served in a convenient box. Perfect for a quick bite or a satisfying meal!</p>
                   <p class="bt-strong">Ingredients: Crispy tortilla, melted cheese, fresh salad, signature sauce, and a side of golden fries.</p>
                 </div>
-                <div class="bt-dish-photos">
+                <div class="bt-dish-photos" data-lightbox>
                   <img src="/eumasom-samples/designs/bite/reference/m1.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/m2.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/m3.jpg" alt="" loading="lazy" />
                 </div>
               </div><div
@@ -398,7 +398,7 @@
                   <p>Golden, crackling and juicy inside: our crispy chicken is seasoned with a house blend of spices and fried to order, so every bite crunches.</p>
                   <p class="bt-strong">Ingredients: Crispy chicken, house spice blend, dipping sauce, and golden fries.</p>
                 </div>
-                <div class="bt-dish-photos">
+                <div class="bt-dish-photos" data-lightbox>
                   <img src="/eumasom-samples/designs/bite/reference/p2.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/s5.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/m3.jpg" alt="" loading="lazy" />
                 </div>
               </div><div
@@ -414,7 +414,7 @@
                   <p>The favourites that never go out of style, cooked the way they should be and served generously, for a meal that feels like home.</p>
                   <p class="bt-strong">Ingredients: Flame-grilled meat, fresh salad, warm bread, and our signature sauce.</p>
                 </div>
-                <div class="bt-dish-photos">
+                <div class="bt-dish-photos" data-lightbox>
                   <img src="/eumasom-samples/designs/bite/reference/p1.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/m1.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/s5.jpg" alt="" loading="lazy" />
                 </div>
               </div><div
@@ -430,7 +430,7 @@
                   <p>Fresh, colourful and full of flavour: crisp vegetables, grains and sauces brought together for a meal that is light but filling.</p>
                   <p class="bt-strong">Ingredients: Seasonal vegetables, sweetcorn, fresh herbs, and a zesty dressing.</p>
                 </div>
-                <div class="bt-dish-photos">
+                <div class="bt-dish-photos" data-lightbox>
                   <img src="/eumasom-samples/designs/bite/reference/m2.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/p3.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/m3.jpg" alt="" loading="lazy" />
                 </div>
               </div>
@@ -474,7 +474,7 @@
             <h2>Follow Us &amp; Stay Connected</h2>
             <p>Get the latest updates, special offers, and mouthwatering food photos!</p>
           </div>
-          <div class="bt-mosaic">
+          <div class="bt-mosaic" data-lightbox>
             <img src="/eumasom-samples/designs/bite/reference/s1.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/s2.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/s3.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/s4.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/s5.jpg" alt="" loading="lazy" />
           </div>
         </section>
@@ -522,7 +522,13 @@
                   <div class="bt-stores-bar" aria-hidden="true">
                     <span data-carousel-progress></span>
                   </div>
-                  <div class="bt-stores" data-carousel tabindex="0" aria-label="Our restaurants">
+                  <div
+                    class="bt-stores"
+                    data-carousel
+                    data-lightbox
+                    tabindex="0"
+                    aria-label="Our restaurants"
+                  >
                     <figure class="bt-store">
                           <img src="/eumasom-samples/designs/bite/reference/st1.jpg" alt="" loading="lazy" />
                           <figcaption>
