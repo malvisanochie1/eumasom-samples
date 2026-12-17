@@ -24,14 +24,14 @@
         <link rel="icon" href="/eumasom-samples/assets/favicon-32.png?v=99d11c6aa5" sizes="32x32" type="image/png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prata&amp;family=Jost:wght@400;500;600&amp;display=swap" />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&amp;family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&amp;display=swap" />
         <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=e8881b49a7" />
         <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=3361fd2c35" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/glow.css?v=77736c1607" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/glow.css?v=deb6f6a109" />
         
         
         <script src="/eumasom-samples/assets/demo.js?v=377b5063d3" defer></script>
-        <script src="/eumasom-samples/assets/shop.js?v=9b01d50259" defer></script>
+        <script src="/eumasom-samples/assets/shop.js?v=ca7878ba70" defer></script>
       </head>
       <body>
         <div class="sample-bar">
@@ -39,67 +39,69 @@
       Eumasom. Prices marked with * are examples.
     </div>
 
-    <p class="gw-announce">Card or transfer · Delivery nationwide</p>
+    <p class="gw-announce">Delivery nationwide · Pay by card or transfer</p>
 
     <header class="gw-header" data-header>
-      <div class="gw-header-row">
-        <span class="gw-header-side">Lagos</span>
+      <div class="gw-bar">
+        <span aria-hidden="true"></span>
         <a class="gw-logo" href="#top">The Denimcity</a>
         <button
-          class="gw-bag"
+          class="gw-cart"
           type="button"
           data-cart-open
           data-testid="cart-open"
           aria-label="Bag"
         >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="gw-count" data-cart-count>0</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="gw-cart-total" data-cart-total>₦0</span>
+          <span class="gw-cart-count" data-cart-count>0</span>
         </button>
       </div>
-      <nav class="gw-nav" aria-label="Sections">
+      <nav class="gw-menu" aria-label="Sections">
         <a href="#best">Best sellers</a>
         <a href="#collections">Collections</a>
         <a href="#reviews">Reviews</a>
         <a href="#ask">Ask us</a>
+        <a href="#contact">Contact us</a>
       </nav>
     </header>
 
     <main id="top">
       <section class="gw-hero">
         <div class="gw-hero-photo">
-          <img src="hero.webp" srcset="hero-sm.webp 1100w, hero.webp 1600w" sizes="100vw" alt="" fetchpriority="high" />
+          <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/hero.webp" srcset="hero-sm.webp 1100w, hero.webp 1600w" sizes="100vw" alt="" fetchpriority="high" />
         </div>
         <div class="gw-hero-copy">
+          <span class="gw-diamond" aria-hidden="true"></span>
           <h1>
-            <span class="gw-hero-one"><span class="gw-mark"></span>Wear it well,</span>
-            <span class="gw-hero-two">love it more</span>
+            <span class="gw-hero-first"
+              ><span class="gw-hero-mark" aria-hidden="true"></span>Look good,</span
+            >
+            <span class="gw-hero-second">Feel good</span>
           </h1>
-          <p>Quality denim for Lagos women. Prices from ₦12,500.</p>
-          <a class="gw-button" href="#best" data-testid="hero-shop">Shop now</a>
+          <p>Quality denim for Lagos women</p>
+          <a class="gw-pill" href="#best" data-testid="hero-shop">Shop Now</a>
         </div>
+        <span class="gw-dot" aria-hidden="true"></span>
       </section>
 
-      <p class="gw-intro" data-reveal>
-        The Denimcity offers female fashion jeans and tops made from quality denim. Based in Lagos we provide a wide size range and a simple DM ordering process. Our pieces are designed for comfort and lasting wear.
+      <p class="gw-intro">
+        <strong>The Denimcity</strong> offers female fashion jeans and tops made from quality denim. Based in Lagos we provide a wide size range and a simple DM ordering process. Our pieces are designed for comfort and lasting wear.
       </p>
 
-      <section class="gw-section" id="best" aria-labelledby="best-title">
-        <h2 class="gw-title" id="best-title" data-reveal>Best sellers</h2>
-        <div class="gw-grid" id="grid-best">
+      <section class="gw-best" id="best" aria-labelledby="best-title">
+        <h2 class="gw-heading" id="best-title">Best sellers</h2>
+        <div class="gw-products" id="grid-best">
           <article class="gw-product">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="0"
         aria-label="See Blue top and denim shorts in full"
       >
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
       </button>
-      <span class="gw-flag">Best seller</span>
-    </div>
-    <h3>Blue top and denim shorts</h3>
-    <div class="gw-product-foot">
-      <p>₦12,500</p>
+      <span class="gw-flag">New<br />in</span>
       <button
         class="gw-add"
         type="button"
@@ -107,24 +109,22 @@
         data-testid="add-0"
         aria-label="Add Blue top and denim shorts to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
+    <h3>Blue top and denim shorts</h3>
+    <p class="gw-price">₦12,500</p>
   </article><article class="gw-product">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="1"
         aria-label="See Denim jumpsuit in full"
       >
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
       </button>
-      <span class="gw-flag">New</span>
-    </div>
-    <h3>Denim jumpsuit</h3>
-    <div class="gw-product-foot">
-      <p>₦35,000</p>
+      <span class="gw-flag">New<br />in</span>
       <button
         class="gw-add"
         type="button"
@@ -132,24 +132,22 @@
         data-testid="add-1"
         aria-label="Add Denim jumpsuit to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
+    <h3>Denim jumpsuit</h3>
+    <p class="gw-price">₦35,000</p>
   </article><article class="gw-product">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="2"
         aria-label="See Draw-string Maxi Denim pants in full"
       >
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
       </button>
-      
-    </div>
-    <h3>Draw-string Maxi Denim pants</h3>
-    <div class="gw-product-foot">
-      <p>₦34,000</p>
+      <span class="gw-flag">New<br />in</span>
       <button
         class="gw-add"
         type="button"
@@ -157,24 +155,22 @@
         data-testid="add-2"
         aria-label="Add Draw-string Maxi Denim pants to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
+    <h3>Draw-string Maxi Denim pants</h3>
+    <p class="gw-price">₦34,000</p>
   </article><article class="gw-product">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="3"
         aria-label="See Wide leg denim pants in full"
       >
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
       </button>
-      
-    </div>
-    <h3>Wide leg denim pants</h3>
-    <div class="gw-product-foot">
-      <p>₦26,000</p>
+      <span class="gw-flag">New<br />in</span>
       <button
         class="gw-add"
         type="button"
@@ -182,13 +178,15 @@
         data-testid="add-3"
         aria-label="Add Wide leg denim pants to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
-  </article><article class="gw-product">
+    <h3>Wide leg denim pants</h3>
+    <p class="gw-price">₦26,000</p>
+  </article><article class="gw-product is-extra">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="4"
         aria-label="See Grey denim pants in full"
@@ -196,10 +194,6 @@
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
       </button>
       
-    </div>
-    <h3>Grey denim pants</h3>
-    <div class="gw-product-foot">
-      <p>₦30,000</p>
       <button
         class="gw-add"
         type="button"
@@ -207,13 +201,15 @@
         data-testid="add-4"
         aria-label="Add Grey denim pants to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
-  </article><article class="gw-product">
+    <h3>Grey denim pants</h3>
+    <p class="gw-price">₦30,000</p>
+  </article><article class="gw-product is-extra">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="5"
         aria-label="See Denim pants in full"
@@ -221,10 +217,6 @@
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
       </button>
       
-    </div>
-    <h3>Denim pants</h3>
-    <div class="gw-product-foot">
-      <p>₦18,000</p>
       <button
         class="gw-add"
         type="button"
@@ -232,13 +224,15 @@
         data-testid="add-5"
         aria-label="Add Denim pants to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
-  </article><article class="gw-product">
+    <h3>Denim pants</h3>
+    <p class="gw-price">₦18,000</p>
+  </article><article class="gw-product is-extra">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="6"
         aria-label="See Wide leg jeans in full"
@@ -246,10 +240,6 @@
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
       </button>
       
-    </div>
-    <h3>Wide leg jeans</h3>
-    <div class="gw-product-foot">
-      <p>₦35,000</p>
       <button
         class="gw-add"
         type="button"
@@ -257,13 +247,15 @@
         data-testid="add-6"
         aria-label="Add Wide leg jeans to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
-  </article><article class="gw-product">
+    <h3>Wide leg jeans</h3>
+    <p class="gw-price">₦35,000</p>
+  </article><article class="gw-product is-extra">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="7"
         aria-label="See Fitted flared jeans in full"
@@ -271,10 +263,6 @@
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
       </button>
       
-    </div>
-    <h3>Fitted flared jeans</h3>
-    <div class="gw-product-foot">
-      <p>₦24,000</p>
       <button
         class="gw-add"
         type="button"
@@ -282,13 +270,15 @@
         data-testid="add-7"
         aria-label="Add Fitted flared jeans to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
+    <h3>Fitted flared jeans</h3>
+    <p class="gw-price">₦24,000</p>
   </article><article class="gw-product is-extra">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="8"
         aria-label="See Wide leg denim trousers in full"
@@ -296,10 +286,6 @@
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
       </button>
       
-    </div>
-    <h3>Wide leg denim trousers</h3>
-    <div class="gw-product-foot">
-      <p>₦34,000</p>
       <button
         class="gw-add"
         type="button"
@@ -307,13 +293,15 @@
         data-testid="add-8"
         aria-label="Add Wide leg denim trousers to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
+    <h3>Wide leg denim trousers</h3>
+    <p class="gw-price">₦34,000</p>
   </article><article class="gw-product is-extra">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="9"
         aria-label="See Flared jeans with eyelets in full"
@@ -321,10 +309,6 @@
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
       </button>
       
-    </div>
-    <h3>Flared jeans with eyelets</h3>
-    <div class="gw-product-foot">
-      <p>₦27,000</p>
       <button
         class="gw-add"
         type="button"
@@ -332,13 +316,15 @@
         data-testid="add-9"
         aria-label="Add Flared jeans with eyelets to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
+    <h3>Flared jeans with eyelets</h3>
+    <p class="gw-price">₦27,000</p>
   </article><article class="gw-product is-extra">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="10"
         aria-label="See Wide leg blue jeans in full"
@@ -346,10 +332,6 @@
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
       </button>
       
-    </div>
-    <h3>Wide leg blue jeans</h3>
-    <div class="gw-product-foot">
-      <p>₦34,000</p>
       <button
         class="gw-add"
         type="button"
@@ -357,13 +339,15 @@
         data-testid="add-10"
         aria-label="Add Wide leg blue jeans to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
+    <h3>Wide leg blue jeans</h3>
+    <p class="gw-price">₦34,000</p>
   </article><article class="gw-product is-extra">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="11"
         aria-label="See Black wide leg jeans in full"
@@ -371,10 +355,6 @@
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
       </button>
       
-    </div>
-    <h3>Black wide leg jeans</h3>
-    <div class="gw-product-foot">
-      <p>₦15,000*</p>
       <button
         class="gw-add"
         type="button"
@@ -382,13 +362,15 @@
         data-testid="add-11"
         aria-label="Add Black wide leg jeans to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
+    <h3>Black wide leg jeans</h3>
+    <p class="gw-price">₦15,000*</p>
   </article><article class="gw-product is-extra">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="12"
         aria-label="See Barrel jeans in full"
@@ -396,10 +378,6 @@
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
       </button>
       
-    </div>
-    <h3>Barrel jeans</h3>
-    <div class="gw-product-foot">
-      <p>₦35,000</p>
       <button
         class="gw-add"
         type="button"
@@ -407,13 +385,15 @@
         data-testid="add-12"
         aria-label="Add Barrel jeans to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
+    <h3>Barrel jeans</h3>
+    <p class="gw-price">₦35,000</p>
   </article><article class="gw-product is-extra">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="13"
         aria-label="See Statement embellished jeans in full"
@@ -421,10 +401,6 @@
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
       </button>
       
-    </div>
-    <h3>Statement embellished jeans</h3>
-    <div class="gw-product-foot">
-      <p>₦34,000</p>
       <button
         class="gw-add"
         type="button"
@@ -432,13 +408,15 @@
         data-testid="add-13"
         aria-label="Add Statement embellished jeans to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
+    <h3>Statement embellished jeans</h3>
+    <p class="gw-price">₦34,000</p>
   </article><article class="gw-product is-extra">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="14"
         aria-label="See Denim shorts in full"
@@ -446,10 +424,6 @@
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
       </button>
       
-    </div>
-    <h3>Denim shorts</h3>
-    <div class="gw-product-foot">
-      <p>₦25,000</p>
       <button
         class="gw-add"
         type="button"
@@ -457,13 +431,15 @@
         data-testid="add-14"
         aria-label="Add Denim shorts to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
+    <h3>Denim shorts</h3>
+    <p class="gw-price">₦25,000</p>
   </article><article class="gw-product is-extra">
     <div class="gw-product-photo">
       <button
-        class="gw-view"
+        class="gw-photo"
         type="button"
         data-view="15"
         aria-label="See Wide leg denim pants in full"
@@ -471,10 +447,6 @@
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
       </button>
       
-    </div>
-    <h3>Wide leg denim pants</h3>
-    <div class="gw-product-foot">
-      <p>₦34,000</p>
       <button
         class="gw-add"
         type="button"
@@ -482,44 +454,35 @@
         data-testid="add-15"
         aria-label="Add Wide leg denim pants to bag"
       >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
       </button>
     </div>
+    <h3>Wide leg denim pants</h3>
+    <p class="gw-price">₦34,000</p>
   </article>
         </div>
-        <p class="gw-centre">
-                <button
-                  class="gw-outline"
-                  type="button"
-                  data-more="grid-best"
-                  aria-expanded="false"
-                >
-                  View all 16
-                </button>
-              </p>
+        <button
+                class="gw-view-all"
+                type="button"
+                data-more="grid-best"
+                aria-expanded="false"
+              >
+                View all
+              </button>
       </section>
 
-      <section class="gw-split" aria-labelledby="transform-title">
-        <div class="gw-split-photo gw-feature">
-          <button
-            class="gw-view"
-            type="button"
-            data-view="0"
-            aria-label="See Blue top and denim shorts in full"
-          >
-            <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-          </button>
-          <div class="gw-thumbs">
+      <section class="gw-half" aria-labelledby="transform-title">
+        <div class="gw-half-photo">
+          <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+          <div class="gw-compare">
             <button
                   type="button"
-                  class="gw-thumb"
                   data-view="1"
                   aria-label="See Denim jumpsuit in full"
                 >
                   <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
                 </button><button
                   type="button"
-                  class="gw-thumb"
                   data-view="2"
                   aria-label="See Draw-string Maxi Denim pants in full"
                 >
@@ -527,32 +490,35 @@
                 </button>
           </div>
         </div>
-        <div class="gw-split-copy" data-reveal>
+        <div class="gw-half-copy">
           <h2 id="transform-title">
-            Pieces that transform your look
+            Pieces that will transform your look
           </h2>
-          <p>Stretchy fit · Durable wash · Wide size range</p>
-          <p class="gw-feature-name">Blue top and denim shorts · ₦12,500</p>
-          <button class="gw-button" type="button" data-add="0">Add to bag</button>
+          <p>
+            Shop our selection: stretchy fit, durable wash, wide size range, and
+            more.
+          </p>
+          <button class="gw-square" type="button" data-view="0">Shop now</button>
         </div>
       </section>
 
-      <section class="gw-split is-flipped" id="ask" aria-labelledby="ask-title">
-        <div class="gw-split-copy" data-reveal>
-          <h2 id="ask-title">Ask us anything</h2>
+      <section class="gw-half is-flipped" id="ask" aria-labelledby="ask-title">
+        <div class="gw-half-copy">
+          <h2 id="ask-title">Get your style goals</h2>
           <p>
-            Prices, sizes and colours, delivery: you get an
-            answer on WhatsApp and Instagram at once, day or night, with a link to pay.
+            Ask us anything about prices, sizes and colours or
+            delivery. You get an answer on WhatsApp and Instagram at once, day or night.
           </p>
+          <button class="gw-square" type="button" data-view="1">Shop now</button>
         </div>
-        <div class="gw-split-photo gw-chat-holder">
-          <img class="gw-chat-bg" src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp" alt="" loading="lazy" />
+        <div class="gw-half-photo gw-chat-photo">
+          <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
           <div class="gw-chat" data-chat data-testid="chat-demo" aria-label="Example chat">
-            <div class="gw-chat-top">
+            <p class="gw-chat-top">
               <span>TD</span>
               <span><strong>The Denimcity</strong><small>replies instantly</small></span>
-            </div>
-            <ol class="gw-chat-list">
+            </p>
+            <ol>
               <li class="shop-bubble is-them" data-bubble>Hi, how much is the Blue top and denim shorts?</li><li class="shop-bubble is-shop" data-bubble>Hi! The Blue top and denim shorts is ₦12,500, and it&#39;s in stock in sizes S to XL. Shall I send you a link to pay?</li><li class="shop-bubble is-them" data-bubble>Yes please. Delivery to Lekki</li><li class="shop-bubble is-shop" data-bubble>Done. Delivery to Lekki is ₦3,500. Pay here and your order is confirmed at once: the_denimcity.shop/pay</li><li class="shop-bubble is-shop" data-bubble>Payment received. Order confirmed, it goes out today.</li>
             </ol>
           </div>
@@ -561,48 +527,47 @@
 
       <section class="gw-banner" aria-labelledby="banner-title">
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-        <div class="gw-banner-copy" data-reveal>
+        <div class="gw-banner-copy">
           <h2 id="banner-title">
             For every style and size
           </h2>
           <p>
-            Find the fit, colour and cut that suits you, and wear it with confidence.
+            Shop our wide selection to find the perfect fit for your style and size
           </p>
+          <button class="gw-white" type="button" data-view="4">
+            Order now
+          </button>
         </div>
       </section>
 
-      <section class="gw-section" id="collections" aria-labelledby="collections-title">
-        <h2 class="gw-title" id="collections-title" data-reveal>Collections for you</h2>
-        <div class="gw-collections">
+      <section class="gw-collections" id="collections" aria-labelledby="collections-title">
+        <h2 class="gw-heading is-small" id="collections-title">Collections for you</h2>
+        <div class="gw-tiles">
           <button
-                class="gw-collection"
+                class="gw-tile"
                 type="button"
                 data-view="5"
-                data-reveal
               >
                 <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
                 <span>Tops</span>
               </button><button
-                class="gw-collection"
+                class="gw-tile"
                 type="button"
                 data-view="6"
-                data-reveal
               >
                 <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
                 <span>Jumpsuits</span>
               </button><button
-                class="gw-collection"
+                class="gw-tile"
                 type="button"
                 data-view="7"
-                data-reveal
               >
                 <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
                 <span>Pants</span>
               </button><button
-                class="gw-collection"
+                class="gw-tile"
                 type="button"
                 data-view="8"
-                data-reveal
               >
                 <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
                 <span>Shorts</span>
@@ -610,107 +575,58 @@
         </div>
       </section>
 
-      <section class="gw-section gw-reviews-wrap" id="reviews" aria-labelledby="reviews-title">
-        <h2 class="gw-title" id="reviews-title" data-reveal>Testimonials</h2>
-        <p class="gw-note">Example reviews: your customers' real reviews appear here.</p>
-        <div class="gw-reviews">
-          <figure class="gw-review" data-reveal>
-                <span class="gw-avatar" aria-hidden="true">A</span>
-                <blockquote>“I&#39;ve ordered from The Denimcity three times now. Everything arrives exactly like the picture.”</blockquote>
-                <figcaption>Adaeze O.</figcaption>
-              </figure><figure class="gw-review" data-reveal>
-                <span class="gw-avatar" aria-hidden="true">T</span>
-                <blockquote>“The fit is perfect and the quality is top. Paid by card and got my confirmation at once.”</blockquote>
-                <figcaption>Tola B.</figcaption>
-              </figure><figure class="gw-review" data-reveal>
-                <span class="gw-avatar" aria-hidden="true">C</span>
-                <blockquote>“They answered my question at midnight and I ordered right away. Delivery was quick.”</blockquote>
-                <figcaption>Chioma E.</figcaption>
+      <section class="gw-reviews" id="reviews" aria-labelledby="reviews-title">
+        <h2 class="gw-heading" id="reviews-title">Testimonials</h2>
+        <div class="gw-quotes">
+          <figure>
+                <span class="gw-avatar" aria-hidden="true">S</span>
+                <blockquote>"I&#39;ve been shopping at The Denimcity for a while now, and I highly recommend them to anyone looking for quality and excellent customer service."</blockquote>
+                <figcaption>— Sandra</figcaption>
+              </figure><figure>
+                <span class="gw-avatar" aria-hidden="true">G</span>
+                <blockquote>"I&#39;m so glad I found The Denimcity! Everything fits exactly like the picture. I paid by card and my order was confirmed at once."</blockquote>
+                <figcaption>— Grace</figcaption>
+              </figure><figure>
+                <span class="gw-avatar" aria-hidden="true">D</span>
+                <blockquote>"I love shopping at The Denimcity. They answered my question at midnight, delivery was quick, and I highly recommend them."</blockquote>
+                <figcaption>— Debby</figcaption>
               </figure>
         </div>
-      </section>
-
-      <section class="gw-split" id="owner" aria-labelledby="owner-title">
-        <div class="gw-split-photo gw-owner-holder">
-          <div class="gw-owner" data-testid="owner-view" aria-label="Example owner view">
-            <div class="gw-owner-stats">
-              <div><span>Sales today</span><strong>₦163,000</strong></div>
-              <div><span>Orders</span><strong>6</strong></div>
-              <div><span>Low stock</span><strong>2</strong></div>
-            </div>
-            <ul>
-              <li>
-                    <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                    <span
-                      >Blue top and denim shorts<small
-                        >just now</small
-                      ></span
-                    >
-                    <em>Paid</em>
-                  </li><li>
-                    <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                    <span
-                      >Denim jumpsuit<small
-                        >12 min ago</small
-                      ></span
-                    >
-                    <em>Paid</em>
-                  </li><li>
-                    <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                    <span
-                      >Draw-string Maxi Denim pants<small
-                        >1 hour ago</small
-                      ></span
-                    >
-                    <em>Sold in shop</em>
-                  </li>
-            </ul>
-            <div class="gw-owner-actions">
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg> Snap and add</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Sold in shop</span>
-            </div>
-          </div>
-        </div>
-        <div class="gw-split-copy" data-reveal>
-          <h2 id="owner-title">Your shop, from your phone</h2>
-          <p>
-            Every order, payment and item in stock in one place. Snap a new piece, add its price,
-            and it is in your shop in seconds.
-          </p>
-        </div>
+        <p class="gw-example">Example reviews: your customers' real reviews appear here.</p>
+        <span class="gw-dot is-dark" aria-hidden="true"></span>
       </section>
 
       <section class="gw-signup" aria-labelledby="signup-title">
         <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-        <div class="gw-signup-copy" data-reveal>
-          <h2 id="signup-title">Sign up for new arrivals</h2>
-          <p>Be first to hear about new stock and offers.</p>
-          <form class="gw-form" data-preview-form>
+        <div class="gw-signup-copy">
+          <h2 id="signup-title">Sign up for our new arrivals</h2>
+          <p>Sign up now to get the latest news, deals and more.</p>
+          <form class="gw-signup-form" data-preview-form>
             <input type="text" placeholder="First name" aria-label="First name" />
             <input type="text" placeholder="Last name" aria-label="Last name" />
-            <input type="email" placeholder="Email" aria-label="Email" class="is-wide" />
-            <button type="submit" class="gw-button">Sign up</button>
+            <span class="gw-joined">
+              <input type="email" placeholder="Email here" aria-label="Email" />
+              <button type="submit">Sign up</button>
+            </span>
           </form>
         </div>
       </section>
 
-      <div class="gw-strip" aria-label="More from the shop">
+      <div class="gw-row" aria-label="More from the shop">
         <button
               type="button"
-              class="gw-view"
               data-view="7"
               aria-label="See Fitted flared jeans in full"
             >
               <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
             </button><button
               type="button"
-              class="gw-view"
               data-view="8"
               aria-label="See Wide leg denim trousers in full"
             >
               <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
             </button><button
               type="button"
-              class="gw-view"
               data-view="9"
               aria-label="See Flared jeans with eyelets in full"
             >
@@ -718,50 +634,84 @@
             </button>
       </div>
 
-      <section class="gw-split gw-pay" id="pay" aria-labelledby="pay-title">
-        <div class="gw-split-copy" data-reveal>
-          <h2 id="pay-title">Paid means paid</h2>
-          <p>
-            Pay at checkout with Verve, Visa, Mastercard or a bank transfer. Your order is confirmed
-            by the bank itself, never by a screenshot, so there are no fake alerts.
-          </p>
-          <ul class="gw-pay-list">
-            <li>Verve</li><li>Visa</li><li>Mastercard</li><li>Transfer</li>
-          </ul>
-        </div>
-        <div class="gw-split-photo">
-          <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <section class="gw-offer-wrap" id="owner" aria-labelledby="offer-title">
+        <h2 class="gw-heading" id="offer-title">Something for you</h2>
+        <div class="gw-offer">
+          <div class="gw-offer-copy">
+            <h3>Extra, extra! Your shop on your phone</h3>
+            <p>
+              Every order, payment and item in stock in one place. Snap a new piece, add its price,
+              and it is in your shop in seconds. Payment is confirmed by the bank itself, never a
+              screenshot.
+            </p>
+          </div>
+          <div class="gw-offer-photo">
+            <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            <div class="gw-owner" data-testid="owner-view" aria-label="Example owner view">
+              <div class="gw-owner-stats">
+                <p><span>Sales today</span><strong>₦163,000</strong></p>
+                <p><span>Orders</span><strong>6</strong></p>
+                <p><span>Low stock</span><strong>2</strong></p>
+              </div>
+              <ul>
+                <li>
+                      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <span
+                        >Blue top and denim shorts<small
+                          >just now</small
+                        ></span
+                      >
+                      <em>Paid</em>
+                    </li><li>
+                      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <span
+                        >Denim jumpsuit<small
+                          >12 min ago</small
+                        ></span
+                      >
+                      <em>Paid</em>
+                    </li><li>
+                      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <span
+                        >Draw-string Maxi Denim pants<small
+                          >1 hour ago</small
+                        ></span
+                      >
+                      <em>Sold in shop</em>
+                    </li>
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer class="gw-footer">
-      <div class="gw-footer-grid">
+    <footer class="gw-footer" id="contact">
+      <div class="gw-footer-cols">
         <div>
           <h2 class="gw-footer-logo">The Denimcity</h2>
-          <p>Quality denim for Lagos women.</p>
-          <p>
-                  <a href="https://www.instagram.com/the_denimcity/" rel="noopener" target="_blank"
-                    >@the_denimcity</a
-                  >
-                </p>
+          <p>The Denimcity offers female fashion jeans and tops made from quality denim. Based in Lagos we provide a wide size range and a simple DM ordering process. Our pieces are designed for comfort and lasting wear.</p>
         </div>
         <div>
-          <h3>Help</h3>
-          <a href="#pay">Delivery and payment</a>
+          <h3>Footer menu</h3>
+          <a href="https://www.instagram.com/the_denimcity/" rel="noopener" target="_blank"
+                  >Instagram @the_denimcity</a
+                >
           <a href="#owner">For the owner</a>
         </div>
         <div>
           <h3>Newsletter</h3>
-          <form class="gw-form is-small" data-preview-form>
-            <input type="email" placeholder="Email" aria-label="Email" />
-            <button type="submit" class="gw-button">Sign up</button>
+          <form class="gw-joined" data-preview-form>
+            <input type="email" placeholder="Email here" aria-label="Email" />
+            <button type="submit">Sign up</button>
           </form>
         </div>
       </div>
       <div class="gw-footer-base">
         <span>© 2026 The Denimcity. Sample shop by Eumasom.</span>
-        <span>Verve · Visa · Mastercard · Transfer</span>
+        <span class="gw-cards" aria-label="We accept">
+          <b>Verve</b><b>VISA</b><b>Mastercard</b><b>Transfer</b>
+        </span>
       </div>
     </footer>
 
@@ -781,7 +731,7 @@
         <img src="" alt="" data-viewer-photo />
         <figcaption>
           <span><strong data-viewer-name></strong><em data-viewer-price></em></span>
-          <button class="gw-button" type="button" data-viewer-add>Add to bag</button>
+          <button class="gw-square" type="button" data-viewer-add>Add to bag</button>
         </figcaption>
       </figure>
       <button
