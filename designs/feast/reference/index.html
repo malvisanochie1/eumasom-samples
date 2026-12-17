@@ -25,12 +25,12 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap" />
         <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=e8881b49a7" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=9da3d3bba6" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=a439cc190f" />
         <link rel="stylesheet" href="/eumasom-samples/assets/feast.css?v=3205503c76" />
         
         
         <script src="/eumasom-samples/assets/demo.js?v=8a2b6f857f" defer></script>
-        <script src="/eumasom-samples/assets/shop.js?v=45edc8acab" defer></script>
+        <script src="/eumasom-samples/assets/shop.js?v=417d65a97e" defer></script>
       </head>
       <body>
         
@@ -49,19 +49,19 @@
             <a href="#top">Home</a><a href="#arrivals">Menu</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#reviews">Blog</a><a href="#contact">Contact</a>
           </nav>
           <div class="fs-tools">
-            <a class="fs-tool" href="#arrivals" aria-label="Search the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+            <a class="fs-tool" href="#all-products" data-catalog-open aria-label="Search the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
             <a class="fs-tool" href="#reviews" aria-label="Your account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/></svg></a>
             <button
               class="fs-tool"
               type="button"
-              
+              data-cart-open data-testid="cart-open"
               aria-label="Bag"
             >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="fs-count" 
-                >2</span
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="fs-count" data-cart-count
+                >0</span
               >
             </button>
-            <a class="fs-button fs-order" href="#arrivals">Order Now</a>
+            <a class="fs-button fs-order" href="#all-products" data-catalog-open>Order Now</a>
           </div>
         </div>
       </header>
@@ -74,7 +74,7 @@
               <h1>Cravings,<em>delivered fast.</em></h1>
               <p class="fs-hero-lead">Fresh burgers, sizzling pizzas &amp; crispy bites from our kitchen to your door in under 30 minutes.</p>
               <p class="fs-hero-actions">
-                <a class="fs-button" href="#arrivals" data-testid="hero-shop">Order Now</a>
+                <a class="fs-button" href="#all-products" data-catalog-open data-testid="hero-shop">Order Now</a>
                 <a class="fs-outline fs-outline-big" href="#categories">View Menu</a>
               </p>
               <p class="fs-proof">
@@ -153,12 +153,19 @@
           <h2>New Arrivals</h2>
           <p>Fresh off the grill this week</p>
         </div>
-        <a class="fs-outline" href="#arrivals">See All</a>
+        <a class="fs-outline" href="#all-products" data-catalog-open>See All</a>
       </div>
       <div class="fs-cards">
         <article class="fs-card">
     <div class="fs-card-photo">
-      <img src="/eumasom-samples/designs/feast/reference/n1.jpg" alt="" loading="lazy" />
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="0"
+              aria-label="See Cheesy Beef Burger in full"
+            >
+              <img src="/eumasom-samples/designs/feast/reference/n1.jpg" alt="" loading="lazy" />
+            </button>
       <span class="fs-badge">NEW</span>
       <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Cheesy Beef Burger">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
@@ -177,8 +184,8 @@
       <button
         class="fs-plus"
         type="button"
-        
-        
+        data-add="0"
+        data-testid="add-0"
         aria-label="Add Cheesy Beef Burger to bag"
       >
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
@@ -186,7 +193,14 @@
     </p>
   </article><article class="fs-card">
     <div class="fs-card-photo">
-      <img src="/eumasom-samples/designs/feast/reference/n2.jpg" alt="" loading="lazy" />
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="1"
+              aria-label="See Pepperoni Supreme in full"
+            >
+              <img src="/eumasom-samples/designs/feast/reference/n2.jpg" alt="" loading="lazy" />
+            </button>
       <span class="fs-badge">NEW</span>
       <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Pepperoni Supreme">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
@@ -205,8 +219,8 @@
       <button
         class="fs-plus"
         type="button"
-        
-        
+        data-add="1"
+        data-testid="add-1"
         aria-label="Add Pepperoni Supreme to bag"
       >
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
@@ -214,7 +228,14 @@
     </p>
   </article><article class="fs-card">
     <div class="fs-card-photo">
-      <img src="/eumasom-samples/designs/feast/reference/n3.jpg" alt="" loading="lazy" />
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="2"
+              aria-label="See Crispy Wing Box in full"
+            >
+              <img src="/eumasom-samples/designs/feast/reference/n3.jpg" alt="" loading="lazy" />
+            </button>
       <span class="fs-badge">NEW</span>
       <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Crispy Wing Box">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
@@ -233,7 +254,7 @@
       <button
         class="fs-plus"
         type="button"
-        
+        data-add="2"
         
         aria-label="Add Crispy Wing Box to bag"
       >
@@ -242,7 +263,14 @@
     </p>
   </article><article class="fs-card">
     <div class="fs-card-photo">
-      <img src="/eumasom-samples/designs/feast/reference/n4.jpg" alt="" loading="lazy" />
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="3"
+              aria-label="See Cold Brew Cooler in full"
+            >
+              <img src="/eumasom-samples/designs/feast/reference/n4.jpg" alt="" loading="lazy" />
+            </button>
       
       <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Cold Brew Cooler">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
@@ -261,7 +289,7 @@
       <button
         class="fs-plus"
         type="button"
-        
+        data-add="3"
         
         aria-label="Add Cold Brew Cooler to bag"
       >
@@ -278,12 +306,19 @@
           <h2>Best Sellers</h2>
           <p>Loved by thousands of customers</p>
         </div>
-        <a class="fs-outline" href="#arrivals">See All</a>
+        <a class="fs-outline" href="#all-products" data-catalog-open>See All</a>
       </div>
       <div class="fs-cards">
         <article class="fs-card">
     <div class="fs-card-photo">
-      <img src="/eumasom-samples/designs/feast/reference/b1.jpg" alt="" loading="lazy" />
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="4"
+              aria-label="See Smoky Bacon Burger in full"
+            >
+              <img src="/eumasom-samples/designs/feast/reference/b1.jpg" alt="" loading="lazy" />
+            </button>
       <span class="fs-badge">BESTSELLER</span>
       <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Smoky Bacon Burger">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
@@ -302,7 +337,7 @@
       <button
         class="fs-plus"
         type="button"
-        
+        data-add="4"
         
         aria-label="Add Smoky Bacon Burger to bag"
       >
@@ -311,7 +346,14 @@
     </p>
   </article><article class="fs-card">
     <div class="fs-card-photo">
-      <img src="/eumasom-samples/designs/feast/reference/b2.jpg" alt="" loading="lazy" />
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="5"
+              aria-label="See Garden Veggie Pizza in full"
+            >
+              <img src="/eumasom-samples/designs/feast/reference/b2.jpg" alt="" loading="lazy" />
+            </button>
       
       <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Garden Veggie Pizza">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
@@ -330,7 +372,7 @@
       <button
         class="fs-plus"
         type="button"
-        
+        data-add="5"
         
         aria-label="Add Garden Veggie Pizza to bag"
       >
@@ -339,7 +381,14 @@
     </p>
   </article><article class="fs-card">
     <div class="fs-card-photo">
-      <img src="/eumasom-samples/designs/feast/reference/b3.jpg" alt="" loading="lazy" />
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="6"
+              aria-label="See Golden Fries in full"
+            >
+              <img src="/eumasom-samples/designs/feast/reference/b3.jpg" alt="" loading="lazy" />
+            </button>
       <span class="fs-badge">BESTSELLER</span>
       <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Golden Fries">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
@@ -358,7 +407,7 @@
       <button
         class="fs-plus"
         type="button"
-        
+        data-add="6"
         
         aria-label="Add Golden Fries to bag"
       >
@@ -367,7 +416,14 @@
     </p>
   </article><article class="fs-card">
     <div class="fs-card-photo">
-      <img src="/eumasom-samples/designs/feast/reference/b4.jpg" alt="" loading="lazy" />
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="7"
+              aria-label="See Chocolate Shake in full"
+            >
+              <img src="/eumasom-samples/designs/feast/reference/b4.jpg" alt="" loading="lazy" />
+            </button>
       
       <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Chocolate Shake">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
@@ -386,7 +442,7 @@
       <button
         class="fs-plus"
         type="button"
-        
+        data-add="7"
         
         aria-label="Add Chocolate Shake to bag"
       >
@@ -405,7 +461,7 @@
             <div class="fs-offer-copy">
               <h2 id="offer-title">Special Offer!</h2>
               <p>Browse our most-loved food categories</p>
-              <a class="fs-button" href="#arrivals">Order Now</a>
+              <a class="fs-button" href="#all-products" data-catalog-open>Order Now</a>
             </div>
             <div class="fs-offer-art">
               <span class="fs-doodle" aria-hidden="true"
@@ -424,12 +480,19 @@
           <h2>Trending Products</h2>
           <p>What everyone&#39;s ordering right now</p>
         </div>
-        <a class="fs-outline" href="#arrivals">See All</a>
+        <a class="fs-outline" href="#all-products" data-catalog-open>See All</a>
       </div>
       <div class="fs-cards">
         <article class="fs-card">
     <div class="fs-card-photo">
-      <img src="/eumasom-samples/designs/feast/reference/t1.jpg" alt="" loading="lazy" />
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="8"
+              aria-label="See Spicy Chicken Sandwich in full"
+            >
+              <img src="/eumasom-samples/designs/feast/reference/t1.jpg" alt="" loading="lazy" />
+            </button>
       <span class="fs-badge">TRENDING</span>
       <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Spicy Chicken Sandwich">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
@@ -448,7 +511,7 @@
       <button
         class="fs-plus"
         type="button"
-        
+        data-add="8"
         
         aria-label="Add Spicy Chicken Sandwich to bag"
       >
@@ -457,7 +520,14 @@
     </p>
   </article><article class="fs-card">
     <div class="fs-card-photo">
-      <img src="/eumasom-samples/designs/feast/reference/t2.jpg" alt="" loading="lazy" />
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="9"
+              aria-label="See Chicken Fry in full"
+            >
+              <img src="/eumasom-samples/designs/feast/reference/t2.jpg" alt="" loading="lazy" />
+            </button>
       
       <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Chicken Fry">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
@@ -476,7 +546,7 @@
       <button
         class="fs-plus"
         type="button"
-        
+        data-add="9"
         
         aria-label="Add Chicken Fry to bag"
       >
@@ -485,7 +555,14 @@
     </p>
   </article><article class="fs-card">
     <div class="fs-card-photo">
-      <img src="/eumasom-samples/designs/feast/reference/t3.jpg" alt="" loading="lazy" />
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="10"
+              aria-label="See Garlic Bread Sticks in full"
+            >
+              <img src="/eumasom-samples/designs/feast/reference/t3.jpg" alt="" loading="lazy" />
+            </button>
       
       <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Garlic Bread Sticks">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
@@ -504,7 +581,7 @@
       <button
         class="fs-plus"
         type="button"
-        
+        data-add="10"
         
         aria-label="Add Garlic Bread Sticks to bag"
       >
@@ -513,7 +590,14 @@
     </p>
   </article><article class="fs-card">
     <div class="fs-card-photo">
-      <img src="/eumasom-samples/designs/feast/reference/t4.jpg" alt="" loading="lazy" />
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="11"
+              aria-label="See Mango Lassi in full"
+            >
+              <img src="/eumasom-samples/designs/feast/reference/t4.jpg" alt="" loading="lazy" />
+            </button>
       <span class="fs-badge">TRENDING</span>
       <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Mango Lassi">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
@@ -532,7 +616,7 @@
       <button
         class="fs-plus"
         type="button"
-        
+        data-add="11"
         
         aria-label="Add Mango Lassi to bag"
       >
@@ -552,25 +636,25 @@
             </div>
             <ul class="fs-craving-list">
               <li>
-                    <a href="#arrivals">
+                    <a href="#all-products" data-catalog-open>
                       <img src="/eumasom-samples/designs/feast/reference/k1.jpg" alt="" loading="lazy" />
                       <strong>Combo Meals</strong>
                       <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
                     </a>
                   </li><li>
-                    <a href="#arrivals">
+                    <a href="#all-products" data-catalog-open>
                       <img src="/eumasom-samples/designs/feast/reference/k2.jpg" alt="" loading="lazy" />
                       <strong>Family Packs</strong>
                       <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
                     </a>
                   </li><li>
-                    <a href="#arrivals">
+                    <a href="#all-products" data-catalog-open>
                       <img src="/eumasom-samples/designs/feast/reference/k3.jpg" alt="" loading="lazy" />
                       <strong>Solo Bites</strong>
                       <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
                     </a>
                   </li><li>
-                    <a href="#arrivals">
+                    <a href="#all-products" data-catalog-open>
                       <img src="/eumasom-samples/designs/feast/reference/k4.jpg" alt="" loading="lazy" />
                       <strong>Healthy Picks</strong>
                       <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
@@ -666,6 +750,438 @@
         </div>
       </footer>
     </div>
-    
+    <dialog class="shop-viewer" data-viewer aria-label="Product photo">
+    <button class="shop-viewer-close" type="button" data-viewer-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button
+      class="shop-viewer-step is-prev"
+      type="button"
+      data-viewer-step="-1"
+      aria-label="Previous piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+    </button>
+    <figure>
+      <img src="" alt="" data-viewer-photo />
+      <figcaption>
+        <span><strong data-viewer-name></strong><em data-viewer-price></em></span>
+        <button class="shop-viewer-add viewer-add" type="button" data-viewer-add>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-viewer-add-label>Add to bag</span>
+  </button>
+      </figcaption>
+    </figure>
+    <button
+      class="shop-viewer-step is-next"
+      type="button"
+      data-viewer-step="1"
+      aria-label="Next piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+    </button>
+  </dialog> <dialog
+    class="catalog"
+    id="all-products"
+    data-catalog
+    aria-labelledby="catalog-title"
+  >
+    <header class="catalog-bar">
+      <button class="catalog-back" type="button" data-catalog-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span>Back to shop</span>
+      </button>
+      <p class="catalog-shop">Foodly</p>
+      <button class="catalog-bag" type="button" data-cart-open aria-label="Bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <div class="catalog-body">
+      <div class="catalog-head">
+        <div>
+          <h2 id="catalog-title">All products</h2>
+          <p>12 pieces. Tap a photo to see it in full.</p>
+        </div>
+        <div class="catalog-sort" role="group" aria-label="Sort products">
+          <button type="button" data-catalog-sort="featured" aria-pressed="true">Featured</button>
+          <button type="button" data-catalog-sort="low" aria-pressed="false">Lowest price</button>
+          <button type="button" data-catalog-sort="high" aria-pressed="false">Highest price</button>
+        </div>
+      </div>
+
+      <ul class="catalog-grid" data-catalog-grid>
+        <li
+              data-order="0"
+              data-price="8.99"
+              style="--i: 0"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="0"
+                  aria-label="See Cheesy Beef Burger in full"
+                >
+                  <img src="/eumasom-samples/designs/feast/reference/n1.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="0"
+                  aria-label="Add Cheesy Beef Burger to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Cheesy Beef Burger</h3>
+              <p>$8.99</p>
+            </li><li
+              data-order="1"
+              data-price="12.5"
+              style="--i: 1"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="1"
+                  aria-label="See Pepperoni Supreme in full"
+                >
+                  <img src="/eumasom-samples/designs/feast/reference/n2.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="1"
+                  aria-label="Add Pepperoni Supreme to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Pepperoni Supreme</h3>
+              <p>$12.50</p>
+            </li><li
+              data-order="2"
+              data-price="9.99"
+              style="--i: 2"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="2"
+                  aria-label="See Crispy Wing Box in full"
+                >
+                  <img src="/eumasom-samples/designs/feast/reference/n3.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="2"
+                  aria-label="Add Crispy Wing Box to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Crispy Wing Box</h3>
+              <p>$9.99</p>
+            </li><li
+              data-order="3"
+              data-price="4.5"
+              style="--i: 3"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="3"
+                  aria-label="See Cold Brew Cooler in full"
+                >
+                  <img src="/eumasom-samples/designs/feast/reference/n4.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="3"
+                  aria-label="Add Cold Brew Cooler to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Cold Brew Cooler</h3>
+              <p>$4.50</p>
+            </li><li
+              data-order="4"
+              data-price="10.99"
+              style="--i: 4"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="4"
+                  aria-label="See Smoky Bacon Burger in full"
+                >
+                  <img src="/eumasom-samples/designs/feast/reference/b1.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="4"
+                  aria-label="Add Smoky Bacon Burger to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Smoky Bacon Burger</h3>
+              <p>$10.99</p>
+            </li><li
+              data-order="5"
+              data-price="11.5"
+              style="--i: 5"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="5"
+                  aria-label="See Garden Veggie Pizza in full"
+                >
+                  <img src="/eumasom-samples/designs/feast/reference/b2.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="5"
+                  aria-label="Add Garden Veggie Pizza to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Garden Veggie Pizza</h3>
+              <p>$11.50</p>
+            </li><li
+              data-order="6"
+              data-price="3.99"
+              style="--i: 6"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="6"
+                  aria-label="See Golden Fries in full"
+                >
+                  <img src="/eumasom-samples/designs/feast/reference/b3.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="6"
+                  aria-label="Add Golden Fries to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Golden Fries</h3>
+              <p>$3.99</p>
+            </li><li
+              data-order="7"
+              data-price="5.5"
+              style="--i: 7"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="7"
+                  aria-label="See Chocolate Shake in full"
+                >
+                  <img src="/eumasom-samples/designs/feast/reference/b4.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="7"
+                  aria-label="Add Chocolate Shake to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Chocolate Shake</h3>
+              <p>$5.50</p>
+            </li><li
+              data-order="8"
+              data-price="8.99"
+              style="--i: 8"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="8"
+                  aria-label="See Spicy Chicken Sandwich in full"
+                >
+                  <img src="/eumasom-samples/designs/feast/reference/t1.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="8"
+                  aria-label="Add Spicy Chicken Sandwich to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Spicy Chicken Sandwich</h3>
+              <p>$8.99</p>
+            </li><li
+              data-order="9"
+              data-price="9.5"
+              style="--i: 9"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="9"
+                  aria-label="See Chicken Fry in full"
+                >
+                  <img src="/eumasom-samples/designs/feast/reference/t2.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="9"
+                  aria-label="Add Chicken Fry to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Chicken Fry</h3>
+              <p>$9.50</p>
+            </li><li
+              data-order="10"
+              data-price="5"
+              style="--i: 10"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="10"
+                  aria-label="See Garlic Bread Sticks in full"
+                >
+                  <img src="/eumasom-samples/designs/feast/reference/t3.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="10"
+                  aria-label="Add Garlic Bread Sticks to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Garlic Bread Sticks</h3>
+              <p>$5.00</p>
+            </li><li
+              data-order="11"
+              data-price="4.5"
+              style="--i: 11"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="11"
+                  aria-label="See Mango Lassi in full"
+                >
+                  <img src="/eumasom-samples/designs/feast/reference/t4.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="11"
+                  aria-label="Add Mango Lassi to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Mango Lassi</h3>
+              <p>$4.50</p>
+            </li>
+      </ul>
+    </div>
+
+    <p class="catalog-toast" data-catalog-toast role="status" aria-live="polite">
+      <span data-catalog-toast-text>Added to your bag</span>
+      <button type="button" data-cart-open>View bag</button>
+    </p>
+  </dialog>
+            <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
+    <div class="shop-checkout-head">
+      <h2 id="checkout-title" data-checkout-title>Your bag</h2>
+      <button type="button" data-checkout-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="shop-checkout-body">
+      <section data-stage="1">
+        <ul class="plain shop-bag" data-bag></ul>
+      </section>
+      <section data-stage="2" hidden>
+        <p class="shop-hint">This is a preview. Nothing you type here is sent anywhere.</p>
+        <label>Full name<input type="text" autocomplete="off" value="Chiamaka Obi" /></label>
+        <label>Phone number<input type="tel" autocomplete="off" value="0803 000 0000" /></label>
+        <label
+          >Delivery address<input type="text" autocomplete="off" value="14 Admiralty Way, Lekki"
+        /></label>
+      </section>
+      <section data-stage="3" hidden>
+        <div class="shop-pay-options">
+          <button type="button" aria-pressed="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg> Card<small>Verve, Visa, Mastercard</small>
+          </button>
+          <button type="button" aria-pressed="false">
+            Bank transfer<small>Confirmed automatically</small>
+          </button>
+        </div>
+        <div class="shop-card-form" aria-hidden="true">
+          <span>Card number</span><strong>5399 •••• •••• 2041</strong> <span>Expiry</span
+          ><strong>08/28</strong>
+        </div>
+        <p class="shop-hint">Preview only: no payment is taken.</p>
+      </section>
+      <section data-stage="4" hidden>
+        <div class="shop-done">
+          <span class="shop-done-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+          <h3>Payment confirmed</h3>
+          <p data-order-ref></p>
+          <p class="shop-hint">
+            Confirmed by the bank, not a screenshot. Your receipt is on its way.
+          </p>
+        </div>
+      </section>
+      <dl class="shop-totals" data-totals></dl>
+    </div>
+    <div class="shop-checkout-foot">
+      <button class="shop-button" type="button" data-checkout-next data-testid="checkout-next">
+        Checkout
+      </button>
+    </div>
+  </dialog>
+            <script type="application/json" id="shop-data">
+              {"name":"Foodly","seed":"Foodly","delivery":2.99,"currency":"USD","items":[{"name":"Cheesy Beef Burger","price":8.99,"example":false,"photo":"/eumasom-samples/designs/feast/reference/n1.jpg"},{"name":"Pepperoni Supreme","price":12.5,"example":false,"photo":"/eumasom-samples/designs/feast/reference/n2.jpg"},{"name":"Crispy Wing Box","price":9.99,"example":false,"photo":"/eumasom-samples/designs/feast/reference/n3.jpg"},{"name":"Cold Brew Cooler","price":4.5,"example":false,"photo":"/eumasom-samples/designs/feast/reference/n4.jpg"},{"name":"Smoky Bacon Burger","price":10.99,"example":false,"photo":"/eumasom-samples/designs/feast/reference/b1.jpg"},{"name":"Garden Veggie Pizza","price":11.5,"example":false,"photo":"/eumasom-samples/designs/feast/reference/b2.jpg"},{"name":"Golden Fries","price":3.99,"example":false,"photo":"/eumasom-samples/designs/feast/reference/b3.jpg"},{"name":"Chocolate Shake","price":5.5,"example":false,"photo":"/eumasom-samples/designs/feast/reference/b4.jpg"},{"name":"Spicy Chicken Sandwich","price":8.99,"example":false,"photo":"/eumasom-samples/designs/feast/reference/t1.jpg"},{"name":"Chicken Fry","price":9.5,"example":false,"photo":"/eumasom-samples/designs/feast/reference/t2.jpg"},{"name":"Garlic Bread Sticks","price":5,"example":false,"photo":"/eumasom-samples/designs/feast/reference/t3.jpg"},{"name":"Mango Lassi","price":4.5,"example":false,"photo":"/eumasom-samples/designs/feast/reference/t4.jpg"}]}
+            </script>
       </body>
     </html>

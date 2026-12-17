@@ -25,12 +25,12 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;display=swap" />
         <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=e8881b49a7" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=9da3d3bba6" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/bite.css?v=aaa2f25c58" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=a439cc190f" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/bite.css?v=09ef248fea" />
         
         
         <script src="/eumasom-samples/assets/demo.js?v=8a2b6f857f" defer></script>
-        <script src="/eumasom-samples/assets/shop.js?v=45edc8acab" defer></script>
+        <script src="/eumasom-samples/assets/shop.js?v=417d65a97e" defer></script>
       </head>
       <body>
         
@@ -65,10 +65,18 @@
             <a href="#about">About</a><a href="#products">Products</a><a href="#jobs">Jobs</a><a href="#locations">Locations</a><a href="#contact">Contact</a>
           </nav>
           <div class="bt-head-actions">
-            <a class="bt-button bt-order" href="#products"
+            <a class="bt-button bt-order" href="#all-products" data-catalog-open
               >Order Now<span class="bt-bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 8h13l-1 12h-11z" fill="currentColor" stroke="none"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" /></svg></span></a
             >
-            
+            <button
+                    class="bt-cart"
+                    type="button"
+                    data-cart-open
+                    data-testid="cart-open"
+                    aria-label="Bag"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span data-cart-count>0</span>
+                  </button>
           </div>
         </div>
       </header>
@@ -120,42 +128,122 @@
             aria-label="Delicious Choices, Made Just for You"
           >
             <article class="bt-card">
-                  <a class="bt-card-photo" href="#products">
-                          <img src="/eumasom-samples/designs/bite/reference/s3.jpg" alt="" loading="lazy" />
-                          <span class="bt-card-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-                        </a>
+                  <div class="bt-card-photo">
+                          <button
+                            class="bt-card-view"
+                            type="button"
+                            data-view="0"
+                            aria-label="See Desserts &amp; Beverages in full"
+                          >
+                            <img src="/eumasom-samples/designs/bite/reference/s3.jpg" alt="" loading="lazy" />
+                          </button>
+                          <button
+                            class="bt-card-add"
+                            type="button"
+                            data-add="0"
+                            data-testid="add-0"
+                            aria-label="Add Desserts &amp; Beverages to bag"
+                          >
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                          </button>
+                        </div>
                   <h3>Desserts &amp; Beverages</h3>
                   <p>Sweet treats and cool drinks to round off every meal.</p>
                 </article><article class="bt-card">
-                  <a class="bt-card-photo" href="#products">
-                          <img src="/eumasom-samples/designs/bite/reference/p1.jpg" alt="" loading="lazy" />
-                          <span class="bt-card-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-                        </a>
+                  <div class="bt-card-photo">
+                          <button
+                            class="bt-card-view"
+                            type="button"
+                            data-view="1"
+                            aria-label="See Signature Dishes in full"
+                          >
+                            <img src="/eumasom-samples/designs/bite/reference/p1.jpg" alt="" loading="lazy" />
+                          </button>
+                          <button
+                            class="bt-card-add"
+                            type="button"
+                            data-add="1"
+                            data-testid="add-1"
+                            aria-label="Add Signature Dishes to bag"
+                          >
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                          </button>
+                        </div>
                   <h3>Signature Dishes</h3>
                   <p>Must-try specialties crafted with authentic flavors and premium ingredients.</p>
                 </article><article class="bt-card">
-                  <a class="bt-card-photo" href="#products">
-                          <img src="/eumasom-samples/designs/bite/reference/p2.jpg" alt="" loading="lazy" />
-                          <span class="bt-card-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-                        </a>
+                  <div class="bt-card-photo">
+                          <button
+                            class="bt-card-view"
+                            type="button"
+                            data-view="2"
+                            aria-label="See Grill &amp; Kebabs in full"
+                          >
+                            <img src="/eumasom-samples/designs/bite/reference/p2.jpg" alt="" loading="lazy" />
+                          </button>
+                          <button
+                            class="bt-card-add"
+                            type="button"
+                            data-add="2"
+                            
+                            aria-label="Add Grill &amp; Kebabs to bag"
+                          >
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                          </button>
+                        </div>
                   <h3>Grill &amp; Kebabs</h3>
                   <p>Juicy, flame-grilled perfection cooked to bring out rich flavors.</p>
                 </article><article class="bt-card">
-                  <a class="bt-card-photo" href="#products">
-                          <img src="/eumasom-samples/designs/bite/reference/p3.jpg" alt="" loading="lazy" />
-                          <span class="bt-card-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-                        </a>
+                  <div class="bt-card-photo">
+                          <button
+                            class="bt-card-view"
+                            type="button"
+                            data-view="3"
+                            aria-label="See Wraps &amp; Sandwiches in full"
+                          >
+                            <img src="/eumasom-samples/designs/bite/reference/p3.jpg" alt="" loading="lazy" />
+                          </button>
+                          <button
+                            class="bt-card-add"
+                            type="button"
+                            data-add="3"
+                            
+                            aria-label="Add Wraps &amp; Sandwiches to bag"
+                          >
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                          </button>
+                        </div>
                   <h3>Wraps &amp; Sandwiches</h3>
                   <p>Quick, tasty, and packed with fresh ingredients for ultimate satisfaction</p>
                 </article><article class="bt-card">
-                  <a class="bt-card-photo" href="#products">
-                          <img src="/eumasom-samples/designs/bite/reference/s5.jpg" alt="" loading="lazy" />
-                          <span class="bt-card-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
-                        </a>
+                  <div class="bt-card-photo">
+                          <button
+                            class="bt-card-view"
+                            type="button"
+                            data-view="4"
+                            aria-label="See Sides &amp; Extras in full"
+                          >
+                            <img src="/eumasom-samples/designs/bite/reference/s5.jpg" alt="" loading="lazy" />
+                          </button>
+                          <button
+                            class="bt-card-add"
+                            type="button"
+                            data-add="4"
+                            
+                            aria-label="Add Sides &amp; Extras to bag"
+                          >
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                          </button>
+                        </div>
                   <h3>Sides &amp; Extras</h3>
                   <p>The perfect partners for every plate, from fries to fresh salads.</p>
                 </article>
           </div>
+          <p class="bt-all">
+                  <a class="bt-button" href="#all-products" data-catalog-open
+                    >See all products<span class="bt-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a
+                  >
+                </p>
         </section>
 
         <section
@@ -515,6 +603,256 @@
         </div>
       </footer>
     </div>
-    
+    <dialog class="shop-viewer" data-viewer aria-label="Product photo">
+    <button class="shop-viewer-close" type="button" data-viewer-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button
+      class="shop-viewer-step is-prev"
+      type="button"
+      data-viewer-step="-1"
+      aria-label="Previous piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+    </button>
+    <figure>
+      <img src="" alt="" data-viewer-photo />
+      <figcaption>
+        <span><strong data-viewer-name></strong><em data-viewer-price></em></span>
+        <button class="shop-viewer-add viewer-add" type="button" data-viewer-add>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-viewer-add-label>Add to bag</span>
+  </button>
+      </figcaption>
+    </figure>
+    <button
+      class="shop-viewer-step is-next"
+      type="button"
+      data-viewer-step="1"
+      aria-label="Next piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+    </button>
+  </dialog> <dialog
+    class="catalog"
+    id="all-products"
+    data-catalog
+    aria-labelledby="catalog-title"
+  >
+    <header class="catalog-bar">
+      <button class="catalog-back" type="button" data-catalog-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span>Back to shop</span>
+      </button>
+      <p class="catalog-shop">HotBite</p>
+      <button class="catalog-bag" type="button" data-cart-open aria-label="Bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <div class="catalog-body">
+      <div class="catalog-head">
+        <div>
+          <h2 id="catalog-title">All products</h2>
+          <p>5 pieces. Tap a photo to see it in full.</p>
+        </div>
+        <div class="catalog-sort" role="group" aria-label="Sort products">
+          <button type="button" data-catalog-sort="featured" aria-pressed="true">Featured</button>
+          <button type="button" data-catalog-sort="low" aria-pressed="false">Lowest price</button>
+          <button type="button" data-catalog-sort="high" aria-pressed="false">Highest price</button>
+        </div>
+      </div>
+
+      <ul class="catalog-grid" data-catalog-grid>
+        <li
+              data-order="0"
+              data-price="3500"
+              style="--i: 0"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="0"
+                  aria-label="See Desserts &amp; Beverages in full"
+                >
+                  <img src="/eumasom-samples/designs/bite/reference/s3.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="0"
+                  aria-label="Add Desserts &amp; Beverages to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Desserts &amp; Beverages</h3>
+              <p>₦3,500</p>
+            </li><li
+              data-order="1"
+              data-price="9500"
+              style="--i: 1"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="1"
+                  aria-label="See Signature Dishes in full"
+                >
+                  <img src="/eumasom-samples/designs/bite/reference/p1.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="1"
+                  aria-label="Add Signature Dishes to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Signature Dishes</h3>
+              <p>₦9,500</p>
+            </li><li
+              data-order="2"
+              data-price="7500"
+              style="--i: 2"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="2"
+                  aria-label="See Grill &amp; Kebabs in full"
+                >
+                  <img src="/eumasom-samples/designs/bite/reference/p2.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="2"
+                  aria-label="Add Grill &amp; Kebabs to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Grill &amp; Kebabs</h3>
+              <p>₦7,500</p>
+            </li><li
+              data-order="3"
+              data-price="4500"
+              style="--i: 3"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="3"
+                  aria-label="See Wraps &amp; Sandwiches in full"
+                >
+                  <img src="/eumasom-samples/designs/bite/reference/p3.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="3"
+                  aria-label="Add Wraps &amp; Sandwiches to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Wraps &amp; Sandwiches</h3>
+              <p>₦4,500</p>
+            </li><li
+              data-order="4"
+              data-price="2500"
+              style="--i: 4"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="4"
+                  aria-label="See Sides &amp; Extras in full"
+                >
+                  <img src="/eumasom-samples/designs/bite/reference/s5.jpg" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="4"
+                  aria-label="Add Sides &amp; Extras to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Sides &amp; Extras</h3>
+              <p>₦2,500</p>
+            </li>
+      </ul>
+    </div>
+
+    <p class="catalog-toast" data-catalog-toast role="status" aria-live="polite">
+      <span data-catalog-toast-text>Added to your bag</span>
+      <button type="button" data-cart-open>View bag</button>
+    </p>
+  </dialog>
+            <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
+    <div class="shop-checkout-head">
+      <h2 id="checkout-title" data-checkout-title>Your bag</h2>
+      <button type="button" data-checkout-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="shop-checkout-body">
+      <section data-stage="1">
+        <ul class="plain shop-bag" data-bag></ul>
+      </section>
+      <section data-stage="2" hidden>
+        <p class="shop-hint">This is a preview. Nothing you type here is sent anywhere.</p>
+        <label>Full name<input type="text" autocomplete="off" value="Chiamaka Obi" /></label>
+        <label>Phone number<input type="tel" autocomplete="off" value="0803 000 0000" /></label>
+        <label
+          >Delivery address<input type="text" autocomplete="off" value="14 Admiralty Way, Lekki"
+        /></label>
+      </section>
+      <section data-stage="3" hidden>
+        <div class="shop-pay-options">
+          <button type="button" aria-pressed="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg> Card<small>Verve, Visa, Mastercard</small>
+          </button>
+          <button type="button" aria-pressed="false">
+            Bank transfer<small>Confirmed automatically</small>
+          </button>
+        </div>
+        <div class="shop-card-form" aria-hidden="true">
+          <span>Card number</span><strong>5399 •••• •••• 2041</strong> <span>Expiry</span
+          ><strong>08/28</strong>
+        </div>
+        <p class="shop-hint">Preview only: no payment is taken.</p>
+      </section>
+      <section data-stage="4" hidden>
+        <div class="shop-done">
+          <span class="shop-done-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+          <h3>Payment confirmed</h3>
+          <p data-order-ref></p>
+          <p class="shop-hint">
+            Confirmed by the bank, not a screenshot. Your receipt is on its way.
+          </p>
+        </div>
+      </section>
+      <dl class="shop-totals" data-totals></dl>
+    </div>
+    <div class="shop-checkout-foot">
+      <button class="shop-button" type="button" data-checkout-next data-testid="checkout-next">
+        Checkout
+      </button>
+    </div>
+  </dialog>
+            <script type="application/json" id="shop-data">
+              {"name":"HotBite","seed":"HotBite","delivery":3500,"currency":"NGN","items":[{"name":"Desserts \u0026 Beverages","price":3500,"example":false,"photo":"/eumasom-samples/designs/bite/reference/s3.jpg"},{"name":"Signature Dishes","price":9500,"example":false,"photo":"/eumasom-samples/designs/bite/reference/p1.jpg"},{"name":"Grill \u0026 Kebabs","price":7500,"example":false,"photo":"/eumasom-samples/designs/bite/reference/p2.jpg"},{"name":"Wraps \u0026 Sandwiches","price":4500,"example":false,"photo":"/eumasom-samples/designs/bite/reference/p3.jpg"},{"name":"Sides \u0026 Extras","price":2500,"example":false,"photo":"/eumasom-samples/designs/bite/reference/s5.jpg"}]}
+            </script>
       </body>
     </html>
