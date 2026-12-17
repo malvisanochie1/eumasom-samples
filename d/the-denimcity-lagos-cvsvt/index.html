@@ -26,11 +26,12 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&amp;family=Pinyon+Script&amp;family=Poppins:wght@400;500;600&amp;display=swap" />
         <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=e8881b49a7" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/glam.css?v=cff8a4c8e1" />
+        
+        <link rel="stylesheet" href="/eumasom-samples/assets/glam.css?v=19c1f27af4" />
         <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=3361fd2c35" />
         
-        <script src="/eumasom-samples/assets/demo.js?v=f09040571b" defer></script>
-        <script src="/eumasom-samples/assets/shop.js?v=d4bd8772df" defer></script>
+        <script src="/eumasom-samples/assets/demo.js?v=377b5063d3" defer></script>
+        <script src="/eumasom-samples/assets/shop.js?v=9b01d50259" defer></script>
       </head>
       <body>
         <div class="sample-bar">
@@ -40,9 +41,7 @@
 
     <div class="glam-topbar">
       <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg> Order on WhatsApp</span>
-      <span class="glam-topbar-offer"
-        >Pay by card or transfer, confirmed instantly. <a href="#products">Shop now</a></span
-      >
+      <span class="glam-topbar-offer">Pay by card or transfer, confirmed instantly.</span>
       <span>English</span>
     </div>
 
@@ -51,17 +50,16 @@
         <span class="glam-header-side">Lagos · Delivery nationwide</span>
         <a class="glam-logo" href="#top"><span>TD</span>The Denimcity</a>
         <div class="glam-header-icons">
-          <span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></span>
           <button type="button" data-cart-open data-testid="cart-open" aria-label="Bag">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="glam-count" data-cart-count>0</span>
           </button>
-          <span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/></svg></span>
         </div>
       </div>
-      <nav class="glam-nav" aria-label="Collections">
-        <a href="#products">New arrivals</a>
-        <a href="#products">Tops</a><a href="#products">Jumpsuits</a><a href="#products">Pants</a><a href="#products">Shorts</a>
+      <nav class="glam-nav" aria-label="Sections">
+        <a href="#products">Shop</a>
+        <a href="#arrivals">New arrivals</a>
         <a href="#ask">Ask us</a>
+        <a href="#pay">Payment</a>
         <a href="#owner">Your view</a>
       </nav>
     </header>
@@ -80,22 +78,22 @@
           <img src="hero.webp" srcset="hero-sm.webp 1100w, hero.webp 1600w" sizes="100vw" alt="" fetchpriority="high" />
         </div>
         <div class="glam-hero-strip" data-reveal>
-          <a class="glam-chip" href="#products">
+          <button class="glam-chip" type="button" data-view="0">
                 <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
                 <span>Blue top and denim shorts</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a><a class="glam-chip" href="#products">
+              </button><button class="glam-chip" type="button" data-view="1">
                 <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
                 <span>Denim jumpsuit</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a><a class="glam-chip" href="#products">
+              </button><button class="glam-chip" type="button" data-view="2">
                 <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
                 <span>Draw-string Maxi Denim pants</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a><a class="glam-chip" href="#products">
+              </button><button class="glam-chip" type="button" data-view="3">
                 <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
                 <span>Wide leg denim pants</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a><a class="glam-chip" href="#products">
+              </button><button class="glam-chip" type="button" data-view="4">
                 <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
                 <span>Grey denim pants</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-              </a>
+              </button>
         </div>
       </section>
 
@@ -113,7 +111,7 @@
           <div class="glam-latest-copy">
             <h3>Denim jumpsuit</h3>
             <p>The Denimcity offers female fashion jeans and tops made from quality denim. Based in Lagos we provide a wide size range and a simple DM ordering process. Our pieces are designed for comfort and lasting wear.</p>
-            <a class="glam-button" href="#products">Shop the drop</a>
+            <a class="glam-button" href="#arrivals">See new arrivals</a>
           </div>
         </div>
       </section>
@@ -123,15 +121,26 @@
     <h2 id="products-title">Explore our products</h2>
     <p>Every piece with its price. Add to your bag and pay securely, confirmed at once.</p>
   </div>
-        <div class="glam-tabs" data-reveal>
-          <span class="is-on">Best sellers</span><span>New arrivals</span>
-          <a href="#products">See all products</a>
-        </div>
+        <p class="glam-hint" data-reveal>
+          Drag or swipe to see every piece. Tap one to see it in full.
+        </p>
         <div class="glam-rail-wrap">
           <div class="glam-rail" id="rail-products">
             <article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="0"
+        aria-label="See Blue top and denim shorts in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp"
+          alt=""
+          loading="eager"
+          draggable="false"
+        />
+      </button>
       <span class="glam-badge">New in</span>
       <button
         class="glam-add"
@@ -147,7 +156,19 @@
     <p>₦12,500</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="1"
+        aria-label="See Denim jumpsuit in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp"
+          alt=""
+          loading="eager"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -163,7 +184,19 @@
     <p>₦35,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="2"
+        aria-label="See Draw-string Maxi Denim pants in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp"
+          alt=""
+          loading="eager"
+          draggable="false"
+        />
+      </button>
       <span class="glam-badge">New in</span>
       <button
         class="glam-add"
@@ -179,7 +212,19 @@
     <p>₦34,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="3"
+        aria-label="See Wide leg denim pants in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp"
+          alt=""
+          loading="eager"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -195,7 +240,19 @@
     <p>₦26,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="4"
+        aria-label="See Grey denim pants in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       <span class="glam-badge">New in</span>
       <button
         class="glam-add"
@@ -211,7 +268,19 @@
     <p>₦30,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="5"
+        aria-label="See Denim pants in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -227,7 +296,19 @@
     <p>₦18,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="6"
+        aria-label="See Wide leg jeans in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       <span class="glam-badge">New in</span>
       <button
         class="glam-add"
@@ -243,7 +324,19 @@
     <p>₦35,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="7"
+        aria-label="See Fitted flared jeans in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -259,7 +352,19 @@
     <p>₦24,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="8"
+        aria-label="See Wide leg denim trousers in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       <span class="glam-badge">New in</span>
       <button
         class="glam-add"
@@ -275,7 +380,19 @@
     <p>₦34,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="9"
+        aria-label="See Flared jeans with eyelets in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -291,7 +408,19 @@
     <p>₦27,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="10"
+        aria-label="See Wide leg blue jeans in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       <span class="glam-badge">New in</span>
       <button
         class="glam-add"
@@ -307,7 +436,19 @@
     <p>₦34,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="11"
+        aria-label="See Black wide leg jeans in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -323,7 +464,19 @@
     <p>₦15,000*</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="12"
+        aria-label="See Barrel jeans in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       <span class="glam-badge">New in</span>
       <button
         class="glam-add"
@@ -339,7 +492,19 @@
     <p>₦35,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="13"
+        aria-label="See Statement embellished jeans in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -355,7 +520,19 @@
     <p>₦34,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="14"
+        aria-label="See Denim shorts in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       <span class="glam-badge">New in</span>
       <button
         class="glam-add"
@@ -371,7 +548,19 @@
     <p>₦25,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="15"
+        aria-label="See Wide leg denim pants in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -398,9 +587,16 @@
         </div>
       </section>
 
-      <section class="glam-split glam-arrivals" aria-labelledby="arrivals-title">
+      <section class="glam-split glam-arrivals" id="arrivals" aria-labelledby="arrivals-title">
         <div class="glam-split-photo">
-          <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+          <button
+            class="glam-view"
+            type="button"
+            data-view="3"
+            aria-label="See Wide leg denim pants in full"
+          >
+            <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+          </button>
           <span class="glam-photo-tag">Wide leg denim pants<strong>₦26,000</strong></span>
         </div>
         <div class="glam-split-copy glam-arrivals-copy" data-reveal>
@@ -427,23 +623,23 @@
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Stretchy fit</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Durable wash</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Wide size range</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Local DM service</span></li>
           </ul>
           <div class="glam-mini-row">
-            <a href="#products" class="glam-mini">
+            <button type="button" class="glam-mini" data-view="4">
                   <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
                   <span>Grey denim pants</span>
                   <strong>₦30,000</strong>
-                </a><a href="#products" class="glam-mini">
+                </button><button type="button" class="glam-mini" data-view="5">
                   <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
                   <span>Denim pants</span>
                   <strong>₦18,000</strong>
-                </a><a href="#products" class="glam-mini">
+                </button><button type="button" class="glam-mini" data-view="6">
                   <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
                   <span>Wide leg jeans</span>
                   <strong>₦35,000</strong>
-                </a><a href="#products" class="glam-mini">
+                </button><button type="button" class="glam-mini" data-view="7">
                   <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
                   <span>Fitted flared jeans</span>
                   <strong>₦24,000</strong>
-                </a>
+                </button>
           </div>
           <div class="glam-actions">
             <a class="glam-button" href="#products">Shop new arrivals</a>
@@ -459,7 +655,6 @@
             Your assistant replies on WhatsApp and Instagram from your own catalogue, day and night:
             prices, sizes, delivery and a link to pay.
           </p>
-          <a class="glam-link" href="#products">View details</a>
         </div>
         <div class="glam-split-photo glam-chat-holder">
           <div class="glam-chat" data-chat data-testid="chat-demo" aria-label="Example chat">
@@ -522,7 +717,6 @@
             Every order, payment and item in stock in one place. Snap a new piece, add its price,
             and it is in your shop in seconds.
           </p>
-          <a class="glam-link" href="#owner">View details</a>
         </div>
       </section>
 
@@ -534,45 +728,77 @@
         <div class="glam-rail-wrap">
           <div class="glam-rail glam-reels" id="rail-real">
             <figure class="glam-reel">
-                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                  <a class="glam-pill is-on" href="#products"
-                    >View details</a
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" draggable="false" />
+                  <button
+                    class="glam-pill is-on"
+                    type="button"
+                    data-view="4"
                   >
+                    See it in full
+                  </button>
                 </figure><figure class="glam-reel">
-                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                  <a class="glam-pill" href="#products"
-                    >View details</a
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" draggable="false" />
+                  <button
+                    class="glam-pill"
+                    type="button"
+                    data-view="5"
                   >
+                    See it in full
+                  </button>
                 </figure><figure class="glam-reel">
-                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                  <a class="glam-pill" href="#products"
-                    >View details</a
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" draggable="false" />
+                  <button
+                    class="glam-pill"
+                    type="button"
+                    data-view="6"
                   >
+                    See it in full
+                  </button>
                 </figure><figure class="glam-reel">
-                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                  <a class="glam-pill" href="#products"
-                    >View details</a
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" draggable="false" />
+                  <button
+                    class="glam-pill"
+                    type="button"
+                    data-view="7"
                   >
+                    See it in full
+                  </button>
                 </figure><figure class="glam-reel">
-                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                  <a class="glam-pill" href="#products"
-                    >View details</a
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" draggable="false" />
+                  <button
+                    class="glam-pill"
+                    type="button"
+                    data-view="8"
                   >
+                    See it in full
+                  </button>
                 </figure><figure class="glam-reel">
-                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                  <a class="glam-pill" href="#products"
-                    >View details</a
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" draggable="false" />
+                  <button
+                    class="glam-pill"
+                    type="button"
+                    data-view="9"
                   >
+                    See it in full
+                  </button>
                 </figure><figure class="glam-reel">
-                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                  <a class="glam-pill" href="#products"
-                    >View details</a
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" draggable="false" />
+                  <button
+                    class="glam-pill"
+                    type="button"
+                    data-view="10"
                   >
+                    See it in full
+                  </button>
                 </figure><figure class="glam-reel">
-                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                  <a class="glam-pill" href="#products"
-                    >View details</a
+                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" draggable="false" />
+                  <button
+                    class="glam-pill"
+                    type="button"
+                    data-view="11"
                   >
+                    See it in full
+                  </button>
                 </figure>
           </div>
           <div class="glam-arrows">
@@ -601,25 +827,33 @@
             <article class="glam-review" data-reveal>
                   <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
                   <h3>Blue top and denim shorts</h3>
-                  <a href="#products">View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                  <button type="button" data-view="0">
+                    View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </button>
                   <blockquote>"Delivered the next day, exactly like the picture."</blockquote>
                   <p><span>A</span>Adaeze O.<small>Example customer</small></p>
                 </article><article class="glam-review" data-reveal>
                   <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
                   <h3>Denim jumpsuit</h3>
-                  <a href="#products">View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                  <button type="button" data-view="1">
+                    View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </button>
                   <blockquote>"Paid by card and got my confirmation at once. No back and forth."</blockquote>
                   <p><span>T</span>Tola B.<small>Example customer</small></p>
                 </article><article class="glam-review" data-reveal>
                   <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
                   <h3>Draw-string Maxi Denim pants</h3>
-                  <a href="#products">View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                  <button type="button" data-view="2">
+                    View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </button>
                   <blockquote>"They answered my size question at midnight. Ordered right away."</blockquote>
                   <p><span>C</span>Chioma E.<small>Example customer</small></p>
                 </article><article class="glam-review" data-reveal>
                   <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
                   <h3>Wide leg denim pants</h3>
-                  <a href="#products">View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                  <button type="button" data-view="3">
+                    View product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </button>
                   <blockquote>"Quality is top. My second order already."</blockquote>
                   <p><span>K</span>Kemi A.<small>Example customer</small></p>
                 </article>
@@ -643,13 +877,13 @@
         <div class="glam-ways">
           <a class="glam-way is-wide" href="#products" data-reveal>
                 <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                <span>Order online<small>View more</small></span>
-              </a><a class="glam-way" href="#products" data-reveal>
+                <span>Order online<small>Shop every piece</small></span>
+              </a><a class="glam-way" href="#ask" data-reveal>
                 <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                <span>Order on WhatsApp<small>View more</small></span>
-              </a><a class="glam-way" href="#products" data-reveal>
+                <span>Order on WhatsApp<small>Ask us anything</small></span>
+              </a><a class="glam-way" href="#pay" data-reveal>
                 <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                <span>Delivery nationwide<small>View more</small></span>
+                <span>Delivery nationwide<small>How paying works</small></span>
               </a>
         </div>
       </section>
@@ -663,7 +897,19 @@
           <div class="glam-rail" id="rail-recommended">
             <article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="15"
+        aria-label="See Wide leg denim pants in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -679,7 +925,19 @@
     <p>₦34,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="14"
+        aria-label="See Denim shorts in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -695,7 +953,19 @@
     <p>₦25,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="13"
+        aria-label="See Statement embellished jeans in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -711,7 +981,19 @@
     <p>₦34,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="12"
+        aria-label="See Barrel jeans in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -727,7 +1009,19 @@
     <p>₦35,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="11"
+        aria-label="See Black wide leg jeans in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -743,7 +1037,19 @@
     <p>₦15,000*</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="10"
+        aria-label="See Wide leg blue jeans in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -759,7 +1065,19 @@
     <p>₦34,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="9"
+        aria-label="See Flared jeans with eyelets in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -775,7 +1093,19 @@
     <p>₦27,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="8"
+        aria-label="See Wide leg denim trousers in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -791,7 +1121,19 @@
     <p>₦34,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="7"
+        aria-label="See Fitted flared jeans in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -807,7 +1149,19 @@
     <p>₦24,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="6"
+        aria-label="See Wide leg jeans in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -823,7 +1177,19 @@
     <p>₦35,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="5"
+        aria-label="See Denim pants in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -839,7 +1205,19 @@
     <p>₦18,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="4"
+        aria-label="See Grey denim pants in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp"
+          alt=""
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -855,7 +1233,19 @@
     <p>₦30,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="3"
+        aria-label="See Wide leg denim pants in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp"
+          alt=""
+          loading="eager"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -871,7 +1261,19 @@
     <p>₦26,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="2"
+        aria-label="See Draw-string Maxi Denim pants in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp"
+          alt=""
+          loading="eager"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -887,7 +1289,19 @@
     <p>₦34,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="1"
+        aria-label="See Denim jumpsuit in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp"
+          alt=""
+          loading="eager"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -903,7 +1317,19 @@
     <p>₦35,000</p>
   </article><article class="glam-product">
     <div class="glam-product-photo">
-      <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
+      <button
+        class="glam-view"
+        type="button"
+        data-view="0"
+        aria-label="See Blue top and denim shorts in full"
+      >
+        <img
+          src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp"
+          alt=""
+          loading="eager"
+          draggable="false"
+        />
+      </button>
       
       <button
         class="glam-add"
@@ -930,12 +1356,12 @@
         </div>
       </section>
 
-      <section class="glam-split glam-care">
+      <section class="glam-split glam-care" id="pay" aria-labelledby="pay-care-title">
         <div class="glam-split-photo">
           <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
         </div>
         <div class="glam-split-copy" data-reveal>
-          <h2>Paid means paid</h2>
+          <h2 id="pay-care-title">Paid means paid</h2>
           <p>
             Customers pay at checkout with Verve, Visa, Mastercard or a bank transfer. Payment is
             confirmed by the bank itself, never a screenshot, so no more fake alerts.
@@ -943,7 +1369,6 @@
           <p class="glam-marks">
             <span>Verve</span><span>Visa</span><span>Mastercard</span><span>Transfer</span>
           </p>
-          <a class="glam-link" href="#products">View details</a>
         </div>
       </section>
 
@@ -954,9 +1379,6 @@
         <ul class="glam-why-list" data-reveal>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8.5h14V12M12 8v12.5M12 8c-1.5-3.5-5.5-3.5-5.5-1.2S10 8 12 8zm0 0c1.5-3.5 5.5-3.5 5.5-1.2S14 8 12 8z"/></svg><span>New drops weekly</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg><span>Loved by our customers</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg><span>Pay by card or transfer</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 9.5h4l3 3.5v3h-7"/><circle cx="7" cy="17.5" r="1.7"/><circle cx="17.5" cy="17.5" r="1.7"/></svg><span>Delivery nationwide</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5.5c0 4.4 3 8 7 9.5 4-1.5 7-5.1 7-9.5V6z"/><path d="m9 12 2.2 2.2L15 10"/></svg><span>No fake alerts</span></li>
         </ul>
-        <p class="glam-centre">
-          <a class="glam-link" href="#products">See our shop <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </p>
       </section>
 
       <section class="glam-section" aria-labelledby="pay-title">
@@ -983,41 +1405,77 @@
                     <h3>Blue top and denim shorts</h3>
                     <time>This week</time>
                   </div>
-                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  <button
+                    class="glam-view"
+                    type="button"
+                    data-view="0"
+                    aria-label="See Blue top and denim shorts in full"
+                  >
+                    <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" draggable="false" />
+                  </button>
                   <p>
                     Just in at The Denimcity, from ₦12,500. Order before it sells out.
                   </p>
-                  <a href="#products">Shop now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                  <button type="button" data-add="0">
+                    Add to bag <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </button>
                 </article><article class="glam-note-card">
                   <div>
                     <h3>Denim jumpsuit</h3>
                     <time>Last week</time>
                   </div>
-                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  <button
+                    class="glam-view"
+                    type="button"
+                    data-view="1"
+                    aria-label="See Denim jumpsuit in full"
+                  >
+                    <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" draggable="false" />
+                  </button>
                   <p>
                     A customer favourite, back in stock. Tap to add it to your bag.
                   </p>
-                  <a href="#products">Shop now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                  <button type="button" data-add="1">
+                    Add to bag <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </button>
                 </article><article class="glam-note-card">
                   <div>
                     <h3>Draw-string Maxi Denim pants</h3>
                     <time>This month</time>
                   </div>
-                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  <button
+                    class="glam-view"
+                    type="button"
+                    data-view="2"
+                    aria-label="See Draw-string Maxi Denim pants in full"
+                  >
+                    <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" draggable="false" />
+                  </button>
                   <p>
                     Just in at The Denimcity, from ₦34,000. Order before it sells out.
                   </p>
-                  <a href="#products">Shop now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                  <button type="button" data-add="2">
+                    Add to bag <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </button>
                 </article><article class="glam-note-card">
                   <div>
                     <h3>Wide leg denim pants</h3>
                     <time>This month</time>
                   </div>
-                  <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  <button
+                    class="glam-view"
+                    type="button"
+                    data-view="3"
+                    aria-label="See Wide leg denim pants in full"
+                  >
+                    <img src="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp" srcset="/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4-sm.webp 1100w, /eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" draggable="false" />
+                  </button>
                   <p>
                     A customer favourite, back in stock. Tap to add it to your bag.
                   </p>
-                  <a href="#products">Shop now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                  <button type="button" data-add="3">
+                    Add to bag <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </button>
                 </article>
           </div>
           <div class="glam-arrows">
@@ -1055,15 +1513,15 @@
       <div class="glam-footer-cols">
         <div>
           <h3>Shop</h3>
-          <a href="#products">Tops</a><a href="#products">Jumpsuits</a><a href="#products">Pants</a><a href="#products">Shorts</a>
+          <a href="#products">All products</a><a href="#arrivals">New arrivals</a>
         </div>
         <div>
           <h3>Help</h3>
-          <a href="#ask">Ask us</a><a href="#products">Delivery</a><a href="#products">Payment</a>
+          <a href="#ask">Ask us</a><a href="#pay">Delivery and payment</a>
         </div>
         <div>
           <h3>The Denimcity</h3>
-          <a href="#top">About</a><a href="#owner">For the owner</a>
+          <a href="#owner">For the owner</a>
         </div>
         <div>
           <h3>Pay with</h3>
@@ -1072,6 +1530,35 @@
       </div>
       <p class="glam-copy">© 2026 The Denimcity. Sample shop by Eumasom.</p>
     </footer>
+
+    <dialog class="glam-viewer" data-viewer aria-label="Product photo">
+      <button class="glam-viewer-close" type="button" data-viewer-close aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <button
+        class="glam-viewer-step is-prev"
+        type="button"
+        data-viewer-step="-1"
+        aria-label="Previous piece"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      </button>
+      <figure>
+        <img src="" alt="" data-viewer-photo />
+        <figcaption>
+          <span><strong data-viewer-name></strong><em data-viewer-price></em></span>
+          <button class="glam-button" type="button" data-viewer-add>Add to bag</button>
+        </figcaption>
+      </figure>
+      <button
+        class="glam-viewer-step is-next"
+        type="button"
+        data-viewer-step="1"
+        aria-label="Next piece"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    </dialog>
 
     <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
     <div class="shop-checkout-head">
@@ -1124,7 +1611,7 @@
     </div>
   </dialog>
     <script type="application/json" id="shop-data">
-      {"name":"The Denimcity","seed":"the-denimcity-lagos-cvsvt","delivery":3500,"items":[{"name":"Blue top and denim shorts","price":12500},{"name":"Denim jumpsuit","price":35000},{"name":"Draw-string Maxi Denim pants","price":34000},{"name":"Wide leg denim pants","price":26000},{"name":"Grey denim pants","price":30000},{"name":"Denim pants","price":18000},{"name":"Wide leg jeans","price":35000},{"name":"Fitted flared jeans","price":24000},{"name":"Wide leg denim trousers","price":34000},{"name":"Flared jeans with eyelets","price":27000},{"name":"Wide leg blue jeans","price":34000},{"name":"Black wide leg jeans","price":15000},{"name":"Barrel jeans","price":35000},{"name":"Statement embellished jeans","price":34000},{"name":"Denim shorts","price":25000},{"name":"Wide leg denim pants","price":34000}]}
+      {"name":"The Denimcity","seed":"the-denimcity-lagos-cvsvt","delivery":3500,"items":[{"name":"Blue top and denim shorts","price":12500,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-1.webp"},{"name":"Denim jumpsuit","price":35000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-2.webp"},{"name":"Draw-string Maxi Denim pants","price":34000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-3.webp"},{"name":"Wide leg denim pants","price":26000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-4.webp"},{"name":"Grey denim pants","price":30000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-5.webp"},{"name":"Denim pants","price":18000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-6.webp"},{"name":"Wide leg jeans","price":35000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-7.webp"},{"name":"Fitted flared jeans","price":24000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-8.webp"},{"name":"Wide leg denim trousers","price":34000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-9.webp"},{"name":"Flared jeans with eyelets","price":27000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-10.webp"},{"name":"Wide leg blue jeans","price":34000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-11.webp"},{"name":"Black wide leg jeans","price":15000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-12.webp"},{"name":"Barrel jeans","price":35000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-13.webp"},{"name":"Statement embellished jeans","price":34000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-14.webp"},{"name":"Denim shorts","price":25000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-15.webp"},{"name":"Wide leg denim pants","price":34000,"photo":"/eumasom-samples/d/the-denimcity-lagos-cvsvt/photo-16.webp"}]}
     </script>
       </body>
     </html>
