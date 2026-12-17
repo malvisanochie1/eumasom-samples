@@ -1,0 +1,520 @@
+<!doctype html>
+    <html
+      lang="en-NG"
+      data-template="bite"
+      
+      
+      class="no-js"
+    >
+      <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <!-- Kept out of search engines on every host, including ones that cannot send headers. -->
+        <meta name="robots" content="noindex, nofollow, noarchive" />
+        <title>Bite · design reference</title>
+        <meta name="description" content="The reference design for the Bite restaurant template." />
+        <meta name="theme-color" content="#17150f" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Bite · design reference" />
+        <meta property="og:description" content="The reference design for the Bite restaurant template." />
+        
+        
+        <link rel="icon" href="/eumasom-samples/assets/favicon.svg?v=9ffccbf7f7" type="image/svg+xml" />
+        <link rel="icon" href="/eumasom-samples/assets/favicon-32.png?v=99d11c6aa5" sizes="32x32" type="image/png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;display=swap" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=e8881b49a7" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=9da3d3bba6" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/bite.css?v=aaa2f25c58" />
+        
+        
+        <script src="/eumasom-samples/assets/demo.js?v=d8750f0536" defer></script>
+        <script src="/eumasom-samples/assets/shop.js?v=45edc8acab" defer></script>
+      </head>
+      <body>
+        
+    <div class="bt-page">
+      <header class="bt-head">
+        <div class="bt-head-inner">
+          <a class="bt-brand" href="#top" aria-label="HotBite, back to the top"
+            ><span class="bt-logo "
+    ><span class="bt-logo-name">HotBite</span
+    ><sup aria-hidden="true">®</sup><svg
+      class="bt-logo-swoosh"
+      viewBox="0 0 120 14"
+      aria-hidden="true"
+    >
+      <path
+        d="M2 4c20 3 38 4.5 56 4.5S96 7 118 3.5"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.4"
+        stroke-linecap="round"
+      />
+      <path
+        d="m52 8 6 5 6-5"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.2"
+        stroke-linejoin="round"
+      /></svg
+  ></span></a
+          >
+          <nav class="bt-nav" aria-label="Main">
+            <a href="#about">About</a><a href="#products">Products</a><a href="#jobs">Jobs</a><a href="#locations">Locations</a><a href="#contact">Contact</a>
+          </nav>
+          <div class="bt-head-actions">
+            <a class="bt-button bt-order" href="#products"
+              >Order Now<span class="bt-bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 8h13l-1 12h-11z" fill="currentColor" stroke="none"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" /></svg></span></a
+            >
+            
+          </div>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="bt-hero" style="--bt-hero-bg: url('/eumasom-samples/designs/bite/art/hero-bg.jpg')">
+          <div class="bt-hero-inner">
+            <div class="bt-hero-copy">
+              <h1>Authentic Flavors, Unforgettable Experience!</h1>
+              <p>Freshly prepared, mouthwatering dishes made with love. Explore our menu and taste the difference!</p>
+              <a class="bt-button" href="#products" data-testid="hero-shop"
+                >Order Now<span class="bt-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a
+              >
+            </div>
+            <div class="bt-hero-dish ">
+              <img class="bt-smoke" src="/eumasom-samples/designs/bite/art/smoke.webp" alt="" />
+              <img class="bt-dish" src="/eumasom-samples/designs/bite/art/burger.webp" alt="" fetchpriority="high" />
+            </div>
+          </div>
+        </section>
+
+        <section class="bt-about" id="about">
+          <img class="bt-art bt-chef" src="/eumasom-samples/designs/bite/art/chef1.webp" alt="" loading="lazy" />
+          <div class="bt-about-inner">
+            <div class="bt-polaroids">
+              <img src="/eumasom-samples/designs/bite/reference/a1.jpg" alt="" loading="lazy" />
+              <img src="/eumasom-samples/designs/bite/reference/a2.jpg" alt="" loading="lazy" />
+            </div>
+            <div class="bt-about-copy">
+              <p class="bt-label">About us</p>
+              <h2>Passion for Great Food, Served with Love</h2>
+              <p>At [Restaurant Name], we bring you the finest flavors inspired by [cuisine type], crafted with high-quality ingredients, traditional recipes, and a passion for excellent service. Whether you&#39;re craving [signature dishes] or seeking a cozy spot to enjoy with loved ones, we&#39;ve got you covered. Welcome to a place where food meets passion!</p>
+            </div>
+          </div>
+          <img class="bt-art bt-waiter" src="/eumasom-samples/designs/bite/art/waiter.webp" alt="" loading="lazy" />
+        </section>
+
+        <section class="bt-products" id="products" data-carousel-root>
+          <div class="bt-intro">
+            <p class="bt-label">Our Products</p>
+            <h2>Delicious Choices, Made Just for You</h2>
+            <p>Explore our carefully curated menu with fresh ingredients and bold flavors.</p>
+          </div>
+          <div
+            class="bt-cards"
+            data-carousel
+            data-carousel-start="1"
+            tabindex="0"
+            aria-label="Delicious Choices, Made Just for You"
+          >
+            <article class="bt-card">
+                  <a class="bt-card-photo" href="#products">
+                          <img src="/eumasom-samples/designs/bite/reference/s3.jpg" alt="" loading="lazy" />
+                          <span class="bt-card-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+                        </a>
+                  <h3>Desserts &amp; Beverages</h3>
+                  <p>Sweet treats and cool drinks to round off every meal.</p>
+                </article><article class="bt-card">
+                  <a class="bt-card-photo" href="#products">
+                          <img src="/eumasom-samples/designs/bite/reference/p1.jpg" alt="" loading="lazy" />
+                          <span class="bt-card-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+                        </a>
+                  <h3>Signature Dishes</h3>
+                  <p>Must-try specialties crafted with authentic flavors and premium ingredients.</p>
+                </article><article class="bt-card">
+                  <a class="bt-card-photo" href="#products">
+                          <img src="/eumasom-samples/designs/bite/reference/p2.jpg" alt="" loading="lazy" />
+                          <span class="bt-card-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+                        </a>
+                  <h3>Grill &amp; Kebabs</h3>
+                  <p>Juicy, flame-grilled perfection cooked to bring out rich flavors.</p>
+                </article><article class="bt-card">
+                  <a class="bt-card-photo" href="#products">
+                          <img src="/eumasom-samples/designs/bite/reference/p3.jpg" alt="" loading="lazy" />
+                          <span class="bt-card-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+                        </a>
+                  <h3>Wraps &amp; Sandwiches</h3>
+                  <p>Quick, tasty, and packed with fresh ingredients for ultimate satisfaction</p>
+                </article><article class="bt-card">
+                  <a class="bt-card-photo" href="#products">
+                          <img src="/eumasom-samples/designs/bite/reference/s5.jpg" alt="" loading="lazy" />
+                          <span class="bt-card-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+                        </a>
+                  <h3>Sides &amp; Extras</h3>
+                  <p>The perfect partners for every plate, from fries to fresh salads.</p>
+                </article>
+          </div>
+        </section>
+
+        <section
+                class="bt-team"
+                id="jobs"
+                style="--bt-team-bg: url('/eumasom-samples/designs/bite/art/jobs-bg.jpg')"
+              >
+                <img class="bt-team-food" src="/eumasom-samples/designs/bite/art/chicken.webp" alt="" loading="lazy" />
+                <div class="bt-intro">
+                  <p class="bt-label">Jobs</p>
+                  <h2>Join Our Team!</h2>
+                  <p>Passionate about great food and excellent service? We&#39;re hiring!</p>
+                </div>
+                <div class="bt-team-body">
+                  <form class="bt-filters" data-preview-form>
+                    <label
+                      >Search<input type="search" placeholder="Find your ideal job role" /></label
+                    ><label
+                      >Location<span class="bt-select"
+                        ><select aria-label="Location">
+                          <option>Choose your preferred location</option>
+                        </select>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span
+                      ></label
+                    ><label
+                      >Job type<span class="bt-select"
+                        ><select aria-label="Job type">
+                          <option>Select employment type</option>
+                        </select>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span
+                      ></label
+                    >
+                  </form>
+                  <ul class="bt-jobs">
+                    <li>
+                          <div>
+                            <h3>Kitchen Staff</h3>
+                            <p>Craft delicious meals and bring flavors to life.</p>
+                            <p class="bt-job-meta">
+                              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Hanover</span
+                              ><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Full-time</span>
+                            </p>
+                          </div>
+                          <a class="bt-button" href="#contact">Apply Now<span class="bt-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a>
+                        </li><li>
+                          <div>
+                            <h3>Cashiers</h3>
+                            <p>Be the friendly face that welcomes our guests.</p>
+                            <p class="bt-job-meta">
+                              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Hanover</span
+                              ><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Full-time</span>
+                            </p>
+                          </div>
+                          <a class="bt-button" href="#contact">Apply Now<span class="bt-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a>
+                        </li><li>
+                          <div>
+                            <h3>Delivery Drivers</h3>
+                            <p>Bring happiness straight to customers&#39; doors.</p>
+                            <p class="bt-job-meta">
+                              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Hanover</span
+                              ><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Part-time</span>
+                            </p>
+                          </div>
+                          <a class="bt-button" href="#contact">Apply Now<span class="bt-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a>
+                        </li><li>
+                          <div>
+                            <h3>Restaurant Managers</h3>
+                            <p>Lead a team and shape our success.</p>
+                            <p class="bt-job-meta">
+                              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Hanover</span
+                              ><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Full-time</span>
+                            </p>
+                          </div>
+                          <a class="bt-button" href="#contact">Apply Now<span class="bt-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a>
+                        </li>
+                  </ul>
+                </div>
+              </section>
+        
+
+        <section class="bt-dishes" id="menu">
+          <div class="bt-intro">
+            <p class="bt-label">Our Menu</p>
+            <h2>The Choice is Yours</h2>
+            <p>At [Restaurant Name], we know that great food is all about variety. Whether you&#39;re a meat lover, a fan of crispy bites, or all about fresh veggies, we&#39;ve got something special for you.</p>
+          </div>
+          <div class="bt-tabs" role="tablist" aria-label="The Choice is Yours" data-tabs>
+            <button
+                  type="button"
+                  role="tab"
+                  id="bt-tab-0"
+                  aria-controls="bt-panel-0"
+                  aria-selected="true"
+                  tabindex="0"
+                >
+                  Grilled
+                </button><button
+                  type="button"
+                  role="tab"
+                  id="bt-tab-1"
+                  aria-controls="bt-panel-1"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Crunchy
+                </button><button
+                  type="button"
+                  role="tab"
+                  id="bt-tab-2"
+                  aria-controls="bt-panel-2"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Classic
+                </button><button
+                  type="button"
+                  role="tab"
+                  id="bt-tab-3"
+                  aria-controls="bt-panel-3"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Veggie Delight
+                </button>
+          </div>
+          <div
+                class="bt-dish-panel"
+                role="tabpanel"
+                id="bt-panel-0"
+                aria-labelledby="bt-tab-0"
+                
+              >
+                <div class="bt-dish-copy">
+                  <h3>Grilled</h3>
+                  <p class="bt-strong">Available As: Wrap, Bowl, Box</p>
+                  <p>Indulge in the perfect balance of crispy and cheesy with our Cheesy Crunch Wrap. Melted cheese meets fresh veggies and a touch of spice, all wrapped in a warm tortilla or served in a convenient box. Perfect for a quick bite or a satisfying meal!</p>
+                  <p class="bt-strong">Ingredients: Crispy tortilla, melted cheese, fresh salad, signature sauce, and a side of golden fries.</p>
+                </div>
+                <div class="bt-dish-photos">
+                  <img src="/eumasom-samples/designs/bite/reference/m1.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/m2.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/m3.jpg" alt="" loading="lazy" />
+                </div>
+              </div><div
+                class="bt-dish-panel"
+                role="tabpanel"
+                id="bt-panel-1"
+                aria-labelledby="bt-tab-1"
+                hidden
+              >
+                <div class="bt-dish-copy">
+                  <h3>Crunchy</h3>
+                  <p class="bt-strong">Available As: Box, Bucket</p>
+                  <p>Golden, crackling and juicy inside: our crispy chicken is seasoned with a house blend of spices and fried to order, so every bite crunches.</p>
+                  <p class="bt-strong">Ingredients: Crispy chicken, house spice blend, dipping sauce, and golden fries.</p>
+                </div>
+                <div class="bt-dish-photos">
+                  <img src="/eumasom-samples/designs/bite/reference/p2.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/s5.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/m3.jpg" alt="" loading="lazy" />
+                </div>
+              </div><div
+                class="bt-dish-panel"
+                role="tabpanel"
+                id="bt-panel-2"
+                aria-labelledby="bt-tab-2"
+                hidden
+              >
+                <div class="bt-dish-copy">
+                  <h3>Classic</h3>
+                  <p class="bt-strong">Available As: Plate, Box</p>
+                  <p>The favourites that never go out of style, cooked the way they should be and served generously, for a meal that feels like home.</p>
+                  <p class="bt-strong">Ingredients: Flame-grilled meat, fresh salad, warm bread, and our signature sauce.</p>
+                </div>
+                <div class="bt-dish-photos">
+                  <img src="/eumasom-samples/designs/bite/reference/p1.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/m1.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/s5.jpg" alt="" loading="lazy" />
+                </div>
+              </div><div
+                class="bt-dish-panel"
+                role="tabpanel"
+                id="bt-panel-3"
+                aria-labelledby="bt-tab-3"
+                hidden
+              >
+                <div class="bt-dish-copy">
+                  <h3>Veggie Delight</h3>
+                  <p class="bt-strong">Available As: Wrap, Bowl</p>
+                  <p>Fresh, colourful and full of flavour: crisp vegetables, grains and sauces brought together for a meal that is light but filling.</p>
+                  <p class="bt-strong">Ingredients: Seasonal vegetables, sweetcorn, fresh herbs, and a zesty dressing.</p>
+                </div>
+                <div class="bt-dish-photos">
+                  <img src="/eumasom-samples/designs/bite/reference/m2.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/p3.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/m3.jpg" alt="" loading="lazy" />
+                </div>
+              </div>
+        </section>
+
+        <section class="bt-places" id="locations">
+          <div class="bt-map">
+            <img src="/eumasom-samples/designs/bite/art/map.webp" alt="" loading="lazy" />
+            <span
+              class="bt-map-pin"
+              style="left: 55.8%; top: 47.6%"
+              aria-hidden="true"
+              ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span
+            >
+          </div>
+          <div class="bt-places-copy">
+            <p class="bt-label">Location</p>
+            <h2>Find a [Restaurant Name] Near You!</h2>
+            <a
+              class="bt-button bt-caps"
+              href="#contact"
+              
+              >Get Directions<span class="bt-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a
+            >
+            <ul class="bt-branches">
+              <li class="is-on">
+                    <strong>Downtown Branch</strong><span>123 Main Street, Berlin, 10115</span>
+                  </li><li >
+                    <strong>Riverside Outlet</strong><span>45 River Road, Hamburg, 20095</span>
+                  </li><li >
+                    <strong>City Center Spot</strong><span>78 Market Square, Munich, 80331</span>
+                  </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="bt-social" id="social">
+          <img class="bt-art bt-chef-two" src="/eumasom-samples/designs/bite/art/chef2.webp" alt="" loading="lazy" />
+          <div class="bt-intro">
+            <p class="bt-label">Social Media</p>
+            <h2>Follow Us &amp; Stay Connected</h2>
+            <p>Get the latest updates, special offers, and mouthwatering food photos!</p>
+          </div>
+          <div class="bt-mosaic">
+            <img src="/eumasom-samples/designs/bite/reference/s1.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/s2.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/s3.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/s4.jpg" alt="" loading="lazy" /><img src="/eumasom-samples/designs/bite/reference/s5.jpg" alt="" loading="lazy" />
+          </div>
+        </section>
+
+        <section
+          class="bt-contact"
+          id="contact"
+          style="--bt-contact-bg: url('/eumasom-samples/designs/bite/art/contact-bg.jpg')"
+        >
+          <div class="bt-contact-inner">
+            <aside class="bt-details">
+              <img class="bt-details-food" src="/eumasom-samples/designs/bite/art/sushi.webp" alt="" loading="lazy" />
+              <h3>Contact Details</h3>
+              <p class="bt-details-name">Wendys</p>
+              <ul>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>456 Sunset Blvd, CA 90028, Los Angeles</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+1 (123) 456-7890</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg>contact@restaurantname.com</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Mon - Sun | 12:00 PM - 11:00 PM</li>
+              </ul>
+            </aside>
+            <div class="bt-form-side">
+              <div class="bt-intro">
+                <p class="bt-label">Contact Us</p>
+                <h2>Get in Touch with Us!</h2>
+              </div>
+              <form class="bt-form" data-preview-form>
+                <label
+                  >First name<input type="text" value="Alexandre"
+                /></label>
+                <label>Last name<input type="text" value="Gobert" /></label>
+                <label>Email<input type="email" value="helloalexandre@gmail.com" /></label>
+                <label
+                  >Phone Number<span class="bt-phone"
+                    ><span class="bt-flag" aria-hidden="true"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><input
+                      type="tel"
+                      value="+1 (203) 868-0023"
+                      aria-label="Phone number" /></span
+                ></label>
+                <label class="bt-wide"
+                  >Message<textarea rows="4" placeholder="Write your message..."></textarea>
+                </label>
+                <button class="bt-send bt-wide" type="submit">Send Message</button>
+              </form>
+            </div>
+          </div>
+          <div class="bt-stores-wrap" data-carousel-root>
+                  <div class="bt-stores-bar" aria-hidden="true">
+                    <span data-carousel-progress></span>
+                  </div>
+                  <div class="bt-stores" data-carousel tabindex="0" aria-label="Our restaurants">
+                    <figure class="bt-store">
+                          <img src="/eumasom-samples/designs/bite/reference/st1.jpg" alt="" loading="lazy" />
+                          <figcaption>
+                            <strong>New York</strong><span>123 Main Street, NY 10001</span>
+                          </figcaption>
+                        </figure><figure class="bt-store">
+                          <img src="/eumasom-samples/designs/bite/reference/st2.jpg" alt="" loading="lazy" />
+                          <figcaption>
+                            <strong>Los Angeles</strong><span>456 Sunset Blvd, CA 90028</span>
+                          </figcaption>
+                        </figure><figure class="bt-store">
+                          <img src="/eumasom-samples/designs/bite/reference/st3.jpg" alt="" loading="lazy" />
+                          <figcaption>
+                            <strong>Chicago</strong><span>789 Michigan Ave, IL 60611</span>
+                          </figcaption>
+                        </figure><figure class="bt-store">
+                          <img src="/eumasom-samples/designs/bite/reference/st4.jpg" alt="" loading="lazy" />
+                          <figcaption>
+                            <strong>Miami</strong><span>Opening Soon!</span>
+                          </figcaption>
+                        </figure>
+                  </div>
+                </div>
+        </section>
+      </main>
+
+      <footer class="bt-foot">
+        <div class="bt-foot-inner">
+          <div class="bt-foot-brand">
+            <span class="bt-logo "
+    ><span class="bt-logo-name">HotBite</span
+    ><sup aria-hidden="true">®</sup><svg
+      class="bt-logo-swoosh"
+      viewBox="0 0 120 14"
+      aria-hidden="true"
+    >
+      <path
+        d="M2 4c20 3 38 4.5 56 4.5S96 7 118 3.5"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.4"
+        stroke-linecap="round"
+      />
+      <path
+        d="m52 8 6 5 6-5"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.2"
+        stroke-linejoin="round"
+      /></svg
+  ></span>
+            <p>🔥 Great Food, Amazing Experience - Visit Us Today!</p>
+          </div>
+          <nav class="bt-foot-list" aria-label="Pages">
+            <h3>Pages</h3>
+            <a href="#about">About</a><a href="#products">Products</a><a href="#jobs">Jobs</a><a href="#locations">Locations</a><a href="#contact">Contact</a>
+          </nav>
+          <nav class="bt-foot-list" aria-label="Products">
+            <h3>Product</h3>
+            <a href="#products">Grill &amp; Kebabs</a><a href="#products">Wraps &amp; Sandwiches</a><a href="#products">Sides &amp; Extras</a><a href="#products">Desserts &amp; Beverages</a><a href="#contact">Contact</a>
+          </nav>
+          <form class="bt-subscribe" data-preview-form>
+            <h3>Subscribe for exclusive deals and updates</h3>
+            <div>
+              <input type="email" placeholder="Enter your e-mail" aria-label="Email" />
+              <button class="bt-button" type="submit">Subscribe<span class="bt-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></button>
+            </div>
+          </form>
+        </div>
+        <div class="bt-foot-base">
+          <p class="bt-follow">
+            Follow Us
+            <a href="#social" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.9zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a>
+            <a href="#social" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.1v3h2.5V21z"/></svg></a>
+            <a href="#social" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a>
+          </p>
+          <p class="bt-legal"><span>Privacy Policy</span><span>Terms &amp; Conditions</span></p>
+        </div>
+      </footer>
+    </div>
+    
+      </body>
+    </html>
