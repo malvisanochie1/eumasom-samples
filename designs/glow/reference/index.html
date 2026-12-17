@@ -26,11 +26,11 @@
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fondamento&amp;family=Lora&amp;family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&amp;display=swap" />
         <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=e8881b49a7" />
         <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=3361fd2c35" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/glow.css?v=f5b9e3c873" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/glow.css?v=db97fbf781" />
         
         
         <script src="/eumasom-samples/assets/demo.js?v=377b5063d3" defer></script>
-        <script src="/eumasom-samples/assets/shop.js?v=ca7878ba70" defer></script>
+        <script src="/eumasom-samples/assets/shop.js?v=37d55788cb" defer></script>
       </head>
       <body>
         
@@ -135,7 +135,6 @@
       <section class="gw-half" aria-labelledby="story-one-title">
         <div class="gw-half-photo">
           <img src="/eumasom-samples/designs/glow/reference/split1.jpg" alt="" loading="eager" />
-          
         </div>
         <div class="gw-half-copy">
           <h2 id="story-one-title">Hair care products that will transform your locks</h2>
@@ -206,54 +205,93 @@
         </div>
       </section>
 
-      <section class="gw-reviews" id="reviews" aria-labelledby="reviews-title">
-        <h2 class="gw-heading" id="reviews-title">Testimonials</h2>
-        <div class="gw-quotes">
-          <figure>
-                <img
-                        class="gw-avatar"
-                        src="/eumasom-samples/designs/glow/reference/av1.jpg"
-                        alt=""
-                        loading="eager"
-                      />
-                <blockquote>"I&#39;ve been shopping at Glamore Glows for my hair care products for years, and I highly recommend Glamore Glows to anyone looking for high-quality hair care products and excellent customer service."</blockquote>
-                <figcaption>— Sandra</figcaption>
-              </figure><figure>
-                <img
-                        class="gw-avatar"
-                        src="/eumasom-samples/designs/glow/reference/av2.jpg"
-                        alt=""
-                        loading="eager"
-                      />
-                <blockquote>"I&#39;m so glad I found Glamore Glows! I have curly hair, and it can be difficult to find products that work well for me, but with Glamore Glows, I was able to find a routine that is perfect for my hair. My curls are now more defined and manageable than ever before. I&#39;m so grateful for their help."</blockquote>
-                <figcaption>— Grace</figcaption>
-              </figure><figure>
-                <img
-                        class="gw-avatar"
-                        src="/eumasom-samples/designs/glow/reference/av3.jpg"
-                        alt=""
-                        loading="eager"
-                      />
-                <blockquote>"I love shopping at Glamore Glows for my hair care products! They have a wide selection of products to choose from. I especially appreciate that they carry a variety of natural and organic hair care products. I highly recommend them to anyone looking for high-quality hair care products"</blockquote>
-                <figcaption>— Debby</figcaption>
-              </figure>
-        </div>
-        
-        <span class="gw-dot is-dark" aria-hidden="true"></span>
-      </section>
+      <section
+    class="gw-voices"
+    id="reviews"
+    aria-labelledby="reviews-title"
+    data-carousel-root
+  >
+    <div class="gw-voices-head">
+      <h2 id="reviews-title">Testimonials</h2>
+      
+      <div class="gw-voices-arrows">
+        <button type="button" data-carousel-step="-1" aria-label="Previous review">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+        </button>
+        <button type="button" data-carousel-step="1" aria-label="Next review">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="gw-voices-track" data-carousel tabindex="0" aria-label="Customer reviews">
+      <figure class="gw-voice">
+            <span class="gw-stars" role="img" aria-label="5 out of 5"
+    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
+  >
+            <blockquote>I&#39;ve been shopping at Glamore Glows for my hair care products for years, and I highly recommend Glamore Glows to anyone looking for high-quality hair care products and excellent customer service.</blockquote>
+            <figcaption>
+              <img
+                      class="gw-avatar"
+                      src="/eumasom-samples/designs/glow/reference/av1.jpg"
+                      alt=""
+                      loading="eager"
+                    />
+              <span class="gw-voice-who"
+                ><strong>Sandra</strong
+                ></span
+              >
+              
+            </figcaption>
+          </figure><figure class="gw-voice">
+            <span class="gw-stars" role="img" aria-label="5 out of 5"
+    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
+  >
+            <blockquote>I&#39;m so glad I found Glamore Glows! I have curly hair, and it can be difficult to find products that work well for me, but with Glamore Glows, I was able to find a routine that is perfect for my hair. My curls are now more defined and manageable than ever before. I&#39;m so grateful for their help.</blockquote>
+            <figcaption>
+              <img
+                      class="gw-avatar"
+                      src="/eumasom-samples/designs/glow/reference/av2.jpg"
+                      alt=""
+                      loading="eager"
+                    />
+              <span class="gw-voice-who"
+                ><strong>Grace</strong
+                ></span
+              >
+              
+            </figcaption>
+          </figure><figure class="gw-voice">
+            <span class="gw-stars" role="img" aria-label="5 out of 5"
+    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
+  >
+            <blockquote>I love shopping at Glamore Glows for my hair care products! They have a wide selection of products to choose from. I especially appreciate that they carry a variety of natural and organic hair care products. I highly recommend them to anyone looking for high-quality hair care products</blockquote>
+            <figcaption>
+              <img
+                      class="gw-avatar"
+                      src="/eumasom-samples/designs/glow/reference/av3.jpg"
+                      alt=""
+                      loading="eager"
+                    />
+              <span class="gw-voice-who"
+                ><strong>Debby</strong
+                ></span
+              >
+              
+            </figcaption>
+          </figure>
+    </div>
+    <div class="gw-voices-dots" data-carousel-dots></div>
+    
+  </section>
 
       <section class="gw-signup" aria-labelledby="signup-title">
         <img src="/eumasom-samples/designs/glow/reference/signup.jpg" alt="" loading="eager" />
         <div class="gw-signup-copy">
           <h2 id="signup-title">Sign up &amp; save 15% off your first order</h2>
           <p>Sign up now to get the latest news, deals and more.</p>
-          <form class="gw-signup-form" data-preview-form>
-            <input type="text" placeholder="First name" aria-label="First name" />
-            <input type="text" placeholder="Last name" aria-label="Last name" />
-            <span class="gw-joined">
-              <input type="email" placeholder="Email here" aria-label="Email" />
-              <button type="submit">Sign up</button>
-            </span>
+          <form class="gw-joined gw-signup-form" data-preview-form>
+            <input type="email" placeholder="Email here" aria-label="Email" />
+            <button type="submit">Sign up</button>
           </form>
         </div>
       </section>
