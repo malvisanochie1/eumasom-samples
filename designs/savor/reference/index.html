@@ -1,0 +1,631 @@
+<!doctype html>
+    <html
+      lang="en-NG"
+      data-template="savor"
+      
+      data-kit
+      
+      class="no-js"
+    >
+      <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <!-- Kept out of search engines on every host, including ones that cannot send headers. -->
+        <meta name="robots" content="noindex, nofollow, noarchive" />
+        <title>Savor · design reference</title>
+        <meta name="description" content="The reference design for the Savor food shop template." />
+        <meta name="theme-color" content="#17150f" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Savor · design reference" />
+        <meta property="og:description" content="The reference design for the Savor food shop template." />
+        
+        
+        <link rel="icon" href="/eumasom-samples/assets/favicon.svg?v=9ffccbf7f7" type="image/svg+xml" />
+        <link rel="icon" href="/eumasom-samples/assets/favicon-32.png?v=99d11c6aa5" sizes="32x32" type="image/png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&amp;family=Outfit:wght@400;500;600&amp;display=swap"
+        />
+        <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/savor.css?v=26e85b5ad0" />
+        
+        
+        <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
+        <script src="/eumasom-samples/assets/shop.js?v=e2f917db60" defer></script>
+      </head>
+      <body>
+        
+    <div class="sv-page" id="top">
+      <header class="sv-head">
+        <div class="sv-wrap sv-head-row">
+          <a class="sv-brand" href="#top" aria-label="Harvest Table, back to the top">
+            <span class="sv-emblem"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="2" />
+  <path
+    d="M16 22c-2.6 0-4-2-4-4s1.7-4 4-4c.6-2.6 2.8-4 5-4 1.6 0 3 .7 3.9 1.9A5 5 0 0 1 33 14c2.3 0 4 1.8 4 4s-1.5 4-4 4v9H16Z"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <path d="M16 35h17" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+</svg></span>
+            <span class="sv-brand-name">Harvest Table</span>
+          </a>
+          <nav class="sv-nav" aria-label="Main">
+            <a href="#all-products">Menu</a><a href="#specials">Specials</a><a href="#dishes">Dishes</a><a href="#contact">Contact</a>
+          </nav>
+          <div class="sv-head-end">
+            <button
+    class="sv-bag"
+    type="button"
+    data-cart-open
+    data-testid="cart-open"
+    aria-label="Bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="kit-count" data-cart-count>0</span>
+  </button>
+            <a class="sv-button is-orange sv-head-cta" href="#all-products" data-catalog-open>Order now</a>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="sv-hero">
+          <div class="sv-wrap sv-hero-row">
+            <div class="sv-hero-copy">
+              <h1>Hearty Plates, Vegetarian &amp; Fresh</h1>
+              <p>Comfort food made from scratch every morning, with seasonal vegetables and bold flavours.</p>
+              <a class="sv-button is-olive" href="#all-products" data-catalog-open data-testid="hero-shop">Order now</a>
+            </div>
+            <div class="sv-hero-art">
+              <svg class="sv-hero-blob" viewBox="0 0 200 200" aria-hidden="true">
+    <path
+      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
+    />
+  </svg>
+              <div class="sv-hero-plate " data-lightbox>
+                <img src="/eumasom-samples/designs/savor/reference/hero.webp" alt="" fetchpriority="high" />
+              </div>
+            </div>
+          </div>
+          <svg
+            class="sv-wave is-sand"
+            viewBox="0 0 1440 160"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M0 70c120-40 240-60 380-20s250 70 420 40 300-90 450-60c80 16 140 40 190 60v70H0Z"
+            />
+          </svg>
+          <svg
+            class="sv-wave is-cream"
+            viewBox="0 0 1440 160"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path d="M0 110c160-50 300-50 460-10s300 50 470 10 330-70 510-20v70H0Z" />
+          </svg>
+        </section>
+
+        <section class="sv-specials" id="specials" aria-labelledby="sv-specials-title">
+          <div class="sv-wrap">
+            <header class="sv-heading">
+              <h2 id="sv-specials-title">Our Daily Specials</h2>
+              <p>Two plates our kitchen is proud of today.</p>
+            </header>
+            <article class="sv-special ">
+                  <div class="sv-special-copy">
+                    <svg class="sv-bean" viewBox="0 0 60 26" aria-hidden="true">
+  <path d="M4 18C6 6 26 0 44 3c12 2 15 9 10 14-6 6-22 8-36 7C8 23 3 22 4 18Z" />
+</svg>
+                    <h3>Roasted Tomato Gnocchi</h3>
+                    <p>Golden gnocchi tossed with blistered tomatoes, basil and a snow of pecorino. Light, crisp and ready in minutes.</p>
+                    <p class="sv-meta">Vegetarian · Serves one</p>
+                    <div class="sv-special-buy">
+                      <span class="sv-price">$16.00</span>
+                      <button
+    class="sv-button is-olive is-small sv-buy"
+    type="button"
+    data-add="1"
+    data-testid="add-1"
+    aria-label="Add Roasted Tomato Gnocchi to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to order</span>
+  </button>
+                    </div>
+                  </div>
+                  <div class="sv-special-art">
+                    <svg class="sv-special-blob" viewBox="0 0 200 200" aria-hidden="true">
+    <path
+      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
+    />
+  </svg> <svg class="sv-sprinkles" viewBox="0 0 300 300" aria-hidden="true">
+  <g fill="currentColor">
+    <circle cx="22" cy="40" r="2.6" />
+    <circle cx="34" cy="48" r="1.8" />
+    <circle cx="270" cy="70" r="2.4" />
+    <circle cx="282" cy="58" r="1.6" />
+    <circle cx="250" cy="262" r="2.2" />
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M10 120l18 18M28 120l-18 18" />
+    <path d="M240 30c8 6 12 14 12 24M252 40l9-6M246 46l-9-3" />
+  </g>
+</svg>
+                    <button
+    class="kit-view sv-round sv-special-bowl"
+    type="button"
+    data-view="1"
+    aria-label="See Roasted Tomato Gnocchi in full"
+  >
+    <img src="/eumasom-samples/designs/savor/reference/d1.webp" alt="" loading="lazy" />
+  </button>
+                  </div>
+                </article><article class="sv-special is-flipped">
+                  <div class="sv-special-copy">
+                    <svg class="sv-bean" viewBox="0 0 60 26" aria-hidden="true">
+  <path d="M4 18C6 6 26 0 44 3c12 2 15 9 10 14-6 6-22 8-36 7C8 23 3 22 4 18Z" />
+</svg>
+                    <h3>Smoky Bean Stew</h3>
+                    <p>A rich, smoky stew of beans and sweet peppers, finished with parmesan and fresh basil leaves.</p>
+                    <p class="sv-meta">Vegetarian · Serves one</p>
+                    <div class="sv-special-buy">
+                      <span class="sv-price">$13.00</span>
+                      <button
+    class="sv-button is-olive is-small sv-buy"
+    type="button"
+    data-add="2"
+    
+    aria-label="Add Smoky Bean Stew to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to order</span>
+  </button>
+                    </div>
+                  </div>
+                  <div class="sv-special-art">
+                    <svg class="sv-special-blob" viewBox="0 0 200 200" aria-hidden="true">
+    <path
+      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
+    />
+  </svg> <svg class="sv-sprinkles" viewBox="0 0 300 300" aria-hidden="true">
+  <g fill="currentColor">
+    <circle cx="22" cy="40" r="2.6" />
+    <circle cx="34" cy="48" r="1.8" />
+    <circle cx="270" cy="70" r="2.4" />
+    <circle cx="282" cy="58" r="1.6" />
+    <circle cx="250" cy="262" r="2.2" />
+  </g>
+  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M10 120l18 18M28 120l-18 18" />
+    <path d="M240 30c8 6 12 14 12 24M252 40l9-6M246 46l-9-3" />
+  </g>
+</svg>
+                    <button
+    class="kit-view sv-round sv-special-bowl"
+    type="button"
+    data-view="2"
+    aria-label="See Smoky Bean Stew in full"
+  >
+    <img src="/eumasom-samples/designs/savor/reference/d2.webp" alt="" loading="lazy" />
+  </button>
+                  </div>
+                </article>
+          </div>
+        </section>
+
+        <section class="sv-dishes" id="dishes" aria-labelledby="sv-dishes-title">
+          <div class="sv-wrap">
+            <header class="sv-heading">
+              <h2 id="sv-dishes-title">Popular Dishes</h2>
+              <p>The plates our regulars order again and again.</p>
+            </header>
+            <div class="sv-dish-row"><article class="sv-dish">
+    <div class="sv-dish-photo">
+      <svg class="sv-dish-blob" viewBox="0 0 200 200" aria-hidden="true">
+    <path
+      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
+    />
+  </svg> <button
+    class="kit-view sv-round"
+    type="button"
+    data-view="0"
+    aria-label="See Harvest Noodles in full"
+  >
+    <img src="/eumasom-samples/designs/savor/reference/hero.webp" alt="" loading="lazy" />
+  </button>
+      <button
+    class="sv-add"
+    type="button"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add Harvest Noodles to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+    </div>
+    <h3>Harvest Noodles</h3>
+    <p class="sv-dish-text">Hand-pulled noodles, chilli oil and basil.</p>
+    <p class="sv-price">$14.00</p>
+  </article><article class="sv-dish">
+    <div class="sv-dish-photo">
+      <svg class="sv-dish-blob" viewBox="0 0 200 200" aria-hidden="true">
+    <path
+      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
+    />
+  </svg> <button
+    class="kit-view sv-round"
+    type="button"
+    data-view="1"
+    aria-label="See Roasted Tomato Gnocchi in full"
+  >
+    <img src="/eumasom-samples/designs/savor/reference/d1.webp" alt="" loading="lazy" />
+  </button>
+      <button
+    class="sv-add"
+    type="button"
+    data-add="1"
+    data-testid="add-1"
+    aria-label="Add Roasted Tomato Gnocchi to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+    </div>
+    <h3>Roasted Tomato Gnocchi</h3>
+    <p class="sv-dish-text">Crisp gnocchi, cherry tomatoes and pecorino.</p>
+    <p class="sv-price">$16.00</p>
+  </article><article class="sv-dish">
+    <div class="sv-dish-photo">
+      <svg class="sv-dish-blob" viewBox="0 0 200 200" aria-hidden="true">
+    <path
+      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
+    />
+  </svg> <button
+    class="kit-view sv-round"
+    type="button"
+    data-view="2"
+    aria-label="See Smoky Bean Stew in full"
+  >
+    <img src="/eumasom-samples/designs/savor/reference/d2.webp" alt="" loading="lazy" />
+  </button>
+      <button
+    class="sv-add"
+    type="button"
+    data-add="2"
+    
+    aria-label="Add Smoky Bean Stew to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+    </div>
+    <h3>Smoky Bean Stew</h3>
+    <p class="sv-dish-text">Slow-cooked beans, sweet peppers and parmesan.</p>
+    <p class="sv-price">$13.00</p>
+  </article><article class="sv-dish">
+    <div class="sv-dish-photo">
+      <svg class="sv-dish-blob" viewBox="0 0 200 200" aria-hidden="true">
+    <path
+      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
+    />
+  </svg> <button
+    class="kit-view sv-round"
+    type="button"
+    data-view="3"
+    aria-label="See Garden Lentil Bowl in full"
+  >
+    <img src="/eumasom-samples/designs/savor/reference/d3.webp" alt="" loading="lazy" />
+  </button>
+      <button
+    class="sv-add"
+    type="button"
+    data-add="3"
+    
+    aria-label="Add Garden Lentil Bowl to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+    </div>
+    <h3>Garden Lentil Bowl</h3>
+    <p class="sv-dish-text">Spiced lentils, carrots and fresh herbs.</p>
+    <p class="sv-price">$12.00</p>
+  </article></div>
+            <p class="sv-all"><a class="sv-button is-outline" href="#all-products" data-catalog-open>See the full menu</a></p>
+          </div>
+        </section>
+
+        
+
+        <section class="sv-order" id="contact" aria-labelledby="sv-order-title">
+          <div class="sv-wrap sv-order-row">
+            <div class="sv-order-copy">
+              <svg class="sv-bean" viewBox="0 0 60 26" aria-hidden="true">
+  <path d="M4 18C6 6 26 0 44 3c12 2 15 9 10 14-6 6-22 8-36 7C8 23 3 22 4 18Z" />
+</svg>
+              <h2 id="sv-order-title">Order in Minutes</h2>
+              <p>Pick your plates online, pay safely and we will have them ready for pickup or delivery.</p>
+              <ul>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Cooked fresh when you order</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Pay by card or transfer</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Pickup or delivery</li>
+              </ul>
+            </div>
+            <form class="sv-form" data-preview-form>
+              <label>
+                <span>Your name</span>
+                <input type="text" autocomplete="name" required />
+              </label>
+              <label>
+                <span>Phone or WhatsApp</span>
+                <input type="tel" autocomplete="tel" inputmode="tel" required />
+              </label>
+              <button class="sv-button is-orange" type="submit">Call me back</button>
+              <p class="kit-sent" data-sent role="status">Thank you. We will call you shortly.</p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="sv-foot">
+        <svg
+          class="sv-wave is-peach"
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path d="M0 50c180-50 330-40 480 0s320 50 500 10 330-60 460-30v90H0Z" />
+        </svg>
+        <svg
+          class="sv-wave is-olive"
+          viewBox="0 0 1440 120"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path d="M0 70c180-50 330-40 480 0s320 50 500 10 330-60 460-30v70H0Z" />
+        </svg>
+        <div class="sv-foot-body">
+          <div class="sv-wrap sv-foot-row">
+            <div class="sv-foot-brand">
+              <p class="sv-foot-name"><span class="sv-dot"></span>Harvest Table</p>
+              <p>Fresh, hearty plates made every day.</p>
+            </div>
+            <nav class="sv-foot-nav" aria-label="Footer">
+              <a href="#all-products">Menu</a><a href="#specials">Specials</a><a href="#dishes">Dishes</a><a href="#contact">Contact</a>
+            </nav>
+            <div class="sv-foot-social">
+              
+              <a href="#contact" aria-label="Chat with us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg></a>
+              <a href="#top" aria-label="Back to the top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </div>
+          </div>
+          <p class="sv-wrap sv-copy">© 2026 Harvest Table. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+    <dialog class="shop-viewer" data-viewer aria-label="Product photo">
+    <button class="shop-viewer-close" type="button" data-viewer-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button
+      class="shop-viewer-step is-prev"
+      type="button"
+      data-viewer-step="-1"
+      aria-label="Previous piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+    </button>
+    <figure>
+      <img src="" alt="" data-viewer-photo />
+      <figcaption>
+        <span><strong data-viewer-name></strong><em data-viewer-price></em></span>
+        <button class="shop-viewer-add viewer-add" type="button" data-viewer-add>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-viewer-add-label>Add to bag</span>
+  </button>
+      </figcaption>
+    </figure>
+    <button
+      class="shop-viewer-step is-next"
+      type="button"
+      data-viewer-step="1"
+      aria-label="Next piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+    </button>
+  </dialog> <dialog
+    class="catalog"
+    id="all-products"
+    data-catalog
+    aria-labelledby="catalog-title"
+  >
+    <header class="catalog-bar">
+      <button class="catalog-back" type="button" data-catalog-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span>Back to shop</span>
+      </button>
+      <p class="catalog-shop">Harvest Table</p>
+      <button class="catalog-bag" type="button" data-cart-open aria-label="Bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <div class="catalog-body">
+      <div class="catalog-head">
+        <div>
+          <h2 id="catalog-title">All products</h2>
+          <p>4 pieces. Tap a photo to see it in full.</p>
+        </div>
+        <div class="catalog-sort" role="group" aria-label="Sort products">
+          <button type="button" data-catalog-sort="featured" aria-pressed="true">Featured</button>
+          <button type="button" data-catalog-sort="low" aria-pressed="false">Lowest price</button>
+          <button type="button" data-catalog-sort="high" aria-pressed="false">Highest price</button>
+        </div>
+      </div>
+
+      <ul class="catalog-grid" data-catalog-grid>
+        <li
+              data-order="0"
+              data-price="14"
+              style="--i: 0"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="0"
+                  aria-label="See Harvest Noodles in full"
+                >
+                  <img src="/eumasom-samples/designs/savor/reference/hero.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="0"
+                  aria-label="Add Harvest Noodles to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Harvest Noodles</h3>
+              <p>$14.00</p>
+            </li><li
+              data-order="1"
+              data-price="16"
+              style="--i: 1"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="1"
+                  aria-label="See Roasted Tomato Gnocchi in full"
+                >
+                  <img src="/eumasom-samples/designs/savor/reference/d1.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="1"
+                  aria-label="Add Roasted Tomato Gnocchi to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Roasted Tomato Gnocchi</h3>
+              <p>$16.00</p>
+            </li><li
+              data-order="2"
+              data-price="13"
+              style="--i: 2"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="2"
+                  aria-label="See Smoky Bean Stew in full"
+                >
+                  <img src="/eumasom-samples/designs/savor/reference/d2.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="2"
+                  aria-label="Add Smoky Bean Stew to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Smoky Bean Stew</h3>
+              <p>$13.00</p>
+            </li><li
+              data-order="3"
+              data-price="12"
+              style="--i: 3"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="3"
+                  aria-label="See Garden Lentil Bowl in full"
+                >
+                  <img src="/eumasom-samples/designs/savor/reference/d3.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="3"
+                  aria-label="Add Garden Lentil Bowl to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Garden Lentil Bowl</h3>
+              <p>$12.00</p>
+            </li>
+      </ul>
+    </div>
+
+    <p class="catalog-toast" data-catalog-toast role="status" aria-live="polite">
+      <span data-catalog-toast-text>Added to your bag</span>
+      <button type="button" data-cart-open>View bag</button>
+    </p>
+  </dialog>
+    <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
+    <div class="shop-checkout-head">
+      <h2 id="checkout-title" data-checkout-title>Your bag</h2>
+      <button type="button" data-checkout-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="shop-checkout-body">
+      <section data-stage="1">
+        <ul class="plain shop-bag" data-bag></ul>
+      </section>
+      <section data-stage="2" hidden>
+        <p class="shop-hint">This is a preview. Nothing you type here is sent anywhere.</p>
+        <label>Full name<input type="text" autocomplete="off" value="Chiamaka Obi" /></label>
+        <label>Phone number<input type="tel" autocomplete="off" value="0803 000 0000" /></label>
+        <label
+          >Delivery address<input type="text" autocomplete="off" value="14 Admiralty Way, Lekki"
+        /></label>
+      </section>
+      <section data-stage="3" hidden>
+        <div class="shop-pay-options">
+          <button type="button" aria-pressed="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg> Card<small>Verve, Visa, Mastercard</small>
+          </button>
+          <button type="button" aria-pressed="false">
+            Bank transfer<small>Confirmed automatically</small>
+          </button>
+        </div>
+        <div class="shop-card-form" aria-hidden="true">
+          <span>Card number</span><strong>5399 •••• •••• 2041</strong> <span>Expiry</span
+          ><strong>08/28</strong>
+        </div>
+        <p class="shop-hint">Preview only: no payment is taken.</p>
+      </section>
+      <section data-stage="4" hidden>
+        <div class="shop-done">
+          <span class="shop-done-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+          <h3>Payment confirmed</h3>
+          <p data-order-ref></p>
+          <p class="shop-hint">
+            Confirmed by the bank, not a screenshot. Your receipt is on its way.
+          </p>
+        </div>
+      </section>
+      <dl class="shop-totals" data-totals></dl>
+    </div>
+    <div class="shop-checkout-foot">
+      <button class="shop-button" type="button" data-checkout-next data-testid="checkout-next">
+        Checkout
+      </button>
+    </div>
+  </dialog>
+    <script type="application/json" id="shop-data">
+      {"name":"Harvest Table","seed":"Harvest Table","delivery":4,"currency":"USD","items":[{"name":"Harvest Noodles","price":14,"example":false,"photo":"/eumasom-samples/designs/savor/reference/hero.webp"},{"name":"Roasted Tomato Gnocchi","price":16,"example":false,"photo":"/eumasom-samples/designs/savor/reference/d1.webp"},{"name":"Smoky Bean Stew","price":13,"example":false,"photo":"/eumasom-samples/designs/savor/reference/d2.webp"},{"name":"Garden Lentil Bowl","price":12,"example":false,"photo":"/eumasom-samples/designs/savor/reference/d3.webp"}]}
+    </script>
+      </body>
+    </html>
