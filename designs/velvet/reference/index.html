@@ -1,0 +1,746 @@
+<!doctype html>
+    <html
+      lang="en-NG"
+      data-template="velvet"
+      
+      data-kit
+      
+      class="no-js"
+    >
+      <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <!-- Kept out of search engines on every host, including ones that cannot send headers. -->
+        <meta name="robots" content="noindex, nofollow, noarchive" />
+        <title>Velvet · design reference</title>
+        <meta name="description" content="The reference design for the Velvet skincare shop template." />
+        <meta name="theme-color" content="#17150f" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Velvet · design reference" />
+        <meta property="og:description" content="The reference design for the Velvet skincare shop template." />
+        
+        
+        <link rel="icon" href="/eumasom-samples/assets/favicon.svg?v=9ffccbf7f7" type="image/svg+xml" />
+        <link rel="icon" href="/eumasom-samples/assets/favicon-32.png?v=99d11c6aa5" sizes="32x32" type="image/png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap"
+        />
+        <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/velvet.css?v=2edbe6612f" />
+        
+        
+        <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
+        <script src="/eumasom-samples/assets/shop.js?v=e2f917db60" defer></script>
+      </head>
+      <body>
+        
+    <div class="vv-page" id="top">
+      <p class="vv-bar">
+        <span class="vv-bar-text"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="8" width="17" height="4" rx="1"/><path d="M5 12v8.5h14V12M12 8v12.5M12 8c-1.5-3.5-5.5-3.5-5.5-1.2S10 8 12 8zm0 0c1.5-3.5 5.5-3.5 5.5-1.2S14 8 12 8z"/></svg> Free shipping on orders over $50 | Use code GLOW15 for 15% off</span>
+        
+      </p>
+      <header class="vv-head">
+        <div class="vv-wrap vv-head-row">
+          <a class="vv-brand" href="#top" aria-label="Velvetique, back to the top"
+            ><span class="vv-logo ">
+    <svg class="vv-flower" viewBox="0 0 40 24" aria-hidden="true">
+  <path d="M20 22C16 16 16 8 20 2c4 6 4 14 0 20Z" />
+  <path d="M19 22C13 20 8 15 7 8c6 1 11 6 12 14Z" />
+  <path d="M21 22c6-2 11-7 12-14-6 1-11 6-12 14Z" />
+</svg><span class="vv-logo-name">Velvetique</span
+    ><span class="vv-logo-note">Beauty</span>
+  </span></a
+          >
+          <nav class="vv-nav" aria-label="Main">
+            <a href="#top" aria-current="page"
+                  >Home</a
+                ><a href="#all-products" 
+                  >Shop</a
+                ><a href="#collections" 
+                  >Collections</a
+                ><a href="#offers" 
+                  >Offers</a
+                ><a href="#best" 
+                  >Best sellers</a
+                ><a href="#contact" 
+                  >Contact</a
+                >
+          </nav>
+          <div class="vv-head-icons">
+            <a class="vv-icon" href="#all-products" data-catalog-open aria-label="Search the shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+            <a class="vv-icon vv-account" href="#contact" aria-label="Contact us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/></svg></a>
+            <button
+    class="vv-icon vv-bag"
+    type="button"
+    data-cart-open
+    data-testid="cart-open"
+    aria-label="Bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="kit-count" data-cart-count>0</span>
+  </button>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="vv-hero" data-carousel-root aria-label="Featured">
+          <div class="vv-slides" data-carousel tabindex="0">
+            <div class="vv-slide">
+                  <img
+                    class="vv-slide-photo"
+                    src="/eumasom-samples/designs/velvet/reference/hero.webp"
+                    alt=""
+                    fetchpriority="high"
+                  />
+                  <div class="vv-wrap vv-slide-copy">
+                    <p class="vv-eyebrow">New in</p>
+                    <h1>Radiant Skin.<br />Real Confidence.</h1>
+                    <p>Clean beauty that nourishes, enhances and empowers you.</p>
+                    <a
+                      class="vv-button"
+                      href="#all-products" data-catalog-open
+                      data-testid="hero-shop"
+                      >Shop now</a
+                    >
+                  </div>
+                </div><div class="vv-slide">
+                  <img
+                    class="vv-slide-photo"
+                    src="/eumasom-samples/designs/velvet/reference/offer.webp"
+                    alt=""
+                    loading="lazy"
+                  />
+                  <div class="vv-wrap vv-slide-copy">
+                    <p class="vv-eyebrow">Limited time offer</p>
+                    <h2 class="vv-slide-title">
+                            Glow More.<br />Spend Less.
+                          </h2>
+                    <p>Up to 30% off on our best-selling body and skin care.</p>
+                    <a
+                      class="vv-button"
+                      href="#all-products" data-catalog-open
+                      
+                      >Shop the sale</a
+                    >
+                  </div>
+                </div>
+          </div>
+          <button
+            class="vv-arrow is-prev"
+            type="button"
+            data-carousel-step="-1"
+            aria-label="Previous slide"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+          </button>
+          <button
+            class="vv-arrow is-next"
+            type="button"
+            data-carousel-step="1"
+            aria-label="Next slide"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+          </button>
+          <div class="vv-dots" data-carousel-dots></div>
+        </section>
+
+        <section class="vv-trust" aria-label="Why customers choose us">
+          <ul class="vv-wrap vv-trust-card">
+            <li>
+                  <span class="vv-trust-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 26C6 14 14 6 26 6c0 12-8 20-20 20Z"/><path d="M6 26 18 14"/></svg></span>
+                  <span><strong>Clean Ingredients</strong>Safe &amp; toxin-free</span>
+                </li><li>
+                  <span class="vv-trust-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4h8M13 4v8L6 25a2 2 0 0 0 2 3h16a2 2 0 0 0 2-3l-7-13V4"/><path d="M9 20h14"/></svg></span>
+                  <span><strong>Clinically Proven</strong>Dermatologically tested</span>
+                </li><li>
+                  <span class="vv-trust-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 6c-2 3-2 7 0 10M21 6c2 3 2 7 0 10"/><ellipse cx="16" cy="21" rx="7" ry="6"/><circle cx="13.5" cy="20" r=".6" fill="currentColor"/><circle cx="18.5" cy="20" r=".6" fill="currentColor"/></svg></span>
+                  <span><strong>Cruelty Free</strong>We never test on animals</span>
+                </li><li>
+                  <span class="vv-trust-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="11"/><path d="M5 16h22M16 5c3 3 4.5 7 4.5 11S19 24 16 27c-3-3-4.5-7-4.5-11S13 8 16 5Z"/></svg></span>
+                  <span><strong>Sustainable Beauty</strong>Good for you &amp; the planet</span>
+                </li>
+          </ul>
+        </section>
+
+        <section class="vv-categories" id="collections" aria-labelledby="vv-cat-title">
+          <div class="vv-wrap">
+            <h2 class="vv-title" id="vv-cat-title">Shop by category</h2>
+            <ul class="vv-ovals">
+              <li>
+                    <a href="#all-products" data-catalog-open>
+                      <span class="vv-oval"
+                        ><img src="/eumasom-samples/designs/velvet/reference/c1.webp" alt="" loading="lazy"
+                      /></span>
+                      <span class="vv-oval-label">Skincare</span>
+                    </a>
+                  </li><li>
+                    <a href="#all-products" data-catalog-open>
+                      <span class="vv-oval"
+                        ><img src="/eumasom-samples/designs/velvet/reference/c2.webp" alt="" loading="lazy"
+                      /></span>
+                      <span class="vv-oval-label">Makeup</span>
+                    </a>
+                  </li><li>
+                    <a href="#all-products" data-catalog-open>
+                      <span class="vv-oval"
+                        ><img src="/eumasom-samples/designs/velvet/reference/c3.webp" alt="" loading="lazy"
+                      /></span>
+                      <span class="vv-oval-label">Haircare</span>
+                    </a>
+                  </li><li>
+                    <a href="#all-products" data-catalog-open>
+                      <span class="vv-oval"
+                        ><img src="/eumasom-samples/designs/velvet/reference/c4.webp" alt="" loading="lazy"
+                      /></span>
+                      <span class="vv-oval-label">Bodycare</span>
+                    </a>
+                  </li><li>
+                    <a href="#all-products" data-catalog-open>
+                      <span class="vv-oval"
+                        ><img src="/eumasom-samples/designs/velvet/reference/c5.webp" alt="" loading="lazy"
+                      /></span>
+                      <span class="vv-oval-label">Sun care</span>
+                    </a>
+                  </li><li>
+                    <a href="#all-products" data-catalog-open>
+                      <span class="vv-oval"
+                        ><img src="/eumasom-samples/designs/velvet/reference/c6.webp" alt="" loading="lazy"
+                      /></span>
+                      <span class="vv-oval-label">Gift sets</span>
+                    </a>
+                  </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="vv-offer" id="offers" aria-labelledby="vv-offer-title">
+          <div class="vv-wrap vv-offer-row">
+            <div class="vv-offer-panel">
+              <p class="vv-eyebrow">Limited time offer</p>
+              <h2 id="vv-offer-title">Up to 30% Off on Best Sellers</h2>
+              <p>Glow more, spend less. Treat your skin today!</p>
+              <a class="vv-button is-white" href="#all-products" data-catalog-open>Shop the sale</a>
+            </div>
+            <figure class="vv-offer-photo" data-lightbox>
+              <img src="/eumasom-samples/designs/velvet/reference/offer.webp" alt="" loading="lazy" />
+            </figure>
+          </div>
+        </section>
+
+        <section class="vv-best" id="best" aria-labelledby="vv-best-title">
+          <div class="vv-wrap">
+            <header class="vv-best-head">
+              <h2 class="vv-title" id="vv-best-title">Best sellers</h2>
+              <a class="vv-view-all" href="#all-products" data-catalog-open>View all</a>
+            </header>
+            <div class="vv-cards">
+              <article class="vv-card">
+                    <div class="vv-card-photo">
+                      <button
+    class="kit-view "
+    type="button"
+    data-view="0"
+    aria-label="See Oil Control Face Wash with Salicylic Acid in full"
+  >
+    <img src="/eumasom-samples/designs/velvet/reference/p1.webp" alt="" loading="lazy" />
+  </button>
+                      <span class="vv-heart" aria-hidden="true"><svg
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  aria-hidden="true"
+>
+  <path
+    d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"
+  />
+</svg></span>
+                    </div>
+                    <h3>Oil Control Face Wash with Salicylic Acid</h3>
+                    <p class="vv-price">$14.99</p>
+                    <p class="vv-stars" aria-label="Rated 4.5 out of 5 by 125 customers">
+    <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span>
+    <small>(125)</small>
+  </p>
+                    <button
+    class="vv-button is-small vv-add"
+    type="button"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add Oil Control Face Wash with Salicylic Acid to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span>
+  </button>
+                  </article><article class="vv-card">
+                    <div class="vv-card-photo">
+                      <button
+    class="kit-view "
+    type="button"
+    data-view="1"
+    aria-label="See 10% Niacinamide Face Serum in full"
+  >
+    <img src="/eumasom-samples/designs/velvet/reference/p2.webp" alt="" loading="lazy" />
+  </button>
+                      <span class="vv-heart" aria-hidden="true"><svg
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  aria-hidden="true"
+>
+  <path
+    d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"
+  />
+</svg></span>
+                    </div>
+                    <h3>10% Niacinamide Face Serum</h3>
+                    <p class="vv-price">$22.99</p>
+                    <p class="vv-stars" aria-label="Rated 4.5 out of 5 by 200 customers">
+    <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span>
+    <small>(200)</small>
+  </p>
+                    <button
+    class="vv-button is-small vv-add"
+    type="button"
+    data-add="1"
+    data-testid="add-1"
+    aria-label="Add 10% Niacinamide Face Serum to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span>
+  </button>
+                  </article><article class="vv-card">
+                    <div class="vv-card-photo">
+                      <button
+    class="kit-view "
+    type="button"
+    data-view="2"
+    aria-label="See Hydra Intense Gel Moisturizer in full"
+  >
+    <img src="/eumasom-samples/designs/velvet/reference/p3.webp" alt="" loading="lazy" />
+  </button>
+                      <span class="vv-heart" aria-hidden="true"><svg
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  aria-hidden="true"
+>
+  <path
+    d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"
+  />
+</svg></span>
+                    </div>
+                    <h3>Hydra Intense Gel Moisturizer</h3>
+                    <p class="vv-price">$18.99</p>
+                    <p class="vv-stars" aria-label="Rated 4.5 out of 5 by 185 customers">
+    <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span>
+    <small>(185)</small>
+  </p>
+                    <button
+    class="vv-button is-small vv-add"
+    type="button"
+    data-add="2"
+    
+    aria-label="Add Hydra Intense Gel Moisturizer to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span>
+  </button>
+                  </article><article class="vv-card">
+                    <div class="vv-card-photo">
+                      <button
+    class="kit-view "
+    type="button"
+    data-view="3"
+    aria-label="See Velvet Matte Lipstick in full"
+  >
+    <img src="/eumasom-samples/designs/velvet/reference/p4.webp" alt="" loading="lazy" />
+  </button>
+                      <span class="vv-heart" aria-hidden="true"><svg
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.6"
+  aria-hidden="true"
+>
+  <path
+    d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"
+  />
+</svg></span>
+                    </div>
+                    <h3>Velvet Matte Lipstick</h3>
+                    <p class="vv-price">$9.99</p>
+                    <p class="vv-stars" aria-label="Rated 4.5 out of 5 by 98 customers">
+    <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span>
+    <small>(98)</small>
+  </p>
+                    <button
+    class="vv-button is-small vv-add"
+    type="button"
+    data-add="3"
+    
+    aria-label="Add Velvet Matte Lipstick to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to cart</span>
+  </button>
+                  </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="vv-perks" aria-label="Shopping with us">
+          <ul class="vv-wrap vv-perk-row">
+            <li>
+                  <span class="vv-perk-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h15v12H3zM18 13h6l4 4v4h-10"/><circle cx="8" cy="23" r="2.4"/><circle cx="23" cy="23" r="2.4"/></svg></span>
+                  <span><strong>Free shipping</strong>On orders over $50</span>
+                </li><li>
+                  <span class="vv-perk-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M26 16a10 10 0 1 1-3-7.1"/><path d="M26 5v5h-5"/><path d="M12 16l3 3 5-6"/></svg></span>
+                  <span><strong>Easy returns</strong>15 days return policy</span>
+                </li><li>
+                  <span class="vv-perk-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4 6 8v7c0 6 4 10.5 10 13 6-2.5 10-7 10-13V8Z"/><rect x="12" y="14" width="8" height="7" rx="1.5"/><path d="M13.5 14v-2a2.5 2.5 0 0 1 5 0v2"/></svg></span>
+                  <span><strong>Secure payment</strong>100% secure checkout</span>
+                </li><li>
+                  <span class="vv-perk-icon"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18v-3a9 9 0 0 1 18 0v3"/><rect x="5" y="17" width="5" height="7" rx="2"/><rect x="22" y="17" width="5" height="7" rx="2"/><path d="M25 24c0 2-2 3-5 3h-2"/></svg></span>
+                  <span><strong>24/7 support</strong>We&#39;re here to help</span>
+                </li>
+          </ul>
+        </section>
+
+        
+      </main>
+
+      <footer class="vv-foot" id="contact">
+        <div class="vv-wrap vv-foot-grid">
+          <div class="vv-foot-brand">
+            <a class="vv-brand" href="#top" aria-label="Velvetique, back to the top"
+              ><span class="vv-logo ">
+    <svg class="vv-flower" viewBox="0 0 40 24" aria-hidden="true">
+  <path d="M20 22C16 16 16 8 20 2c4 6 4 14 0 20Z" />
+  <path d="M19 22C13 20 8 15 7 8c6 1 11 6 12 14Z" />
+  <path d="M21 22c6-2 11-7 12-14-6 1-11 6-12 14Z" />
+</svg><span class="vv-logo-name">Velvetique</span
+    ><span class="vv-logo-note">Beauty</span>
+  </span></a
+            >
+            <p>Thoughtful beauty for every skin, every day.</p>
+            <p class="vv-foot-social">
+              
+              <a href="mailto:hello@velvetique.com" aria-label="Email us"
+                      ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg></a
+                    >
+              <a href="#top" aria-label="Back to the top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+            </p>
+          </div>
+          <nav class="vv-foot-col" aria-label="Quick links">
+            <h3>Quick links</h3>
+            <a href="#top">Home</a><a href="#all-products">Shop</a><a href="#collections">Collections</a><a href="#offers">Offers</a><a href="#best">Best sellers</a><a href="#contact">Contact</a>
+          </nav>
+          <div class="vv-foot-col">
+            <h3>Customer care</h3>
+            
+            <a href="#all-products" data-catalog-open>Order online</a>
+            <a href="#best">Best sellers</a>
+            <a href="mailto:hello@velvetique.com">hello@velvetique.com</a>
+          </div>
+          <form class="vv-news" data-preview-form>
+            <h3>Newsletter</h3>
+            <p>Subscribe to get special offers, beauty tips and more.</p>
+            <div class="vv-news-row">
+              <label class="vv-hidden" for="vv-email">Your email address</label>
+              <input
+                id="vv-email"
+                type="email"
+                placeholder="Enter your email address"
+                autocomplete="email"
+                required
+              />
+              <button type="submit">Subscribe</button>
+            </div>
+            <p class="kit-sent" data-sent role="status">Thank you. You are subscribed.</p>
+          </form>
+        </div>
+        <p class="vv-wrap vv-copy">© 2026 Velvetique Beauty. All rights reserved.</p>
+      </footer>
+    </div>
+    <dialog class="shop-viewer" data-viewer aria-label="Product photo">
+    <button class="shop-viewer-close" type="button" data-viewer-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button
+      class="shop-viewer-step is-prev"
+      type="button"
+      data-viewer-step="-1"
+      aria-label="Previous piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+    </button>
+    <figure>
+      <img src="" alt="" data-viewer-photo />
+      <figcaption>
+        <span><strong data-viewer-name></strong><em data-viewer-price></em></span>
+        <button class="shop-viewer-add viewer-add" type="button" data-viewer-add>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-viewer-add-label>Add to bag</span>
+  </button>
+      </figcaption>
+    </figure>
+    <button
+      class="shop-viewer-step is-next"
+      type="button"
+      data-viewer-step="1"
+      aria-label="Next piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+    </button>
+  </dialog> <dialog
+    class="catalog"
+    id="all-products"
+    data-catalog
+    aria-labelledby="catalog-title"
+  >
+    <header class="catalog-bar">
+      <button class="catalog-back" type="button" data-catalog-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span>Back to shop</span>
+      </button>
+      <p class="catalog-shop">Velvetique Beauty</p>
+      <button class="catalog-bag" type="button" data-cart-open aria-label="Bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <div class="catalog-body">
+      <div class="catalog-head">
+        <div>
+          <h2 id="catalog-title">All products</h2>
+          <p>6 pieces. Tap a photo to see it in full.</p>
+        </div>
+        <div class="catalog-sort" role="group" aria-label="Sort products">
+          <button type="button" data-catalog-sort="featured" aria-pressed="true">Featured</button>
+          <button type="button" data-catalog-sort="low" aria-pressed="false">Lowest price</button>
+          <button type="button" data-catalog-sort="high" aria-pressed="false">Highest price</button>
+        </div>
+      </div>
+
+      <ul class="catalog-grid" data-catalog-grid>
+        <li
+              data-order="0"
+              data-price="14.99"
+              style="--i: 0"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="0"
+                  aria-label="See Oil Control Face Wash with Salicylic Acid in full"
+                >
+                  <img src="/eumasom-samples/designs/velvet/reference/p1.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="0"
+                  aria-label="Add Oil Control Face Wash with Salicylic Acid to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Oil Control Face Wash with Salicylic Acid</h3>
+              <p>$14.99</p>
+            </li><li
+              data-order="1"
+              data-price="22.99"
+              style="--i: 1"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="1"
+                  aria-label="See 10% Niacinamide Face Serum in full"
+                >
+                  <img src="/eumasom-samples/designs/velvet/reference/p2.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="1"
+                  aria-label="Add 10% Niacinamide Face Serum to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>10% Niacinamide Face Serum</h3>
+              <p>$22.99</p>
+            </li><li
+              data-order="2"
+              data-price="18.99"
+              style="--i: 2"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="2"
+                  aria-label="See Hydra Intense Gel Moisturizer in full"
+                >
+                  <img src="/eumasom-samples/designs/velvet/reference/p3.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="2"
+                  aria-label="Add Hydra Intense Gel Moisturizer to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Hydra Intense Gel Moisturizer</h3>
+              <p>$18.99</p>
+            </li><li
+              data-order="3"
+              data-price="9.99"
+              style="--i: 3"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="3"
+                  aria-label="See Velvet Matte Lipstick in full"
+                >
+                  <img src="/eumasom-samples/designs/velvet/reference/p4.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="3"
+                  aria-label="Add Velvet Matte Lipstick to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Velvet Matte Lipstick</h3>
+              <p>$9.99</p>
+            </li><li
+              data-order="4"
+              data-price="24.99"
+              style="--i: 4"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="4"
+                  aria-label="See Radiance Face Serum in full"
+                >
+                  <img src="/eumasom-samples/designs/velvet/reference/hero.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="4"
+                  aria-label="Add Radiance Face Serum to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Radiance Face Serum</h3>
+              <p>$24.99</p>
+            </li><li
+              data-order="5"
+              data-price="16.99"
+              style="--i: 5"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="5"
+                  aria-label="See Brightening Body Lotion in full"
+                >
+                  <img src="/eumasom-samples/designs/velvet/reference/offer.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="5"
+                  aria-label="Add Brightening Body Lotion to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Brightening Body Lotion</h3>
+              <p>$16.99</p>
+            </li>
+      </ul>
+    </div>
+
+    <p class="catalog-toast" data-catalog-toast role="status" aria-live="polite">
+      <span data-catalog-toast-text>Added to your bag</span>
+      <button type="button" data-cart-open>View bag</button>
+    </p>
+  </dialog>
+    <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
+    <div class="shop-checkout-head">
+      <h2 id="checkout-title" data-checkout-title>Your bag</h2>
+      <button type="button" data-checkout-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="shop-checkout-body">
+      <section data-stage="1">
+        <ul class="plain shop-bag" data-bag></ul>
+      </section>
+      <section data-stage="2" hidden>
+        <p class="shop-hint">This is a preview. Nothing you type here is sent anywhere.</p>
+        <label>Full name<input type="text" autocomplete="off" value="Chiamaka Obi" /></label>
+        <label>Phone number<input type="tel" autocomplete="off" value="0803 000 0000" /></label>
+        <label
+          >Delivery address<input type="text" autocomplete="off" value="14 Admiralty Way, Lekki"
+        /></label>
+      </section>
+      <section data-stage="3" hidden>
+        <div class="shop-pay-options">
+          <button type="button" aria-pressed="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg> Card<small>Verve, Visa, Mastercard</small>
+          </button>
+          <button type="button" aria-pressed="false">
+            Bank transfer<small>Confirmed automatically</small>
+          </button>
+        </div>
+        <div class="shop-card-form" aria-hidden="true">
+          <span>Card number</span><strong>5399 •••• •••• 2041</strong> <span>Expiry</span
+          ><strong>08/28</strong>
+        </div>
+        <p class="shop-hint">Preview only: no payment is taken.</p>
+      </section>
+      <section data-stage="4" hidden>
+        <div class="shop-done">
+          <span class="shop-done-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+          <h3>Payment confirmed</h3>
+          <p data-order-ref></p>
+          <p class="shop-hint">
+            Confirmed by the bank, not a screenshot. Your receipt is on its way.
+          </p>
+        </div>
+      </section>
+      <dl class="shop-totals" data-totals></dl>
+    </div>
+    <div class="shop-checkout-foot">
+      <button class="shop-button" type="button" data-checkout-next data-testid="checkout-next">
+        Checkout
+      </button>
+    </div>
+  </dialog>
+    <script type="application/json" id="shop-data">
+      {"name":"Velvetique Beauty","seed":"Velvetique Beauty","delivery":5,"currency":"USD","items":[{"name":"Oil Control Face Wash with Salicylic Acid","price":14.99,"example":false,"photo":"/eumasom-samples/designs/velvet/reference/p1.webp"},{"name":"10% Niacinamide Face Serum","price":22.99,"example":false,"photo":"/eumasom-samples/designs/velvet/reference/p2.webp"},{"name":"Hydra Intense Gel Moisturizer","price":18.99,"example":false,"photo":"/eumasom-samples/designs/velvet/reference/p3.webp"},{"name":"Velvet Matte Lipstick","price":9.99,"example":false,"photo":"/eumasom-samples/designs/velvet/reference/p4.webp"},{"name":"Radiance Face Serum","price":24.99,"example":false,"photo":"/eumasom-samples/designs/velvet/reference/hero.webp"},{"name":"Brightening Body Lotion","price":16.99,"example":false,"photo":"/eumasom-samples/designs/velvet/reference/offer.webp"}]}
+    </script>
+      </body>
+    </html>
