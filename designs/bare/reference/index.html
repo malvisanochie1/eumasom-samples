@@ -1,0 +1,595 @@
+<!doctype html>
+    <html
+      lang="en-NG"
+      data-template="bare"
+      
+      data-kit
+      
+      class="no-js"
+    >
+      <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <!-- Kept out of search engines on every host, including ones that cannot send headers. -->
+        <meta name="robots" content="noindex, nofollow, noarchive" />
+        <title>Bare · design reference</title>
+        <meta name="description" content="The reference design for the Bare skincare shop template." />
+        <meta name="theme-color" content="#17150f" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Bare · design reference" />
+        <meta property="og:description" content="The reference design for the Bare skincare shop template." />
+        
+        
+        <link rel="icon" href="/eumasom-samples/assets/favicon.svg?v=9ffccbf7f7" type="image/svg+xml" />
+        <link rel="icon" href="/eumasom-samples/assets/favicon-32.png?v=99d11c6aa5" sizes="32x32" type="image/png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap"
+        />
+        <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/bare.css?v=e5dd2dcb34" />
+        
+        
+        <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
+        <script src="/eumasom-samples/assets/shop.js?v=e2f917db60" defer></script>
+      </head>
+      <body>
+        
+    <div class="br-page" id="top">
+      <header class="br-head">
+        <a
+          class="br-logo "
+          href="#top"
+          aria-label="barely., back to the top"
+          >barely.</a
+        >
+        <nav class="br-nav" aria-label="Main">
+          <a href="#all-products">Shop</a><a href="#categories">Categories</a><a href="#story">Our story</a><a href="#favorites">Favorites</a>
+        </nav>
+        <div class="br-icons">
+          <a class="br-icon" href="#all-products" data-catalog-open aria-label="Search the shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+          <button
+    class="br-icon br-bag"
+    type="button"
+    data-cart-open
+    data-testid="cart-open"
+    aria-label="Bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="kit-count" data-cart-count>0</span>
+  </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="br-hero">
+          <div class="br-hero-photo" data-lightbox>
+            <img src="/eumasom-samples/designs/bare/reference/hero.webp" alt="" fetchpriority="high" />
+            <span class="br-hero-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
+          </div>
+          <div class="br-hero-panel">
+            <svg
+              class="br-hero-curve"
+              viewBox="0 0 200 400"
+              preserveAspectRatio="none"
+              aria-hidden="true"
+            >
+              <path d="M200 0H90c40 60 70 120 40 190-30 80 10 150 70 210Z" />
+            </svg>
+            <div class="br-hero-copy">
+              <p class="br-eyebrow">Skincare for real life</p>
+              <h1>Fresh skin.<br />Real you.</h1>
+              <p>Skincare that fits your everyday.</p>
+              <a class="br-button" href="#all-products" data-catalog-open data-testid="hero-shop">Shop the glow <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+            <div class="br-hero-art " data-lightbox>
+              <img src="/eumasom-samples/designs/bare/reference/bottle.webp" alt="" />
+            </div>
+          </div>
+        </section>
+
+        <section class="br-section" id="categories" aria-labelledby="br-cat-title">
+          <header class="br-section-head">
+            <div>
+              <p class="br-eyebrow is-spaced">Shop by category</p>
+              <h2 class="br-title" id="br-cat-title">Find your <em>perfect</em> match</h2>
+            </div>
+            <a class="br-more" href="#all-products" data-catalog-open>Explore all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </header>
+          <ul class="br-tiles">
+            <li>
+                  <a href="#all-products" data-catalog-open>
+                    <span class="br-tile-photo"
+                      ><img src="/eumasom-samples/designs/bare/reference/c1.webp" alt="" loading="lazy"
+                    /></span>
+                    <span class="br-tile-label">Cleansers</span>
+                  </a>
+                </li><li>
+                  <a href="#all-products" data-catalog-open>
+                    <span class="br-tile-photo"
+                      ><img src="/eumasom-samples/designs/bare/reference/c2.webp" alt="" loading="lazy"
+                    /></span>
+                    <span class="br-tile-label">Serums</span>
+                  </a>
+                </li><li>
+                  <a href="#all-products" data-catalog-open>
+                    <span class="br-tile-photo"
+                      ><img src="/eumasom-samples/designs/bare/reference/c3.webp" alt="" loading="lazy"
+                    /></span>
+                    <span class="br-tile-label">Moisturizers</span>
+                  </a>
+                </li><li>
+                  <a href="#all-products" data-catalog-open>
+                    <span class="br-tile-photo"
+                      ><img src="/eumasom-samples/designs/bare/reference/c4.webp" alt="" loading="lazy"
+                    /></span>
+                    <span class="br-tile-label">Lip Care</span>
+                  </a>
+                </li><li>
+                  <a href="#all-products" data-catalog-open>
+                    <span class="br-tile-photo"
+                      ><img src="/eumasom-samples/designs/bare/reference/c5.webp" alt="" loading="lazy"
+                    /></span>
+                    <span class="br-tile-label">SPF</span>
+                  </a>
+                </li>
+          </ul>
+        </section>
+
+        <section class="br-band" id="story" aria-labelledby="br-story-title">
+          <div class="br-band-copy">
+            <p class="br-eyebrow is-spaced">Our philosophy</p>
+            <h2 class="br-title" id="br-story-title">
+              Simple care.<br />Lasting <em>confidence.</em>
+            </h2>
+            <p>We believe in skincare that feels good, looks good, and fits real life. No heavy promises. Just healthier, happier skin.</p>
+            <a class="br-button" href="#all-products" data-catalog-open >Shop the range <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <figure class="br-band-photo" data-lightbox>
+            <img src="/eumasom-samples/designs/bare/reference/care.webp" alt="" loading="lazy" />
+          </figure>
+        </section>
+
+        <section class="br-perks" aria-label="What we stand for">
+          <ul>
+            <li>
+                  <span class="br-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C5 10 11 5 19 5c0 8-5 14-14 14Z"/><path d="M5 19l8-8"/></svg></span>
+                  <strong>Gentle ingredients</strong>
+                  <span>Kind to your skin.</span>
+                </li><li>
+                  <span class="br-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14c1 1.5 2.2 2.2 3.5 2.2s2.5-.7 3.5-2.2"/><circle cx="9" cy="10" r=".7" fill="currentColor"/><circle cx="15" cy="10" r=".7" fill="currentColor"/></svg></span>
+                  <strong>Real results</strong>
+                  <span>You can see.</span>
+                </li><li>
+                  <span class="br-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
+                  <strong>A more confident you</strong>
+                  <span>Every day.</span>
+                </li>
+          </ul>
+        </section>
+
+        <section class="br-section" id="favorites" aria-labelledby="br-fav-title">
+          <header class="br-section-head">
+            <div>
+              <p class="br-eyebrow is-spaced">Best-sellers</p>
+              <h2 class="br-title" id="br-fav-title">Our <em>favorites</em></h2>
+            </div>
+            <a class="br-more" href="#all-products" data-catalog-open>Shop all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </header>
+          <div class="br-cards">
+            <article class="br-card">
+                  <div class="br-card-photo">
+                    <button
+    class="kit-view "
+    type="button"
+    data-view="0"
+    aria-label="See Gentle Gel Cleanser in full"
+  >
+    <img src="/eumasom-samples/designs/bare/reference/p1.webp" alt="" loading="lazy" />
+  </button>
+                    <span class="br-card-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
+                    <button
+    class="br-add"
+    type="button"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add Gentle Gel Cleanser to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+                  </div>
+                  <h3>Gentle Gel Cleanser</h3>
+                  <p>$18</p>
+                </article><article class="br-card">
+                  <div class="br-card-photo">
+                    <button
+    class="kit-view "
+    type="button"
+    data-view="1"
+    aria-label="See Radiant Serum in full"
+  >
+    <img src="/eumasom-samples/designs/bare/reference/p2.webp" alt="" loading="lazy" />
+  </button>
+                    <span class="br-card-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
+                    <button
+    class="br-add"
+    type="button"
+    data-add="1"
+    data-testid="add-1"
+    aria-label="Add Radiant Serum to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+                  </div>
+                  <h3>Radiant Serum</h3>
+                  <p>$32</p>
+                </article><article class="br-card">
+                  <div class="br-card-photo">
+                    <button
+    class="kit-view "
+    type="button"
+    data-view="2"
+    aria-label="See Barrier Cream in full"
+  >
+    <img src="/eumasom-samples/designs/bare/reference/p3.webp" alt="" loading="lazy" />
+  </button>
+                    <span class="br-card-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
+                    <button
+    class="br-add"
+    type="button"
+    data-add="2"
+    
+    aria-label="Add Barrier Cream to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+                  </div>
+                  <h3>Barrier Cream</h3>
+                  <p>$36</p>
+                </article><article class="br-card">
+                  <div class="br-card-photo">
+                    <button
+    class="kit-view "
+    type="button"
+    data-view="3"
+    aria-label="See Hydrating Lip Balm in full"
+  >
+    <img src="/eumasom-samples/designs/bare/reference/p4.webp" alt="" loading="lazy" />
+  </button>
+                    <span class="br-card-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
+                    <button
+    class="br-add"
+    type="button"
+    data-add="3"
+    
+    aria-label="Add Hydrating Lip Balm to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+                  </div>
+                  <h3>Hydrating Lip Balm</h3>
+                  <p>$14</p>
+                </article>
+          </div>
+        </section>
+
+        <section class="br-band is-journal" id="journal" aria-labelledby="br-journal-title">
+          <div class="br-band-copy">
+            <p class="br-eyebrow is-spaced">Beauty journal</p>
+            <h2 class="br-title" id="br-journal-title">
+              Skincare<br />for real life
+            </h2>
+            <p>Tips, routines and stories for your best skin yet.</p>
+            <a class="br-button is-white" href="#all-products" data-catalog-open >Shop the routine <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <figure class="br-band-photo" data-lightbox>
+            <img src="/eumasom-samples/designs/bare/reference/journal.webp" alt="" loading="lazy" />
+          </figure>
+        </section>
+
+        
+      </main>
+
+      <footer class="br-foot" id="contact">
+        <svg
+          class="br-foot-curve"
+          viewBox="0 0 800 300"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path d="M0 220C160 160 300 250 460 230s250-110 340-90V300H0Z" />
+        </svg>
+        <div class="br-foot-grid">
+          <div class="br-foot-brand">
+            <a class="br-logo is-light" href="#top" aria-label="barely., back to the top"
+              >barely.</a
+            >
+            <p>Skincare that fits your everyday.</p>
+          </div>
+          <nav class="br-foot-col" aria-label="Shop">
+            <h3>Shop</h3>
+            <a href="#all-products" data-catalog-open>Cleansers</a><a href="#all-products" data-catalog-open>Serums</a><a href="#all-products" data-catalog-open>Moisturizers</a><a href="#all-products" data-catalog-open>Lip Care</a><a href="#all-products" data-catalog-open>SPF</a>
+          </nav>
+          <nav class="br-foot-col" aria-label="About">
+            <h3>About</h3>
+            <a href="#story">Our story</a><a href="#favorites">Favorites</a><a href="#journal">Journal</a><a href="#contact">Contact</a>
+          </nav>
+          <form class="br-news" data-preview-form>
+            <h3>Stay in the loop</h3>
+            <p>Get skincare tips and exclusive offers.</p>
+            <div class="br-news-row">
+              <label class="br-hidden" for="br-email">Your email</label>
+              <input
+                id="br-email"
+                type="email"
+                placeholder="Your email"
+                autocomplete="email"
+                required
+              />
+              <button type="submit" aria-label="Subscribe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
+            <p class="kit-sent" data-sent role="status">Thank you. You are on the list.</p>
+            
+          </form>
+        </div>
+        <div class="br-foot-bottom">
+          <p>© 2026 barely. All rights reserved.</p>
+          <p><a href="#top">Back to top</a><a href="#contact">Contact</a></p>
+        </div>
+      </footer>
+    </div>
+    <dialog class="shop-viewer" data-viewer aria-label="Product photo">
+    <button class="shop-viewer-close" type="button" data-viewer-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button
+      class="shop-viewer-step is-prev"
+      type="button"
+      data-viewer-step="-1"
+      aria-label="Previous piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+    </button>
+    <figure>
+      <img src="" alt="" data-viewer-photo />
+      <figcaption>
+        <span><strong data-viewer-name></strong><em data-viewer-price></em></span>
+        <button class="shop-viewer-add viewer-add" type="button" data-viewer-add>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-viewer-add-label>Add to bag</span>
+  </button>
+      </figcaption>
+    </figure>
+    <button
+      class="shop-viewer-step is-next"
+      type="button"
+      data-viewer-step="1"
+      aria-label="Next piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+    </button>
+  </dialog> <dialog
+    class="catalog"
+    id="all-products"
+    data-catalog
+    aria-labelledby="catalog-title"
+  >
+    <header class="catalog-bar">
+      <button class="catalog-back" type="button" data-catalog-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span>Back to shop</span>
+      </button>
+      <p class="catalog-shop">barely.</p>
+      <button class="catalog-bag" type="button" data-cart-open aria-label="Bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <div class="catalog-body">
+      <div class="catalog-head">
+        <div>
+          <h2 id="catalog-title">All products</h2>
+          <p>5 pieces. Tap a photo to see it in full.</p>
+        </div>
+        <div class="catalog-sort" role="group" aria-label="Sort products">
+          <button type="button" data-catalog-sort="featured" aria-pressed="true">Featured</button>
+          <button type="button" data-catalog-sort="low" aria-pressed="false">Lowest price</button>
+          <button type="button" data-catalog-sort="high" aria-pressed="false">Highest price</button>
+        </div>
+      </div>
+
+      <ul class="catalog-grid" data-catalog-grid>
+        <li
+              data-order="0"
+              data-price="18"
+              style="--i: 0"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="0"
+                  aria-label="See Gentle Gel Cleanser in full"
+                >
+                  <img src="/eumasom-samples/designs/bare/reference/p1.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="0"
+                  aria-label="Add Gentle Gel Cleanser to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Gentle Gel Cleanser</h3>
+              <p>$18.00</p>
+            </li><li
+              data-order="1"
+              data-price="32"
+              style="--i: 1"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="1"
+                  aria-label="See Radiant Serum in full"
+                >
+                  <img src="/eumasom-samples/designs/bare/reference/p2.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="1"
+                  aria-label="Add Radiant Serum to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Radiant Serum</h3>
+              <p>$32.00</p>
+            </li><li
+              data-order="2"
+              data-price="36"
+              style="--i: 2"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="2"
+                  aria-label="See Barrier Cream in full"
+                >
+                  <img src="/eumasom-samples/designs/bare/reference/p3.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="2"
+                  aria-label="Add Barrier Cream to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Barrier Cream</h3>
+              <p>$36.00</p>
+            </li><li
+              data-order="3"
+              data-price="14"
+              style="--i: 3"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="3"
+                  aria-label="See Hydrating Lip Balm in full"
+                >
+                  <img src="/eumasom-samples/designs/bare/reference/p4.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="3"
+                  aria-label="Add Hydrating Lip Balm to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Hydrating Lip Balm</h3>
+              <p>$14.00</p>
+            </li><li
+              data-order="4"
+              data-price="58"
+              style="--i: 4"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="4"
+                  aria-label="See Radiant Serum Duo in full"
+                >
+                  <img src="/eumasom-samples/designs/bare/reference/bottle.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="4"
+                  aria-label="Add Radiant Serum Duo to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Radiant Serum Duo</h3>
+              <p>$58.00</p>
+            </li>
+      </ul>
+    </div>
+
+    <p class="catalog-toast" data-catalog-toast role="status" aria-live="polite">
+      <span data-catalog-toast-text>Added to your bag</span>
+      <button type="button" data-cart-open>View bag</button>
+    </p>
+  </dialog>
+    <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
+    <div class="shop-checkout-head">
+      <h2 id="checkout-title" data-checkout-title>Your bag</h2>
+      <button type="button" data-checkout-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="shop-checkout-body">
+      <section data-stage="1">
+        <ul class="plain shop-bag" data-bag></ul>
+      </section>
+      <section data-stage="2" hidden>
+        <p class="shop-hint">This is a preview. Nothing you type here is sent anywhere.</p>
+        <label>Full name<input type="text" autocomplete="off" value="Chiamaka Obi" /></label>
+        <label>Phone number<input type="tel" autocomplete="off" value="0803 000 0000" /></label>
+        <label
+          >Delivery address<input type="text" autocomplete="off" value="14 Admiralty Way, Lekki"
+        /></label>
+      </section>
+      <section data-stage="3" hidden>
+        <div class="shop-pay-options">
+          <button type="button" aria-pressed="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg> Card<small>Verve, Visa, Mastercard</small>
+          </button>
+          <button type="button" aria-pressed="false">
+            Bank transfer<small>Confirmed automatically</small>
+          </button>
+        </div>
+        <div class="shop-card-form" aria-hidden="true">
+          <span>Card number</span><strong>5399 •••• •••• 2041</strong> <span>Expiry</span
+          ><strong>08/28</strong>
+        </div>
+        <p class="shop-hint">Preview only: no payment is taken.</p>
+      </section>
+      <section data-stage="4" hidden>
+        <div class="shop-done">
+          <span class="shop-done-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+          <h3>Payment confirmed</h3>
+          <p data-order-ref></p>
+          <p class="shop-hint">
+            Confirmed by the bank, not a screenshot. Your receipt is on its way.
+          </p>
+        </div>
+      </section>
+      <dl class="shop-totals" data-totals></dl>
+    </div>
+    <div class="shop-checkout-foot">
+      <button class="shop-button" type="button" data-checkout-next data-testid="checkout-next">
+        Checkout
+      </button>
+    </div>
+  </dialog>
+    <script type="application/json" id="shop-data">
+      {"name":"barely.","seed":"barely.","delivery":5,"currency":"USD","items":[{"name":"Gentle Gel Cleanser","price":18,"example":false,"photo":"/eumasom-samples/designs/bare/reference/p1.webp"},{"name":"Radiant Serum","price":32,"example":false,"photo":"/eumasom-samples/designs/bare/reference/p2.webp"},{"name":"Barrier Cream","price":36,"example":false,"photo":"/eumasom-samples/designs/bare/reference/p3.webp"},{"name":"Hydrating Lip Balm","price":14,"example":false,"photo":"/eumasom-samples/designs/bare/reference/p4.webp"},{"name":"Radiant Serum Duo","price":58,"example":false,"photo":"/eumasom-samples/designs/bare/reference/bottle.webp"}]}
+    </script>
+      </body>
+    </html>
