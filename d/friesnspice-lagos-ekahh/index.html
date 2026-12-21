@@ -1,7 +1,7 @@
 <!doctype html>
     <html
       lang="en-NG"
-      data-template="savor"
+      data-template="ember"
       
       data-kit
       
@@ -27,11 +27,11 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&amp;family=Outfit:wght@400;500;600&amp;display=swap"
+          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Rubik:wght@400;500;600&amp;display=swap"
         />
         <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
         <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/savor.css?v=26e85b5ad0" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/ember.css?v=c4982487fb" />
         
         
         <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
@@ -40,28 +40,45 @@
       <body>
         <div class="sample-bar"><strong>Sample preview</strong> made for Friesnspice by
       Eumasom. Prices marked with * are examples.</div>
-    <div class="sv-page" id="top">
-      <header class="sv-head">
-        <div class="sv-wrap sv-head-row">
-          <a class="sv-brand" href="#top" aria-label="Friesnspice, back to the top">
-            <span class="sv-emblem"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
-  <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="2" />
+    <div class="em-page" id="top">
+      <div class="em-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <header class="em-head">
+        <div class="em-wrap em-head-row">
+          <nav class="em-nav" aria-label="Main">
+            <a href="#top" class="is-current"
+                  >Home</a
+                ><a href="#about" class=""
+                  >About</a
+                ><a href="#all-products" class=""
+                  >Menu</a
+                ><a href="#reserve" class=""
+                  >Requests</a
+                ><a href="#contact" class=""
+                  >Contact</a
+                >
+          </nav>
+          <a class="em-brand" href="#top" aria-label="Friesnspice, back to the top">
+            <span class="em-mark"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
   <path
-    d="M16 22c-2.6 0-4-2-4-4s1.7-4 4-4c.6-2.6 2.8-4 5-4 1.6 0 3 .7 3.9 1.9A5 5 0 0 1 33 14c2.3 0 4 1.8 4 4s-1.5 4-4 4v9H16Z"
+    d="M6 36h36M9 33a15 15 0 0 1 30 0Z"
     stroke="currentColor"
-    stroke-width="2"
+    stroke-width="2.4"
     stroke-linejoin="round"
   />
-  <path d="M16 35h17" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+  <circle cx="24" cy="15" r="2.4" stroke="currentColor" stroke-width="2.2" />
+  <path
+    d="M17 9c0-2 2-2 2-4M24 8c0-2 2-2 2-4M31 9c0-2 2-2 2-4"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
 </svg></span>
-            <span class="sv-brand-name">Friesnspice</span>
+            <span class="em-brand-name">Friesnspice</span>
           </a>
-          <nav class="sv-nav" aria-label="Main">
-            <a href="#all-products">Menu</a><a href="#specials">Specials</a><a href="#ask">Ask us</a><a href="#contact">Contact</a>
-          </nav>
-          <div class="sv-head-end">
+          <div class="em-head-end">
+            <a class="em-icon" href="#all-products" data-catalog-open aria-label="Search the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
             <button
-    class="sv-bag"
+    class="em-icon em-bag"
     type="button"
     data-cart-open
     data-testid="cart-open"
@@ -69,272 +86,474 @@
   >
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="kit-count" data-cart-count>0</span>
   </button>
-            <a class="sv-button is-orange sv-head-cta" href="#all-products" data-catalog-open>Order now</a>
+            <details class="em-menu">
+              <summary aria-label="Open the menu"><i></i><i></i><i></i></summary>
+              <nav aria-label="Menu">
+                <a href="#top">Home</a><a href="#about">About</a><a href="#all-products">Menu</a><a href="#reserve">Requests</a><a href="#contact">Contact</a>
+              </nav>
+            </details>
           </div>
         </div>
       </header>
 
       <main>
-        <section class="sv-hero">
-          <div class="sv-wrap sv-hero-row">
-            <div class="sv-hero-copy">
-              <h1>Five years of service and over a thousand happy clients set us apart.</h1>
-              <p>Satisfying Breakfast &amp; Lunch Trays &amp; Boxes</p>
-              <a class="sv-button is-olive" href="#all-products" data-catalog-open data-testid="hero-shop">Order now</a>
-            </div>
-            <div class="sv-hero-art">
-              <svg class="sv-hero-blob" viewBox="0 0 200 200" aria-hidden="true">
-    <path
-      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
-    />
-  </svg>
-              <div class="sv-hero-plate " data-lightbox data-photos="hero.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-3.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-4.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-6.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-8.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-9.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-10.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-12.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-13.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-14.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-15.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-16.webp">
-                <img src="hero-cut.webp" alt="" fetchpriority="high" />
+        <section class="em-hero" aria-labelledby="em-hero-title">
+          <img
+    class="em-deco is-leaf"
+    src="/eumasom-samples/designs/ember/art/leaf.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap em-hero-row">
+            <div class="em-hero-copy">
+              <h1 id="em-hero-title">Five years of service and over a thousand happy clients set us apart.</h1>
+              <div class="em-hero-text">
+                <i aria-hidden="true"></i>
+                <div>
+                  <p>Satisfying Breakfast &amp; Lunch Trays &amp; Boxes</p>
+                  <a class="em-button" href="#all-products" data-catalog-open data-testid="hero-shop">See our menu</a>
+                </div>
               </div>
+              <dl class="em-stats">
+                <div>
+                      <dt>On our menu</dt>
+                      <dd>16</dd>
+                    </div><div>
+                      <dt>Kinds of food</dt>
+                      <dd>4</dd>
+                    </div><div>
+                      <dt>Chat with us</dt>
+                      <dd>24/7</dd>
+                    </div>
+              </dl>
+            </div>
+            <div class="em-hero-art " data-lightbox data-photos="hero.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-3.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-4.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-6.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-8.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-9.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-10.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-12.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-13.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-14.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-15.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-16.webp">
+              <img src="hero-cut.webp" alt="" fetchpriority="high" />
+            </div>
+            <div class="em-badge" aria-hidden="true">
+              <svg viewBox="0 0 120 120">
+                <defs>
+                  <path id="em-ring" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0" />
+                </defs>
+                <text>
+                  <textPath href="#em-ring" textLength="286" lengthAdjust="spacing">
+                    FRIESNSPICE • ORDER ONLINE • 
+                  </textPath>
+                </text>
+              </svg>
+              <p><strong>16</strong><span>Dishes to try</span></p>
             </div>
           </div>
-          <svg
-            class="sv-wave is-sand"
-            viewBox="0 0 1440 160"
-            preserveAspectRatio="none"
-            aria-hidden="true"
-          >
-            <path
-              d="M0 70c120-40 240-60 380-20s250 70 420 40 300-90 450-60c80 16 140 40 190 60v70H0Z"
-            />
-          </svg>
-          <svg
-            class="sv-wave is-cream"
-            viewBox="0 0 1440 160"
-            preserveAspectRatio="none"
-            aria-hidden="true"
-          >
-            <path d="M0 110c160-50 300-50 460-10s300 50 470 10 330-70 510-20v70H0Z" />
-          </svg>
         </section>
 
-        <section class="sv-specials" id="specials" aria-labelledby="sv-specials-title">
-          <div class="sv-wrap">
-            <header class="sv-heading">
-              <h2 id="sv-specials-title">Our Specials</h2>
-              <p>Two plates our customers love most.</p>
+        <section class="em-band" aria-label="Inside Friesnspice">
+          <div class="em-wrap">
+            <figure class="em-band-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-3.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-4.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-6.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-8.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-9.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-10.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-12.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-13.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-14.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-15.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-16.webp">
+              <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-5-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+              <span class="em-band-open" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </figure>
+          </div>
+        </section>
+
+        <section class="em-section em-about" id="about" aria-labelledby="em-about-title">
+          <img
+    class="em-deco is-pizza"
+    src="/eumasom-samples/designs/ember/art/pizza.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap em-about-row">
+            <div class="em-collage">
+              <figure data-lightbox data-photos="hero.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-3.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-4.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-6.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-8.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-9.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-10.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-12.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-13.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-14.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-15.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-16.webp">
+                <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-7-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+              </figure>
+              <p class="em-collage-stat">
+                <strong>04</strong><span>Kinds of food</span>
+              </p>
+              <figure data-lightbox data-photos="hero.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-3.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-4.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-6.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-8.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-9.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-10.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-12.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-13.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-14.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-15.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-16.webp">
+                <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-11-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+              </figure>
+              <figure data-lightbox data-photos="hero.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-3.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-4.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-6.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-8.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-9.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-10.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-12.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-13.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-14.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-15.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-16.webp">
+                <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-1-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+              </figure>
+            </div>
+            <div class="em-about-copy">
+              <p class="em-eyebrow"><span>About us</span></p>
+              <h2 id="em-about-title">About Friesnspice</h2>
+              <p>We are based in Yaba, Lagos and have been serving fresh breakfast and lunch trays for five years. Over a thousand clients trust us for bulk, corporate and same‑day orders. Our aim is to make every meal convenient and enjoyable.</p>
+              <ul class="em-points">
+                <li>
+                      <span class="em-point-icon"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <path
+    d="M6 36h36M9 33a15 15 0 0 1 30 0Z"
+    stroke="currentColor"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <circle cx="24" cy="15" r="2.4" stroke="currentColor" stroke-width="2.2" />
+  <path
+    d="M17 9c0-2 2-2 2-4M24 8c0-2 2-2 2-4M31 9c0-2 2-2 2-4"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg></span>
+                      <div>
+                        <h3>Breakfast trays</h3>
+                        <p>Shop the collection</p>
+                      </div>
+                    </li><li>
+                      <span class="em-point-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span>
+                      <div>
+                        <h3>Lunch boxes</h3>
+                        <p>Shop the collection</p>
+                      </div>
+                    </li>
+              </ul>
+              <a class="em-button" href="#menu">See the menu</a>
+            </div>
+          </div>
+        </section>
+
+        <div class="em-marquee" aria-hidden="true">
+          <p>
+            <span>Breakfast trays</span><i>✽</i><span>Lunch boxes</span><i>✽</i><span>Platter packages</span><i>✽</i><span>Event catering</span><i>✽</i><span>Breakfast trays</span><i>✽</i><span>Lunch boxes</span><i>✽</i><span>Platter packages</span><i>✽</i><span>Event catering</span><i>✽</i>
+          </p>
+        </div>
+
+        <section class="em-section em-booking" aria-labelledby="em-booking-title">
+          <img
+    class="em-deco is-rings"
+    src="/eumasom-samples/designs/ember/art/rings.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap em-booking-row">
+            <div class="em-booking-copy">
+              <p class="em-eyebrow"><span>Easy ordering</span></p>
+              <h2 id="em-booking-title">Ordering from us is easy. Pick, pay and we get to work</h2>
+              <p>See every dish and price on our menu, add what you like to your bag and check out safely online.</p>
+              <ul class="em-checks">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Every dish and price in one place</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Questions answered any time in our chat</li>
+              </ul>
+              <p class="em-request">
+                <span>Questions?</span>
+                <a href="#ask">Chat with us</a>
+              </p>
+              <a class="em-button" href="#reserve">Send a request</a>
+            </div>
+            <div class="em-booking-photos">
+              <figure data-lightbox data-photos="hero.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-3.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-4.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-6.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-8.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-9.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-10.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-12.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-13.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-14.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-15.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-16.webp">
+                    <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-5-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  </figure><figure data-lightbox data-photos="hero.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-3.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-4.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-6.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-8.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-9.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-10.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-12.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-13.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-14.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-15.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-16.webp">
+                    <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-7-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  </figure><figure data-lightbox data-photos="hero.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-3.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-4.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-6.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-8.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-9.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-10.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-12.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-13.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-14.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-15.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-16.webp">
+                    <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-11-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="em-section em-food" id="menu" aria-labelledby="em-food-title">
+          <img
+    class="em-deco is-chilli"
+    src="/eumasom-samples/designs/ember/art/chilli.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap">
+            <header class="em-heading">
+              <p class="em-eyebrow"><span>Our menu</span></p>
+              <h2 id="em-food-title">Made Fresh, Ready When You Are</h2>
             </header>
-            <article class="sv-special ">
-                  <div class="sv-special-copy">
-                    <svg class="sv-bean" viewBox="0 0 60 26" aria-hidden="true">
-  <path d="M4 18C6 6 26 0 44 3c12 2 15 9 10 14-6 6-22 8-36 7C8 23 3 22 4 18Z" />
-</svg>
-                    <h3>Small chops packs</h3>
-                    <p>Shop the collection</p>
-                    <p class="sv-meta">Breakfast trays</p>
-                    <div class="sv-special-buy">
-                      <span class="sv-price">₦6,500*</span>
-                      <button
-    class="sv-button is-olive is-small sv-buy"
-    type="button"
-    data-add="0"
-    data-testid="add-0"
-    aria-label="Add Small chops packs to bag"
-  >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to order</span>
-  </button>
-                    </div>
-                  </div>
-                  <div class="sv-special-art">
-                    <svg class="sv-special-blob" viewBox="0 0 200 200" aria-hidden="true">
-    <path
-      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
-    />
-  </svg> <svg class="sv-sprinkles" viewBox="0 0 300 300" aria-hidden="true">
-  <g fill="currentColor">
-    <circle cx="22" cy="40" r="2.6" />
-    <circle cx="34" cy="48" r="1.8" />
-    <circle cx="270" cy="70" r="2.4" />
-    <circle cx="282" cy="58" r="1.6" />
-    <circle cx="250" cy="262" r="2.2" />
-  </g>
-  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-    <path d="M10 120l18 18M28 120l-18 18" />
-    <path d="M240 30c8 6 12 14 12 24M252 40l9-6M246 46l-9-3" />
-  </g>
-</svg>
-                    <button
-    class="kit-view sv-round sv-special-bowl"
+            <div class="em-tabs">
+              <input
+                    class="em-tab-input"
+                    type="radio"
+                    name="em-tab"
+                    id="em-tab-0"
+                    checked
+                  />
+              
+              <div class="em-panel" data-panel="0">
+                    <article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
     type="button"
     data-view="0"
     aria-label="See Small chops packs in full"
   >
     <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-1-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
-                  </div>
-                </article><article class="sv-special is-flipped">
-                  <div class="sv-special-copy">
-                    <svg class="sv-bean" viewBox="0 0 60 26" aria-hidden="true">
-  <path d="M4 18C6 6 26 0 44 3c12 2 15 9 10 14-6 6-22 8-36 7C8 23 3 22 4 18Z" />
-</svg>
-                    <h3>Breakfast sandwich platter</h3>
-                    <p>Shop the collection</p>
-                    <p class="sv-meta">Lunch boxes</p>
-                    <div class="sv-special-buy">
-                      <span class="sv-price">₦4,500*</span>
-                      <button
-    class="sv-button is-olive is-small sv-buy"
+    <div class="em-dish-copy">
+      <h3>Small chops packs</h3>
+      
+      <p>Shop the collection</p>
+      <p class="em-price">₦6,500*</p>
+      <button
+    class="em-button is-small"
     type="button"
-    data-add="1"
-    data-testid="add-1"
-    aria-label="Add Breakfast sandwich platter to bag"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add Small chops packs to bag"
   >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to order</span>
+    <span>Order now</span>
   </button>
-                    </div>
-                  </div>
-                  <div class="sv-special-art">
-                    <svg class="sv-special-blob" viewBox="0 0 200 200" aria-hidden="true">
-    <path
-      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
-    />
-  </svg> <svg class="sv-sprinkles" viewBox="0 0 300 300" aria-hidden="true">
-  <g fill="currentColor">
-    <circle cx="22" cy="40" r="2.6" />
-    <circle cx="34" cy="48" r="1.8" />
-    <circle cx="270" cy="70" r="2.4" />
-    <circle cx="282" cy="58" r="1.6" />
-    <circle cx="250" cy="262" r="2.2" />
-  </g>
-  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-    <path d="M10 120l18 18M28 120l-18 18" />
-    <path d="M240 30c8 6 12 14 12 24M252 40l9-6M246 46l-9-3" />
-  </g>
-</svg>
-                    <button
-    class="kit-view sv-round sv-special-bowl"
+    </div>
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
     type="button"
     data-view="1"
     aria-label="See Breakfast sandwich platter in full"
   >
     <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-2-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
-                  </div>
-                </article>
-          </div>
-        </section>
-
-        <section class="sv-dishes" id="dishes" aria-labelledby="sv-dishes-title">
-          <div class="sv-wrap">
-            <header class="sv-heading">
-              <h2 id="sv-dishes-title">Popular Dishes</h2>
-              <p>Tap + to add a plate to your order.</p>
-            </header>
-            <div class="sv-dish-row"><article class="sv-dish">
-    <div class="sv-dish-photo">
-      <svg class="sv-dish-blob" viewBox="0 0 200 200" aria-hidden="true">
-    <path
-      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
-    />
-  </svg> <button
-    class="kit-view sv-round"
+    <div class="em-dish-copy">
+      <h3>Breakfast sandwich platter</h3>
+      
+      <p>Shop the collection</p>
+      <p class="em-price">₦4,500*</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="1"
+    data-testid="add-1"
+    aria-label="Add Breakfast sandwich platter to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
     type="button"
     data-view="2"
     aria-label="See Party food combo in full"
   >
     <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-3.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-3-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
+    <div class="em-dish-copy">
+      <h3>Party food combo</h3>
+      
+      <p>Shop the collection</p>
+      <p class="em-price">₦12,000*</p>
       <button
-    class="sv-add"
+    class="em-button is-small"
     type="button"
     data-add="2"
     
     aria-label="Add Party food combo to bag"
   >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    <span>Order now</span>
   </button>
     </div>
-    <h3>Party food combo</h3>
-    <p class="sv-dish-text">Example price</p>
-    <p class="sv-price">₦12,000*</p>
-  </article><article class="sv-dish">
-    <div class="sv-dish-photo">
-      <svg class="sv-dish-blob" viewBox="0 0 200 200" aria-hidden="true">
-    <path
-      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
-    />
-  </svg> <button
-    class="kit-view sv-round"
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
     type="button"
     data-view="3"
     aria-label="See Breakfast platter box in full"
   >
     <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-4.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-4-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
+    <div class="em-dish-copy">
+      <h3>Breakfast platter box</h3>
+      
+      <p>Shop the collection</p>
+      <p class="em-price">₦3,500*</p>
       <button
-    class="sv-add"
+    class="em-button is-small"
     type="button"
     data-add="3"
     
     aria-label="Add Breakfast platter box to bag"
   >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    <span>Order now</span>
   </button>
     </div>
-    <h3>Breakfast platter box</h3>
-    <p class="sv-dish-text">Example price</p>
-    <p class="sv-price">₦3,500*</p>
-  </article><article class="sv-dish">
-    <div class="sv-dish-photo">
-      <svg class="sv-dish-blob" viewBox="0 0 200 200" aria-hidden="true">
-    <path
-      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
-    />
-  </svg> <button
-    class="kit-view sv-round"
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
     type="button"
     data-view="4"
     aria-label="See Assorted sandwiches in full"
   >
     <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-5-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
+    <div class="em-dish-copy">
+      <h3>Assorted sandwiches</h3>
+      
+      <p>Shop the collection</p>
+      <p class="em-price">₦25,000*</p>
       <button
-    class="sv-add"
+    class="em-button is-small"
     type="button"
     data-add="4"
     
     aria-label="Add Assorted sandwiches to bag"
   >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    <span>Order now</span>
   </button>
     </div>
-    <h3>Assorted sandwiches</h3>
-    <p class="sv-dish-text">Example price</p>
-    <p class="sv-price">₦25,000*</p>
-  </article><article class="sv-dish">
-    <div class="sv-dish-photo">
-      <svg class="sv-dish-blob" viewBox="0 0 200 200" aria-hidden="true">
-    <path
-      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
-    />
-  </svg> <button
-    class="kit-view sv-round"
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
     type="button"
     data-view="5"
     aria-label="See Event food box in full"
   >
     <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-6.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-6-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
+    <div class="em-dish-copy">
+      <h3>Event food box</h3>
+      
+      <p>Shop the collection</p>
+      <p class="em-price">₦5,000*</p>
       <button
-    class="sv-add"
+    class="em-button is-small"
     type="button"
     data-add="5"
     
     aria-label="Add Event food box to bag"
   >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    <span>Order now</span>
   </button>
     </div>
-    <h3>Event food box</h3>
-    <p class="sv-dish-text">Example price</p>
-    <p class="sv-price">₦5,000*</p>
-  </article></div>
-            <p class="sv-all"><a class="sv-button is-outline" href="#all-products" data-catalog-open>See the full menu</a></p>
+  </article>
+                  </div>
+            </div>
+            <p class="em-center"><a class="em-button" href="#all-products" data-catalog-open>View more</a></p>
+          </div>
+        </section>
+
+        <section class="em-reserve" id="reserve" aria-labelledby="em-reserve-title">
+          <img class="em-reserve-bg" src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp" alt="" loading="lazy" />
+          <div class="em-wrap em-reserve-row">
+            <div class="em-reserve-copy">
+              <p class="em-eyebrow"><span>Requests</span></p>
+              <h2 id="em-reserve-title">Planning Something? Tell Us When</h2>
+              <p>Orders for events, parties and the office. Send your details and we will get back to you.</p>
+            </div>
+            <form class="em-form" data-preview-form>
+              <h3>Send a request</h3>
+              <label>
+                <span class="em-hidden">Full name</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/></svg>
+                <input type="text" placeholder="Full name" autocomplete="name" required />
+              </label>
+              <label>
+                <span class="em-hidden">Date</span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8" />
+  <path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+</svg>
+                <input type="date" required />
+              </label>
+              <label>
+                <span class="em-hidden">Phone number</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+                <input type="tel" placeholder="Phone number" autocomplete="tel" required />
+              </label>
+              <label>
+                <span class="em-hidden">Email address</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg>
+                <input type="email" placeholder="Email address" autocomplete="email" />
+              </label>
+              <button class="em-button is-wide" type="submit">Send request</button>
+              <p class="kit-sent" data-sent role="status">Thank you. We will get back to you shortly.</p>
+            </form>
+          </div>
+        </section>
+
+        <section class="em-section em-voices" aria-labelledby="em-voices-title">
+          <div class="em-wrap" data-carousel-root>
+            <header class="em-heading">
+              <p class="em-eyebrow"><span>Our story</span></p>
+              <h2 id="em-voices-title">From the Kitchen at Friesnspice</h2>
+            </header>
+            <div class="em-quote-row">
+              
+              <div class="em-quotes" data-carousel tabindex="0">
+                <blockquote class="em-quote is-plain">
+                      
+                      <div>
+                        <span class="em-quote-mark"><svg viewBox="0 0 48 40" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M4 40V22C4 10 10 3 20 0l2 5c-6 3-9 8-9 14h9v21Zm24 0V22c0-12 6-19 16-22l2 5c-6 3-9 8-9 14h9v21Z"
+  />
+</svg></span>
+                        <footer>
+                          <strong>Friesnspice</strong>
+                          <span>Our promise</span>
+                        </footer>
+                        <p>We are based in Yaba, Lagos and have been serving fresh breakfast and lunch trays for five years. Over a thousand clients trust us for bulk, corporate and same‑day orders. Our aim is to make every meal convenient and enjoyable.</p>
+                        
+                      </div>
+                    </blockquote>
+              </div>
+              
+            </div>
+          </div>
+        </section>
+
+        <section class="em-section em-stories" aria-labelledby="em-stories-title">
+          <img
+    class="em-deco is-sushi"
+    src="/eumasom-samples/designs/ember/art/sushi.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap">
+            <header class="em-heading">
+              <p class="em-eyebrow"><span>Try these</span></p>
+              <h2 id="em-stories-title">Favourites from Our Kitchen</h2>
+            </header>
+            <ul class="em-cards">
+              <li class="em-card">
+                    <figure data-lightbox data-photos="hero.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-3.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-4.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-6.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-8.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-9.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-10.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-12.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-13.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-14.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-15.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-16.webp">
+                      <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-7-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <figcaption>₦6,500*</figcaption>
+                    </figure>
+                    <div class="em-card-body">
+                      <h3>Party food containers</h3>
+                      <p>Shop the collection</p>
+                      <a href="#all-products" aria-label="Party food containers"
+                        ><span>Find out more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
+                      >
+                    </div>
+                  </li><li class="em-card">
+                    <figure data-lightbox data-photos="hero.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-3.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-4.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-6.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-8.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-9.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-10.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-12.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-13.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-14.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-15.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-16.webp">
+                      <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-8.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-8-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <figcaption>₦4,500*</figcaption>
+                    </figure>
+                    <div class="em-card-body">
+                      <h3>Morning meeting breakfast platter</h3>
+                      <p>Shop the collection</p>
+                      <a href="#all-products" aria-label="Morning meeting breakfast platter"
+                        ><span>Find out more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
+                      >
+                    </div>
+                  </li><li class="em-card">
+                    <figure data-lightbox data-photos="hero.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-3.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-4.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-5.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-6.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-7.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-8.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-9.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-10.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-11.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-12.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-13.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-14.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-15.webp /eumasom-samples/d/friesnspice-lagos-ekahh/photo-16.webp">
+                      <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-9.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-9-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <figcaption>₦12,000*</figcaption>
+                    </figure>
+                    <div class="em-card-body">
+                      <h3>Event food platters</h3>
+                      <p>Shop the collection</p>
+                      <a href="#all-products" aria-label="Event food platters"
+                        ><span>Find out more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
+                      >
+                    </div>
+                  </li>
+            </ul>
           </div>
         </section>
 
@@ -392,75 +611,105 @@
       </div>
     </div>
   </section>
-
-        <section class="sv-order" id="contact" aria-labelledby="sv-order-title">
-          <div class="sv-wrap sv-order-row">
-            <div class="sv-order-copy">
-              <svg class="sv-bean" viewBox="0 0 60 26" aria-hidden="true">
-  <path d="M4 18C6 6 26 0 44 3c12 2 15 9 10 14-6 6-22 8-36 7C8 23 3 22 4 18Z" />
-</svg>
-              <h2 id="sv-order-title">Order in Minutes</h2>
-              <p>Pick your food online, pay safely, and Friesnspice gets your order at once.</p>
-              <ul>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Breakfast trays</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Lunch boxes</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Same‑day delivery</li>
-              </ul>
-            </div>
-            <form class="sv-form" data-preview-form>
-              <label>
-                <span>Your name</span>
-                <input type="text" autocomplete="name" required />
-              </label>
-              <label>
-                <span>Phone or WhatsApp</span>
-                <input type="tel" autocomplete="tel" inputmode="tel" required />
-              </label>
-              <button class="sv-button is-orange" type="submit">Call me back</button>
-              <p class="kit-sent" data-sent role="status">Thank you. We will call you shortly.</p>
-            </form>
-          </div>
-        </section>
       </main>
 
-      <footer class="sv-foot">
-        <svg
-          class="sv-wave is-peach"
-          viewBox="0 0 1440 120"
-          preserveAspectRatio="none"
-          aria-hidden="true"
-        >
-          <path d="M0 50c180-50 330-40 480 0s320 50 500 10 330-60 460-30v90H0Z" />
-        </svg>
-        <svg
-          class="sv-wave is-olive"
-          viewBox="0 0 1440 120"
-          preserveAspectRatio="none"
-          aria-hidden="true"
-        >
-          <path d="M0 70c180-50 330-40 480 0s320 50 500 10 330-60 460-30v70H0Z" />
-        </svg>
-        <div class="sv-foot-body">
-          <div class="sv-wrap sv-foot-row">
-            <div class="sv-foot-brand">
-              <p class="sv-foot-name"><span class="sv-dot"></span>Friesnspice</p>
-              <p>Satisfying Breakfast &amp; Lunch Trays &amp; Boxes</p>
-            </div>
-            <nav class="sv-foot-nav" aria-label="Footer">
-              <a href="#all-products">Menu</a><a href="#specials">Specials</a><a href="#ask">Ask us</a><a href="#contact">Contact</a>
-            </nav>
-            <div class="sv-foot-social">
-              <a
-                      href="https://www.instagram.com/_friesnspice_/"
-                      target="_blank"
-                      rel="noopener"
-                      aria-label="Instagram"
-                      ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a
-                    >
-              <a href="#ask" aria-label="Chat with us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg></a>
-              <a href="#top" aria-label="Back to the top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      <footer class="em-foot" id="contact">
+        <img
+    class="em-deco is-side-l"
+    src="/eumasom-samples/designs/ember/art/side-l.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  /> <img
+    class="em-deco is-side-r"
+    src="/eumasom-samples/designs/ember/art/side-r.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+        <div class="em-wrap em-foot-grid">
+          <div class="em-foot-brand">
+            <a class="em-brand" href="#top">
+              <span class="em-mark"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <path
+    d="M6 36h36M9 33a15 15 0 0 1 30 0Z"
+    stroke="currentColor"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <circle cx="24" cy="15" r="2.4" stroke="currentColor" stroke-width="2.2" />
+  <path
+    d="M17 9c0-2 2-2 2-4M24 8c0-2 2-2 2-4M31 9c0-2 2-2 2-4"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg></span>
+              <span class="em-brand-name">Friesnspice</span>
+            </a>
+            <p>Satisfying Breakfast &amp; Lunch Trays &amp; Boxes</p>
+          </div>
+          <nav aria-label="Quick links">
+            <h3>Quick links</h3>
+            <a href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Home</a><a href="#about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>About</a><a href="#all-products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Menu</a><a href="#reserve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Requests</a><a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Contact</a>
+          </nav>
+          <div>
+            <h3>Our services</h3>
+            <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Breakfast trays</p><p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Lunch boxes</p><p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Platter packages</p><p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Event catering</p>
+          </div>
+          <div class="em-foot-picks">
+            <h3>Popular now</h3>
+            <div class="em-foot-pick">
+                  <button
+    class="kit-view em-foot-pick-photo"
+    type="button"
+    data-view="0"
+    aria-label="See Small chops packs in full"
+  >
+    <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-1-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                  <p><span>₦6,500*</span><strong>Small chops packs</strong></p>
+                </div><div class="em-foot-pick">
+                  <button
+    class="kit-view em-foot-pick-photo"
+    type="button"
+    data-view="1"
+    aria-label="See Breakfast sandwich platter in full"
+  >
+    <img src="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp" srcset="/eumasom-samples/d/friesnspice-lagos-ekahh/photo-2-sm.webp 1100w, /eumasom-samples/d/friesnspice-lagos-ekahh/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                  <p><span>₦4,500*</span><strong>Breakfast sandwich platter</strong></p>
+                </div>
+          </div>
+        </div>
+        <div class="em-wrap em-foot-info">
+          <div>
+            <span class="em-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+            <div>
+              <h3>Location</h3>
+              <p><a href="#ask">Ask us where to find us</a></p>
             </div>
           </div>
-          <p class="sv-wrap sv-copy">© 2026 Friesnspice. Sample by Eumasom.</p>
+          <div>
+            <span class="em-info-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8" />
+  <path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+</svg></span>
+            <div>
+              <h3>Opening hours</h3>
+              <p>Order online any time</p>
+            </div>
+          </div>
+          <div>
+            <span class="em-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+            <div>
+              <h3>Contact us</h3>
+              
+              <p><a href="#ask">Chat with us</a></p>
+            </div>
+          </div>
         </div>
+        <p class="em-foot-base">© 2026 Friesnspice. Sample by Eumasom.</p>
       </footer>
     </div>
     <dialog class="shop-viewer" data-viewer aria-label="Product photo">

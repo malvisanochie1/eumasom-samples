@@ -1,7 +1,7 @@
 <!doctype html>
     <html
       lang="en-NG"
-      data-template="savor"
+      data-template="zest"
       
       data-kit
       
@@ -27,11 +27,11 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&amp;family=Outfit:wght@400;500;600&amp;display=swap"
+          href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&amp;family=Raleway:wght@400;500;600;700&amp;display=swap"
         />
         <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
         <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/savor.css?v=26e85b5ad0" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/zest.css?v=a0fd5d26d6" />
         
         
         <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
@@ -40,28 +40,39 @@
       <body>
         <div class="sample-bar"><strong>Sample preview</strong> made for Goodiesculinary by
       Eumasom. Prices marked with * are examples.</div>
-    <div class="sv-page" id="top">
-      <header class="sv-head">
-        <div class="sv-wrap sv-head-row">
-          <a class="sv-brand" href="#top" aria-label="Goodiesculinary, back to the top">
-            <span class="sv-emblem"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
-  <circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="2" />
+    <div class="zs-page" id="top">
+      <header class="zs-head">
+        <div class="zs-wrap zs-head-row">
+          <a class="zs-brand" href="#top" aria-label="Goodiesculinary, back to the top">
+            <span class="zs-tile"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="3" />
+  <circle cx="24" cy="24" r="4.5" stroke="currentColor" stroke-width="2.4" />
   <path
-    d="M16 22c-2.6 0-4-2-4-4s1.7-4 4-4c.6-2.6 2.8-4 5-4 1.6 0 3 .7 3.9 1.9A5 5 0 0 1 33 14c2.3 0 4 1.8 4 4s-1.5 4-4 4v9H16Z"
+    d="M8 10v9a3 3 0 0 0 3 3v16M8 10v7M11 10v7M14 10v9a3 3 0 0 1-3 3M38 10c-3 2-4 6-4 10 0 3 2 4 4 4v14"
     stroke="currentColor"
-    stroke-width="2"
+    stroke-width="2.6"
+    stroke-linecap="round"
     stroke-linejoin="round"
   />
-  <path d="M16 35h17" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
 </svg></span>
-            <span class="sv-brand-name">Goodiesculinary</span>
+            <span class="zs-brand-name">Goodiesculinary</span>
           </a>
-          <nav class="sv-nav" aria-label="Main">
-            <a href="#all-products">Menu</a><a href="#specials">Specials</a><a href="#ask">Ask us</a><a href="#contact">Contact</a>
+          <nav class="zs-nav" aria-label="Main">
+            <a href="#top" class="is-current"
+                  >Home</a
+                ><a href="#about" class=""
+                  >About</a
+                ><a href="#services" class=""
+                  >Services</a
+                ><a href="#all-products" class=""
+                  >Menu</a
+                ><a href="#contact" class=""
+                  >Contact</a
+                >
           </nav>
-          <div class="sv-head-end">
+          <div class="zs-head-end">
             <button
-    class="sv-bag"
+    class="zs-bag"
     type="button"
     data-cart-open
     data-testid="cart-open"
@@ -69,272 +80,303 @@
   >
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="kit-count" data-cart-count>0</span>
   </button>
-            <a class="sv-button is-orange sv-head-cta" href="#all-products" data-catalog-open>Order now</a>
+            <details class="zs-menu">
+              <summary class="zs-tile is-menu" aria-label="Open the menu"><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+</svg></summary>
+              <nav class="zs-menu-panel" aria-label="Menu">
+                <a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#all-products">Menu</a><a href="#contact">Contact</a>
+              </nav>
+            </details>
           </div>
         </div>
       </header>
 
       <main>
-        <section class="sv-hero">
-          <div class="sv-wrap sv-hero-row">
-            <div class="sv-hero-copy">
-              <h1>We prioritise making people happy through good food.</h1>
-              <p>Feeding busy Lagosians</p>
-              <a class="sv-button is-olive" href="#all-products" data-catalog-open data-testid="hero-shop">Order now</a>
-            </div>
-            <div class="sv-hero-art">
-              <svg class="sv-hero-blob" viewBox="0 0 200 200" aria-hidden="true">
-    <path
-      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
-    />
-  </svg>
-              <div class="sv-hero-plate " data-lightbox data-photos="hero.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-1.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-2.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-3.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-4.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-5.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-6.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-7.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-8.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-9.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-10.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-11.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-12.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-13.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-14.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-15.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-16.webp">
-                <img src="hero-cut.webp" alt="" fetchpriority="high" />
-              </div>
+        <section class="zs-hero" aria-labelledby="zs-hero-title">
+          <div class="zs-hero-art " data-lightbox data-photos="hero.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-1.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-2.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-3.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-4.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-5.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-6.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-7.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-8.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-9.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-10.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-11.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-12.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-13.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-14.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-15.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-16.webp">
+            <img src="hero-cut.webp" alt="" fetchpriority="high" />
+          </div>
+          <div class="zs-wrap zs-hero-copy">
+            <h1 id="zs-hero-title">We prioritise making people happy through good food.</h1>
+            <p>Feeding busy Lagosians</p>
+            <a class="zs-button is-solid" href="#all-products" data-catalog-open data-testid="hero-shop">Order now</a>
+            <div class="zs-hero-foot">
+              <p class="zs-social">
+                      <a
+                            href="https://www.instagram.com/goodiesculinary/"
+                            target="_blank"
+                            rel="noopener"
+                            aria-label="Instagram"
+                            ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a
+                          >
+                    </p>
+              <p class="zs-count" aria-hidden="true"><span>01</span><i></i><span>05</span></p>
             </div>
           </div>
-          <svg
-            class="sv-wave is-sand"
-            viewBox="0 0 1440 160"
-            preserveAspectRatio="none"
-            aria-hidden="true"
-          >
-            <path
-              d="M0 70c120-40 240-60 380-20s250 70 420 40 300-90 450-60c80 16 140 40 190 60v70H0Z"
-            />
-          </svg>
-          <svg
-            class="sv-wave is-cream"
-            viewBox="0 0 1440 160"
-            preserveAspectRatio="none"
-            aria-hidden="true"
-          >
-            <path d="M0 110c160-50 300-50 460-10s300 50 470 10 330-70 510-20v70H0Z" />
-          </svg>
         </section>
 
-        <section class="sv-specials" id="specials" aria-labelledby="sv-specials-title">
-          <div class="sv-wrap">
-            <header class="sv-heading">
-              <h2 id="sv-specials-title">Our Specials</h2>
-              <p>Two plates our customers love most.</p>
+        <section class="zs-about" id="about" aria-labelledby="zs-about-title">
+          <header class="zs-heading">
+            <h2 id="zs-about-title">About Goodiesculinary</h2>
+            <p>Feeding busy Lagosians</p>
+          </header>
+          <div class="zs-about-row">
+            <div class="zs-about-art is-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-1.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-2.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-3.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-4.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-5.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-6.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-7.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-8.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-9.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-10.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-11.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-12.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-13.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-14.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-15.webp /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-16.webp">
+              <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-4.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-4-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </div>
+            <div class="zs-about-copy">
+              <p>We are Goodiesculinary, based in Surulere, Lagos. Our focus is on feeding busy Lagosians with lunch packs, food bowls and food boxes. Over 3000 customers have trusted us for quality meals.</p>
+              <a class="zs-button is-solid" href="#menu">See our menu</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="zs-services" id="services" aria-labelledby="zs-services-title">
+          <div class="zs-wrap">
+            <header class="zs-heading">
+              <h2 id="zs-services-title">What We Offer</h2>
+              <p>Tap any card to see every item and price.</p>
             </header>
-            <article class="sv-special ">
-                  <div class="sv-special-copy">
-                    <svg class="sv-bean" viewBox="0 0 60 26" aria-hidden="true">
-  <path d="M4 18C6 6 26 0 44 3c12 2 15 9 10 14-6 6-22 8-36 7C8 23 3 22 4 18Z" />
-</svg>
-                    <h3>Christmas hamper</h3>
-                    <p>Shop the collection</p>
-                    <p class="sv-meta">Lunch packs</p>
-                    <div class="sv-special-buy">
-                      <span class="sv-price">₦6,500*</span>
-                      <button
-    class="sv-button is-olive is-small sv-buy"
+            <ul class="zs-service-grid is-photos">
+              <li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-1.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-1-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <span>Christmas hamper</span>
+                    </a>
+                  </li><li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-2.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-2-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <span>Fresh pineapples</span>
+                    </a>
+                  </li><li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-3.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-3-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <span>Packaged meals</span>
+                    </a>
+                  </li><li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-4.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-4-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <span>Christmas gift boxes</span>
+                    </a>
+                  </li><li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-5.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-5-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <span>Stir-fried noodles and rice combo</span>
+                    </a>
+                  </li><li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-6.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-6-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <span>Assorted meat pepper soup with boiled eggs</span>
+                    </a>
+                  </li><li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-7.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-7-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <span>Fried rice with chicken</span>
+                    </a>
+                  </li><li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-8.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-8-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <span>Penne pasta with chicken</span>
+                    </a>
+                  </li>
+            </ul>
+            <p class="zs-center"><a class="zs-button is-solid" href="#all-products" data-catalog-open>View more</a></p>
+          </div>
+        </section>
+
+        <section class="zs-food" id="menu" aria-labelledby="zs-food-title">
+          <div class="zs-wrap">
+            <header class="zs-heading">
+              <h2 id="zs-food-title">Our Menu</h2>
+              <p>Tap Order now to add a dish to your order.</p>
+            </header>
+            <div class="zs-tabs">
+              <input
+                    class="zs-tab-input"
+                    type="radio"
+                    name="zs-tab"
+                    id="zs-tab-0"
+                    checked
+                  /><input
+                    class="zs-tab-input"
+                    type="radio"
+                    name="zs-tab"
+                    id="zs-tab-1"
+                    
+                  />
+              <div class="zs-tab-row" role="presentation">
+                      <label class="zs-tab" for="zs-tab-0">Our picks</label><label class="zs-tab" for="zs-tab-1">More to try</label>
+                    </div>
+              <div class="zs-panel" data-panel="0">
+                    <article class="zs-dish ">
+    <div class="zs-dish-copy">
+      <h3>Christmas hamper</h3>
+      <p>Shop the collection</p>
+      <p class="zs-price">₦6,500*</p>
+      <button
+    class="zs-button is-solid zs-dish-add"
     type="button"
     data-add="0"
     data-testid="add-0"
     aria-label="Add Christmas hamper to bag"
   >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to order</span>
+    <span>Order now</span>
   </button>
-                    </div>
-                  </div>
-                  <div class="sv-special-art">
-                    <svg class="sv-special-blob" viewBox="0 0 200 200" aria-hidden="true">
-    <path
-      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
-    />
-  </svg> <svg class="sv-sprinkles" viewBox="0 0 300 300" aria-hidden="true">
-  <g fill="currentColor">
-    <circle cx="22" cy="40" r="2.6" />
-    <circle cx="34" cy="48" r="1.8" />
-    <circle cx="270" cy="70" r="2.4" />
-    <circle cx="282" cy="58" r="1.6" />
-    <circle cx="250" cy="262" r="2.2" />
-  </g>
-  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-    <path d="M10 120l18 18M28 120l-18 18" />
-    <path d="M240 30c8 6 12 14 12 24M252 40l9-6M246 46l-9-3" />
-  </g>
-</svg>
-                    <button
-    class="kit-view sv-round sv-special-bowl"
+    </div>
+    <button
+    class="kit-view zs-dish-photo"
     type="button"
     data-view="0"
     aria-label="See Christmas hamper in full"
   >
     <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-1.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-1-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
-                  </div>
-                </article><article class="sv-special is-flipped">
-                  <div class="sv-special-copy">
-                    <svg class="sv-bean" viewBox="0 0 60 26" aria-hidden="true">
-  <path d="M4 18C6 6 26 0 44 3c12 2 15 9 10 14-6 6-22 8-36 7C8 23 3 22 4 18Z" />
-</svg>
-                    <h3>Fresh pineapples</h3>
-                    <p>Shop the collection</p>
-                    <p class="sv-meta">Food bowls</p>
-                    <div class="sv-special-buy">
-                      <span class="sv-price">₦4,500*</span>
-                      <button
-    class="sv-button is-olive is-small sv-buy"
+  </article><article class="zs-dish is-flipped">
+    <div class="zs-dish-copy">
+      <h3>Fresh pineapples</h3>
+      <p>Shop the collection</p>
+      <p class="zs-price">₦4,500*</p>
+      <button
+    class="zs-button is-outline zs-dish-add"
     type="button"
     data-add="1"
     data-testid="add-1"
     aria-label="Add Fresh pineapples to bag"
   >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add to order</span>
+    <span>Order now</span>
   </button>
-                    </div>
-                  </div>
-                  <div class="sv-special-art">
-                    <svg class="sv-special-blob" viewBox="0 0 200 200" aria-hidden="true">
-    <path
-      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
-    />
-  </svg> <svg class="sv-sprinkles" viewBox="0 0 300 300" aria-hidden="true">
-  <g fill="currentColor">
-    <circle cx="22" cy="40" r="2.6" />
-    <circle cx="34" cy="48" r="1.8" />
-    <circle cx="270" cy="70" r="2.4" />
-    <circle cx="282" cy="58" r="1.6" />
-    <circle cx="250" cy="262" r="2.2" />
-  </g>
-  <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-    <path d="M10 120l18 18M28 120l-18 18" />
-    <path d="M240 30c8 6 12 14 12 24M252 40l9-6M246 46l-9-3" />
-  </g>
-</svg>
-                    <button
-    class="kit-view sv-round sv-special-bowl"
+    </div>
+    <button
+    class="kit-view zs-dish-photo"
     type="button"
     data-view="1"
     aria-label="See Fresh pineapples in full"
   >
     <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-2.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-2-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
-                  </div>
-                </article>
-          </div>
-        </section>
-
-        <section class="sv-dishes" id="dishes" aria-labelledby="sv-dishes-title">
-          <div class="sv-wrap">
-            <header class="sv-heading">
-              <h2 id="sv-dishes-title">Popular Dishes</h2>
-              <p>Tap + to add a plate to your order.</p>
-            </header>
-            <div class="sv-dish-row"><article class="sv-dish">
-    <div class="sv-dish-photo">
-      <svg class="sv-dish-blob" viewBox="0 0 200 200" aria-hidden="true">
-    <path
-      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
-    />
-  </svg> <button
-    class="kit-view sv-round"
+  </article><article class="zs-dish ">
+    <div class="zs-dish-copy">
+      <h3>Packaged meals</h3>
+      <p>Shop the collection</p>
+      <p class="zs-price">₦12,000*</p>
+      <button
+    class="zs-button is-outline zs-dish-add"
+    type="button"
+    data-add="2"
+    
+    aria-label="Add Packaged meals to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+    <button
+    class="kit-view zs-dish-photo"
     type="button"
     data-view="2"
     aria-label="See Packaged meals in full"
   >
     <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-3.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-3-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
+  </article>
+                  </div><div class="zs-panel" data-panel="1">
+                    <article class="zs-dish ">
+    <div class="zs-dish-copy">
+      <h3>Christmas gift boxes</h3>
+      <p>Shop the collection</p>
+      <p class="zs-price">₦35,000</p>
       <button
-    class="sv-add"
+    class="zs-button is-solid zs-dish-add"
     type="button"
-    data-add="2"
+    data-add="3"
     
-    aria-label="Add Packaged meals to bag"
+    aria-label="Add Christmas gift boxes to bag"
   >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    <span>Order now</span>
   </button>
     </div>
-    <h3>Packaged meals</h3>
-    <p class="sv-dish-text">Example price</p>
-    <p class="sv-price">₦12,000*</p>
-  </article><article class="sv-dish">
-    <div class="sv-dish-photo">
-      <svg class="sv-dish-blob" viewBox="0 0 200 200" aria-hidden="true">
-    <path
-      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
-    />
-  </svg> <button
-    class="kit-view sv-round"
+    <button
+    class="kit-view zs-dish-photo"
     type="button"
     data-view="3"
     aria-label="See Christmas gift boxes in full"
   >
     <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-4.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-4-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
+  </article><article class="zs-dish is-flipped">
+    <div class="zs-dish-copy">
+      <h3>Stir-fried noodles and rice combo</h3>
+      <p>Shop the collection</p>
+      <p class="zs-price">₦100,000</p>
       <button
-    class="sv-add"
+    class="zs-button is-outline zs-dish-add"
     type="button"
-    data-add="3"
+    data-add="4"
     
-    aria-label="Add Christmas gift boxes to bag"
+    aria-label="Add Stir-fried noodles and rice combo to bag"
   >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    <span>Order now</span>
   </button>
     </div>
-    <h3>Christmas gift boxes</h3>
-    <p class="sv-dish-text">Made fresh when you order</p>
-    <p class="sv-price">₦35,000</p>
-  </article><article class="sv-dish">
-    <div class="sv-dish-photo">
-      <svg class="sv-dish-blob" viewBox="0 0 200 200" aria-hidden="true">
-    <path
-      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
-    />
-  </svg> <button
-    class="kit-view sv-round"
+    <button
+    class="kit-view zs-dish-photo"
     type="button"
     data-view="4"
     aria-label="See Stir-fried noodles and rice combo in full"
   >
     <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-5.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-5-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
+  </article><article class="zs-dish ">
+    <div class="zs-dish-copy">
+      <h3>Assorted meat pepper soup with boiled eggs</h3>
+      <p>Shop the collection</p>
+      <p class="zs-price">₦5,000*</p>
       <button
-    class="sv-add"
+    class="zs-button is-outline zs-dish-add"
     type="button"
-    data-add="4"
+    data-add="5"
     
-    aria-label="Add Stir-fried noodles and rice combo to bag"
+    aria-label="Add Assorted meat pepper soup with boiled eggs to bag"
   >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    <span>Order now</span>
   </button>
     </div>
-    <h3>Stir-fried noodles and rice combo</h3>
-    <p class="sv-dish-text">Made fresh when you order</p>
-    <p class="sv-price">₦100,000</p>
-  </article><article class="sv-dish">
-    <div class="sv-dish-photo">
-      <svg class="sv-dish-blob" viewBox="0 0 200 200" aria-hidden="true">
-    <path
-      d="M46 22c26-18 70-22 104-6 30 14 44 44 38 76-6 30-2 52-18 74-20 26-62 34-96 24-30-9-56-30-64-62-8-30 8-84 36-106Z"
-    />
-  </svg> <button
-    class="kit-view sv-round"
+    <button
+    class="kit-view zs-dish-photo"
     type="button"
     data-view="5"
     aria-label="See Assorted meat pepper soup with boiled eggs in full"
   >
     <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-6.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-6-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
-      <button
-    class="sv-add"
-    type="button"
-    data-add="5"
-    
-    aria-label="Add Assorted meat pepper soup with boiled eggs to bag"
-  >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-  </button>
-    </div>
-    <h3>Assorted meat pepper soup with boiled eggs</h3>
-    <p class="sv-dish-text">Example price</p>
-    <p class="sv-price">₦5,000*</p>
-  </article></div>
-            <p class="sv-all"><a class="sv-button is-outline" href="#all-products" data-catalog-open>See the full menu</a></p>
+  </article>
+                  </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="zs-band" aria-labelledby="zs-band-title">
+          <div class="zs-wrap zs-band-row">
+            <div class="zs-phone" aria-hidden="true">
+              <div class="zs-phone-screen">
+                <p class="zs-phone-top"><span></span>Goodiesculinary<span></span></p>
+                <img src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-1.webp" srcset="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-1-sm.webp 1100w, /eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                <p class="zs-phone-bar"><i></i><b>Order</b></p>
+                <img
+                  src="/eumasom-samples/d/goodiesculinary-lagos-axqqf/photo-2.webp"
+                  alt=""
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="zs-band-copy">
+              <h2 id="zs-band-title">Order From Goodiesculinary in <strong>Seconds</strong></h2>
+              <p>See every item and price, pay safely online, and we get your order at once.</p>
+              <div class="zs-band-actions">
+                <a class="zs-pill" href="#all-products" data-catalog-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span>Order online</span></a>
+                <a class="zs-pill" href="#ask"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg><span>Chat with us</span></a>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -392,74 +434,55 @@
       </div>
     </div>
   </section>
-
-        <section class="sv-order" id="contact" aria-labelledby="sv-order-title">
-          <div class="sv-wrap sv-order-row">
-            <div class="sv-order-copy">
-              <svg class="sv-bean" viewBox="0 0 60 26" aria-hidden="true">
-  <path d="M4 18C6 6 26 0 44 3c12 2 15 9 10 14-6 6-22 8-36 7C8 23 3 22 4 18Z" />
-</svg>
-              <h2 id="sv-order-title">Order in Minutes</h2>
-              <p>Pick your food online, pay safely, and Goodiesculinary gets your order at once.</p>
-              <ul>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Lunch packs</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Food bowls</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Custom Christmas hampers</li>
-              </ul>
-            </div>
-            <form class="sv-form" data-preview-form>
-              <label>
-                <span>Your name</span>
-                <input type="text" autocomplete="name" required />
-              </label>
-              <label>
-                <span>Phone or WhatsApp</span>
-                <input type="tel" autocomplete="tel" inputmode="tel" required />
-              </label>
-              <button class="sv-button is-orange" type="submit">Call me back</button>
-              <p class="kit-sent" data-sent role="status">Thank you. We will call you shortly.</p>
-            </form>
-          </div>
-        </section>
       </main>
 
-      <footer class="sv-foot">
-        <svg
-          class="sv-wave is-peach"
-          viewBox="0 0 1440 120"
-          preserveAspectRatio="none"
-          aria-hidden="true"
-        >
-          <path d="M0 50c180-50 330-40 480 0s320 50 500 10 330-60 460-30v90H0Z" />
-        </svg>
-        <svg
-          class="sv-wave is-olive"
-          viewBox="0 0 1440 120"
-          preserveAspectRatio="none"
-          aria-hidden="true"
-        >
-          <path d="M0 70c180-50 330-40 480 0s320 50 500 10 330-60 460-30v70H0Z" />
-        </svg>
-        <div class="sv-foot-body">
-          <div class="sv-wrap sv-foot-row">
-            <div class="sv-foot-brand">
-              <p class="sv-foot-name"><span class="sv-dot"></span>Goodiesculinary</p>
-              <p>Feeding busy Lagosians</p>
-            </div>
-            <nav class="sv-foot-nav" aria-label="Footer">
-              <a href="#all-products">Menu</a><a href="#specials">Specials</a><a href="#ask">Ask us</a><a href="#contact">Contact</a>
-            </nav>
-            <div class="sv-foot-social">
-              <a
-                      href="https://www.instagram.com/goodiesculinary/"
-                      target="_blank"
-                      rel="noopener"
-                      aria-label="Instagram"
-                      ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a
-                    >
-              <a href="#ask" aria-label="Chat with us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg></a>
-              <a href="#top" aria-label="Back to the top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-            </div>
+      <footer class="zs-foot" id="contact">
+        <div class="zs-wrap zs-foot-grid">
+          <div class="zs-foot-brand">
+            <span class="zs-foot-logo"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="3" />
+  <circle cx="24" cy="24" r="4.5" stroke="currentColor" stroke-width="2.4" />
+  <path
+    d="M8 10v9a3 3 0 0 0 3 3v16M8 10v7M11 10v7M14 10v9a3 3 0 0 1-3 3M38 10c-3 2-4 6-4 10 0 3 2 4 4 4v14"
+    stroke="currentColor"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg></span>
+            
+            
+            <p class="zs-foot-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg><a href="#ask">Chat with us</a></p>
           </div>
-          <p class="sv-wrap sv-copy">© 2026 Goodiesculinary. Sample by Eumasom.</p>
+          <nav aria-label="Useful links">
+            <h3>Useful links</h3>
+            <a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#all-products">Menu</a><a href="#contact">Contact</a>
+          </nav>
+          <div>
+            <h3>Our services</h3>
+            <p>Lunch Packs</p><p>Food Bowls</p><p>Christmas Hampers</p><p>Bulk Food</p>
+          </div>
+          <form class="zs-news" data-preview-form>
+            <h3>Subscribe for our newsletter</h3>
+            <label>
+              <span class="zs-hidden">Your email</span>
+              <input type="email" placeholder="Your email here" autocomplete="email" required />
+            </label>
+            <button class="zs-button is-solid is-square" type="submit">Subscribe</button>
+            <p class="kit-sent" data-sent role="status">Thank you. You are on the list.</p>
+          </form>
+        </div>
+        <div class="zs-wrap zs-foot-base">
+          <p class="zs-social">
+                  <a
+                        href="https://www.instagram.com/goodiesculinary/"
+                        target="_blank"
+                        rel="noopener"
+                        aria-label="Instagram"
+                        ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a
+                      >
+                </p>
+          <p>© 2026 Goodiesculinary. Sample by Eumasom.</p>
         </div>
       </footer>
     </div>

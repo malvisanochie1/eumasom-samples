@@ -1,7 +1,7 @@
 <!doctype html>
     <html
       lang="en-NG"
-      data-template="bite"
+      data-template="feast"
       
       
       
@@ -27,11 +27,11 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&amp;display=swap"
+          href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
         />
         <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
         <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/bite.css?v=09ef248fea" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/feast.css?v=502929748a" />
         
         
         <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
@@ -40,302 +40,648 @@
       <body>
         <div class="sample-bar"><strong>Sample preview</strong> made for 5fingerschops by
         Eumasom. Prices marked with * are examples.</div>
-    <div class="bt-page">
-      <header class="bt-head">
-        <div class="bt-head-inner">
-          <a class="bt-brand" href="#top" aria-label="5fingerschops, back to the top"
-            ><span class="bt-logo is-long"
-    ><span class="bt-logo-name">5fingerschops</span
-    ><svg
-      class="bt-logo-swoosh"
-      viewBox="0 0 120 14"
-      aria-hidden="true"
-    >
-      <path
-        d="M2 4c20 3 38 4.5 56 4.5S96 7 118 3.5"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2.4"
-        stroke-linecap="round"
-      />
-      <path
-        d="m52 8 6 5 6-5"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2.2"
-        stroke-linejoin="round"
-      /></svg
-  ></span></a
+    <div class="fs-page">
+      <header class="fs-head">
+        <div class="fs-wrap fs-head-inner">
+          <a
+            class="fs-logo is-long"
+            href="#top"
+            aria-label="5fingerschops, back to the top"
           >
-          <nav class="bt-nav" aria-label="Main">
-            <a href="#about">About</a><a href="#all-products">Shop</a><a href="#menu">Menu</a><a href="#locations">Locations</a><a href="#contact">Contact</a>
+            <span class="fs-logo-name">5fingerschops</span>
+            
+          </a>
+          <nav class="fs-nav" aria-label="Main">
+            <a href="#top">Home</a><a href="#all-products">Menu</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
           </nav>
-          <div class="bt-head-actions">
-            <a class="bt-button bt-order" href="#all-products" data-catalog-open
-              >Order Now<span class="bt-bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 8h13l-1 12h-11z" fill="currentColor" stroke="none"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" /></svg></span></a
-            >
+          <div class="fs-tools">
+            <a class="fs-tool" href="#all-products" data-catalog-open aria-label="Search the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+            <a class="fs-tool" href="#reviews" aria-label="Your account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/></svg></a>
             <button
-                    class="bt-cart"
-                    type="button"
-                    data-cart-open
-                    data-testid="cart-open"
-                    aria-label="Bag"
-                  >
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span data-cart-count>0</span>
-                  </button>
+              class="fs-tool"
+              type="button"
+              data-cart-open data-testid="cart-open"
+              aria-label="Bag"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="fs-count" data-cart-count
+                >0</span
+              >
+            </button>
+            <a class="fs-button fs-order" href="#all-products" data-catalog-open>Order Now</a>
           </div>
         </div>
       </header>
 
       <main id="top">
-        <section class="bt-hero" style="--bt-hero-bg: url('/eumasom-samples/designs/bite/art/hero-bg.jpg')">
-          <div class="bt-hero-inner">
-            <div class="bt-hero-copy">
-              <h1>Authentic Flavors, Unforgettable Experience!</h1>
-              <p>Small chops &amp; grills in Lagos</p>
-              <a class="bt-button" href="#products" data-testid="hero-shop"
-                >Order Now<span class="bt-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a
-              >
+        <section class="fs-hero">
+          <div class="fs-wrap fs-hero-inner">
+            <div class="fs-hero-copy">
+              <p class="fs-pill"><span aria-hidden="true"></span>Delivering happiness in Lagos</p>
+              <h1>Cravings,<em>delivered fast.</em></h1>
+              <p class="fs-hero-lead">Small chops &amp; grills in Lagos</p>
+              <p class="fs-hero-actions">
+                <a class="fs-button" href="#all-products" data-catalog-open data-testid="hero-shop">Order Now</a>
+                <a class="fs-outline fs-outline-big" href="#categories">View Menu</a>
+              </p>
+              
             </div>
-            <div class="bt-hero-dish ">
-              <img class="bt-smoke" src="/eumasom-samples/designs/bite/art/smoke.webp" alt="" />
-              <img class="bt-dish" src="hero-cut.webp" alt="" fetchpriority="high" />
+            <div
+              class="fs-hero-art is-dish"
+            >
+              <img src="hero-cut.webp" alt="" fetchpriority="high" />
             </div>
           </div>
         </section>
 
-        <section class="bt-about" id="about">
-          <img class="bt-art bt-chef" src="/eumasom-samples/designs/bite/art/chef1.webp" alt="" loading="lazy" />
-          <div class="bt-about-inner">
-            <div class="bt-polaroids" data-lightbox data-photos="hero.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-2.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-3.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-4.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-6.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-7.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-10.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-11.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-12.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-14.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-15.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16.webp">
+        <section class="fs-categories" id="categories">
+          <div class="fs-wrap">
+            <div class="fs-title">
+              <h2>Featured Categories</h2>
+              <p>Browse our most-loved food categories</p>
+            </div>
+            <ul class="fs-chips" data-lightbox data-photos="hero.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-2.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-3.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-4.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-6.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-7.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-10.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-11.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-12.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-14.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-15.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16.webp">
+              <li>
+                    <a href="#arrivals">
+                      <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <strong>Small chops</strong>
+                      <small>From ₦6,500*</small>
+                    </a>
+                  </li><li>
+                    <a href="#arrivals">
+                      <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <strong>Platter packs</strong>
+                      <small>From ₦4,500*</small>
+                    </a>
+                  </li><li>
+                    <a href="#arrivals">
+                      <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <strong>Grilled items</strong>
+                      <small>From ₦15,000</small>
+                    </a>
+                  </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="fs-row " id="arrivals">
+    <div class="fs-wrap">
+      <div class="fs-row-head">
+        <div>
+          <h2>Our Menu</h2>
+          <p>Freshly made, ready to order</p>
+        </div>
+        <a class="fs-outline" href="#all-products" data-catalog-open>See All</a>
+      </div>
+      <div class="fs-cards">
+        <article class="fs-card">
+    <div class="fs-card-photo" >
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="0"
+              aria-label="See Traditional attire in full"
+            >
               <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-              <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </div>
-            <div class="bt-about-copy">
-              <p class="bt-label">About us</p>
-              <h2>Passion for Great Food, Served with Love</h2>
-              <p>We are a Lagos‑based vendor offering freshly prepared small chops and grilled delights. Our service includes daily deliveries from Monday to Saturday and catering for events across the city. We pride ourselves on quality, convenience and friendly service.</p>
-            </div>
-          </div>
-          <img class="bt-art bt-waiter" src="/eumasom-samples/designs/bite/art/waiter.webp" alt="" loading="lazy" />
-        </section>
-
-        <section class="bt-products" id="products" data-carousel-root>
-          <div class="bt-intro">
-            <p class="bt-label">Our Products</p>
-            <h2>Delicious Choices, Made Just for You</h2>
-            <p>Explore our menu, made fresh to order. Tap a photo to see it in full.</p>
-          </div>
-          <div
-            class="bt-cards"
-            data-carousel
-            data-carousel-start="1"
-            tabindex="0"
-            aria-label="Delicious Choices, Made Just for You"
-          >
-            <article class="bt-card">
-                  <div class="bt-card-photo">
-                          <button
-                            class="bt-card-view"
-                            type="button"
-                            data-view="0"
-                            aria-label="See Traditional attire in full"
-                          >
-                            <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                          </button>
-                          <button
-                            class="bt-card-add"
-                            type="button"
-                            data-add="0"
-                            data-testid="add-0"
-                            aria-label="Add Traditional attire to bag"
-                          >
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                          </button>
-                        </div>
-                  <h3>Traditional attire</h3>
-                  <p>₦6,500*</p>
-                </article><article class="bt-card">
-                  <div class="bt-card-photo">
-                          <button
-                            class="bt-card-view"
-                            type="button"
-                            data-view="1"
-                            aria-label="See Small chops packs in full"
-                          >
-                            <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-2.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-2-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                          </button>
-                          <button
-                            class="bt-card-add"
-                            type="button"
-                            data-add="1"
-                            data-testid="add-1"
-                            aria-label="Add Small chops packs to bag"
-                          >
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                          </button>
-                        </div>
-                  <h3>Small chops packs</h3>
-                  <p>₦4,500*</p>
-                </article><article class="bt-card">
-                  <div class="bt-card-photo">
-                          <button
-                            class="bt-card-view"
-                            type="button"
-                            data-view="2"
-                            aria-label="See Small chops boxes in full"
-                          >
-                            <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-3.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-3-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                          </button>
-                          <button
-                            class="bt-card-add"
-                            type="button"
-                            data-add="2"
-                            
-                            aria-label="Add Small chops boxes to bag"
-                          >
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                          </button>
-                        </div>
-                  <h3>Small chops boxes</h3>
-                  <p>₦15,000</p>
-                </article><article class="bt-card">
-                  <div class="bt-card-photo">
-                          <button
-                            class="bt-card-view"
-                            type="button"
-                            data-view="3"
-                            aria-label="See Small chops platter in full"
-                          >
-                            <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-4.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-4-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                          </button>
-                          <button
-                            class="bt-card-add"
-                            type="button"
-                            data-add="3"
-                            
-                            aria-label="Add Small chops platter to bag"
-                          >
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                          </button>
-                        </div>
-                  <h3>Small chops platter</h3>
-                  <p>₦3,500*</p>
-                </article><article class="bt-card">
-                  <div class="bt-card-photo">
-                          <button
-                            class="bt-card-view"
-                            type="button"
-                            data-view="4"
-                            aria-label="See Small chops baskets in full"
-                          >
-                            <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                          </button>
-                          <button
-                            class="bt-card-add"
-                            type="button"
-                            data-add="4"
-                            
-                            aria-label="Add Small chops baskets to bag"
-                          >
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                          </button>
-                        </div>
-                  <h3>Small chops baskets</h3>
-                  <p>₦25,000*</p>
-                </article><article class="bt-card">
-                  <div class="bt-card-photo">
-                          <button
-                            class="bt-card-view"
-                            type="button"
-                            data-view="5"
-                            aria-label="See Small chops buffet in full"
-                          >
-                            <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-6.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-6-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                          </button>
-                          <button
-                            class="bt-card-add"
-                            type="button"
-                            data-add="5"
-                            
-                            aria-label="Add Small chops buffet to bag"
-                          >
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                          </button>
-                        </div>
-                  <h3>Small chops buffet</h3>
-                  <p>₦5,000*</p>
-                </article><article class="bt-card">
-                  <div class="bt-card-photo">
-                          <button
-                            class="bt-card-view"
-                            type="button"
-                            data-view="6"
-                            aria-label="See Buffet warmers with small chops in full"
-                          >
-                            <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-7.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-7-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                          </button>
-                          <button
-                            class="bt-card-add"
-                            type="button"
-                            data-add="6"
-                            
-                            aria-label="Add Buffet warmers with small chops to bag"
-                          >
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                          </button>
-                        </div>
-                  <h3>Buffet warmers with small chops</h3>
-                  <p>₦6,500*</p>
-                </article><article class="bt-card">
-                  <div class="bt-card-photo">
-                          <button
-                            class="bt-card-view"
-                            type="button"
-                            data-view="7"
-                            aria-label="See Small chops packs in full"
-                          >
-                            <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                          </button>
-                          <button
-                            class="bt-card-add"
-                            type="button"
-                            data-add="7"
-                            
-                            aria-label="Add Small chops packs to bag"
-                          >
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-                          </button>
-                        </div>
-                  <h3>Small chops packs</h3>
-                  <p>₦4,500*</p>
-                </article>
-          </div>
-          <p class="bt-all">
-                  <a class="bt-button" href="#all-products" data-catalog-open
-                    >See all products<span class="bt-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a
-                  >
-                </p>
-        </section>
-
-        
-        <section
-    class="bt-team bt-owner-panel"
-    id="owner"
-    style="--bt-team-bg: url('/eumasom-samples/designs/bite/art/jobs-bg.jpg')"
-  >
-    <img class="bt-team-food" src="/eumasom-samples/designs/bite/art/chicken.webp" alt="" loading="lazy" />
-    <div class="bt-intro">
-      <p class="bt-label">For the owner</p>
-      <h2>Run your kitchen from your phone</h2>
-      <p>Every order, payment and delivery in one place, as it happens.</p>
+            </button>
+      
+      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Traditional attire">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+      </button>
     </div>
-    <div class="bt-owner-body">
-      <ul class="bt-owner-points">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>See each order the moment it is paid</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Customers pay by card or transfer, no back and forth</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Questions on WhatsApp and Instagram answered day and night</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Know what sells best, every day</span></li>
-      </ul>
-      <div class="bt-owner" data-testid="owner-view" aria-label="Example owner view">
-        <div class="bt-owner-stats">
+    <h3>Traditional attire</h3>
+    <p class="fs-card-text">Made fresh to order</p>
+    
+    <p class="fs-card-foot">
+      <strong>₦6,500*</strong>
+      <button
+        class="fs-plus"
+        type="button"
+        data-add="0"
+        data-testid="add-0"
+        aria-label="Add Traditional attire to bag"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </p>
+  </article><article class="fs-card">
+    <div class="fs-card-photo" >
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="1"
+              aria-label="See Small chops packs in full"
+            >
+              <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-2.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-2-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </button>
+      
+      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Small chops packs">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+      </button>
+    </div>
+    <h3>Small chops packs</h3>
+    <p class="fs-card-text">Made fresh to order</p>
+    
+    <p class="fs-card-foot">
+      <strong>₦4,500*</strong>
+      <button
+        class="fs-plus"
+        type="button"
+        data-add="1"
+        data-testid="add-1"
+        aria-label="Add Small chops packs to bag"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </p>
+  </article><article class="fs-card">
+    <div class="fs-card-photo" >
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="2"
+              aria-label="See Small chops boxes in full"
+            >
+              <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-3.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-3-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </button>
+      
+      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Small chops boxes">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+      </button>
+    </div>
+    <h3>Small chops boxes</h3>
+    <p class="fs-card-text">Made fresh to order</p>
+    
+    <p class="fs-card-foot">
+      <strong>₦15,000</strong>
+      <button
+        class="fs-plus"
+        type="button"
+        data-add="2"
+        
+        aria-label="Add Small chops boxes to bag"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </p>
+  </article><article class="fs-card">
+    <div class="fs-card-photo" >
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="3"
+              aria-label="See Small chops platter in full"
+            >
+              <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-4.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-4-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </button>
+      
+      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Small chops platter">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+      </button>
+    </div>
+    <h3>Small chops platter</h3>
+    <p class="fs-card-text">Made fresh to order</p>
+    
+    <p class="fs-card-foot">
+      <strong>₦3,500*</strong>
+      <button
+        class="fs-plus"
+        type="button"
+        data-add="3"
+        
+        aria-label="Add Small chops platter to bag"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </p>
+  </article>
+      </div>
+    </div>
+  </section> <section class="fs-row is-tinted" id="bestsellers">
+    <div class="fs-wrap">
+      <div class="fs-row-head">
+        <div>
+          <h2>Best Sellers</h2>
+          <p>Our customers’ favourites</p>
+        </div>
+        <a class="fs-outline" href="#all-products" data-catalog-open>See All</a>
+      </div>
+      <div class="fs-cards">
+        <article class="fs-card">
+    <div class="fs-card-photo" >
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="4"
+              aria-label="See Small chops baskets in full"
+            >
+              <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </button>
+      
+      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Small chops baskets">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+      </button>
+    </div>
+    <h3>Small chops baskets</h3>
+    <p class="fs-card-text">Made fresh to order</p>
+    
+    <p class="fs-card-foot">
+      <strong>₦25,000*</strong>
+      <button
+        class="fs-plus"
+        type="button"
+        data-add="4"
+        
+        aria-label="Add Small chops baskets to bag"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </p>
+  </article><article class="fs-card">
+    <div class="fs-card-photo" >
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="5"
+              aria-label="See Small chops buffet in full"
+            >
+              <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-6.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-6-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </button>
+      
+      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Small chops buffet">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+      </button>
+    </div>
+    <h3>Small chops buffet</h3>
+    <p class="fs-card-text">Made fresh to order</p>
+    
+    <p class="fs-card-foot">
+      <strong>₦5,000*</strong>
+      <button
+        class="fs-plus"
+        type="button"
+        data-add="5"
+        
+        aria-label="Add Small chops buffet to bag"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </p>
+  </article><article class="fs-card">
+    <div class="fs-card-photo" >
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="6"
+              aria-label="See Buffet warmers with small chops in full"
+            >
+              <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-7.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-7-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </button>
+      
+      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Buffet warmers with small chops">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+      </button>
+    </div>
+    <h3>Buffet warmers with small chops</h3>
+    <p class="fs-card-text">Made fresh to order</p>
+    
+    <p class="fs-card-foot">
+      <strong>₦6,500*</strong>
+      <button
+        class="fs-plus"
+        type="button"
+        data-add="6"
+        
+        aria-label="Add Buffet warmers with small chops to bag"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </p>
+  </article><article class="fs-card">
+    <div class="fs-card-photo" >
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="7"
+              aria-label="See Small chops packs in full"
+            >
+              <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </button>
+      
+      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Small chops packs">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+      </button>
+    </div>
+    <h3>Small chops packs</h3>
+    <p class="fs-card-text">Made fresh to order</p>
+    
+    <p class="fs-card-foot">
+      <strong>₦4,500*</strong>
+      <button
+        class="fs-plus"
+        type="button"
+        data-add="7"
+        
+        aria-label="Add Small chops packs to bag"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </p>
+  </article>
+      </div>
+    </div>
+  </section>
+
+        <section class="fs-offer" aria-labelledby="offer-title">
+          <img class="fs-leaf is-left" src="/eumasom-samples/designs/feast/art/leaf-left.webp" alt="" loading="lazy" />
+          <img class="fs-leaf is-right" src="/eumasom-samples/designs/feast/art/leaf-right.webp" alt="" loading="lazy" />
+          <div class="fs-wrap fs-offer-inner">
+            <div class="fs-offer-copy">
+              <h2 id="offer-title">Today&#39;s Favourite</h2>
+              <p>Try our Traditional attire, made fresh when you order.</p>
+              <a class="fs-button" href="#all-products" data-catalog-open>Order Now</a>
+            </div>
+            <div class="fs-offer-art">
+              <span class="fs-doodle" aria-hidden="true"
+                ><span>Fresh</span
+                ><span>Daily</span></span
+              >
+              <img src="offer-cut.webp" alt="" loading="lazy" />
+            </div>
+          </div>
+        </section>
+
+        <section class="fs-row " id="trending">
+    <div class="fs-wrap">
+      <div class="fs-row-head">
+        <div>
+          <h2>More to Love</h2>
+          <p>Something for every craving</p>
+        </div>
+        <a class="fs-outline" href="#all-products" data-catalog-open>See All</a>
+      </div>
+      <div class="fs-cards">
+        <article class="fs-card">
+    <div class="fs-card-photo" >
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="8"
+              aria-label="See Small chops pouch in full"
+            >
+              <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </button>
+      
+      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Small chops pouch">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+      </button>
+    </div>
+    <h3>Small chops pouch</h3>
+    <p class="fs-card-text">Made fresh to order</p>
+    
+    <p class="fs-card-foot">
+      <strong>₦12,000*</strong>
+      <button
+        class="fs-plus"
+        type="button"
+        data-add="8"
+        
+        aria-label="Add Small chops pouch to bag"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </p>
+  </article><article class="fs-card">
+    <div class="fs-card-photo" >
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="9"
+              aria-label="See Small chops packs in full"
+            >
+              <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-10.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-10-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </button>
+      
+      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Small chops packs">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+      </button>
+    </div>
+    <h3>Small chops packs</h3>
+    <p class="fs-card-text">Made fresh to order</p>
+    
+    <p class="fs-card-foot">
+      <strong>₦3,500*</strong>
+      <button
+        class="fs-plus"
+        type="button"
+        data-add="9"
+        
+        aria-label="Add Small chops packs to bag"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </p>
+  </article><article class="fs-card">
+    <div class="fs-card-photo" >
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="10"
+              aria-label="See Small chops box in full"
+            >
+              <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-11.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-11-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </button>
+      
+      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Small chops box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+      </button>
+    </div>
+    <h3>Small chops box</h3>
+    <p class="fs-card-text">Made fresh to order</p>
+    
+    <p class="fs-card-foot">
+      <strong>₦13,000</strong>
+      <button
+        class="fs-plus"
+        type="button"
+        data-add="10"
+        
+        aria-label="Add Small chops box to bag"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </p>
+  </article><article class="fs-card">
+    <div class="fs-card-photo" >
+      <button
+              class="fs-card-view"
+              type="button"
+              data-view="11"
+              aria-label="See Small chops tray in full"
+            >
+              <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-12.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-12-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-12.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </button>
+      
+      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Small chops tray">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+      </button>
+    </div>
+    <h3>Small chops tray</h3>
+    <p class="fs-card-text">Made fresh to order</p>
+    
+    <p class="fs-card-foot">
+      <strong>₦64,000</strong>
+      <button
+        class="fs-plus"
+        type="button"
+        data-add="11"
+        
+        aria-label="Add Small chops tray to bag"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+    </p>
+  </article>
+      </div>
+    </div>
+  </section>
+
+        <section class="fs-cravings" id="cravings">
+          <div class="fs-wrap">
+            <div class="fs-title">
+              <h2>Order by Craving</h2>
+              <p>Choose how you crave it today</p>
+            </div>
+            <ul class="fs-craving-list" data-lightbox data-photos="hero.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-2.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-3.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-4.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-6.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-7.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-10.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-11.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-12.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-14.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-15.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16.webp">
+              <li>
+                    <a href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <strong>Small chops baskets</strong>
+                      <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
+                    </a>
+                  </li><li>
+                    <a href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <strong>Small chops buffet</strong>
+                      <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
+                    </a>
+                  </li><li>
+                    <a href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <strong>Buffet warmers with small chops</strong>
+                      <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
+                    </a>
+                  </li><li>
+                    <a href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <strong>Small chops packs</strong>
+                      <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
+                    </a>
+                  </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="fs-perks" id="about">
+          <div class="fs-wrap">
+            <div class="fs-title"><h2>Why Choose 5fingerschops</h2></div>
+            <ul class="fs-perk-list">
+              <li>
+                    <span class="fs-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+                    <strong>Quick Delivery</strong>
+                    <small>Sent out across Lagos as soon as it is ready</small>
+                  </li><li>
+                    <span class="fs-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19 13 11"/></svg></span>
+                    <strong>Always Fresh</strong>
+                    <small>Cooked to order</small>
+                  </li><li>
+                    <span class="fs-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10.5h18M7 15h3"/></svg></span>
+                    <strong>Secure Payments</strong>
+                    <small>Pay by card or transfer in seconds</small>
+                  </li><li>
+                    <span class="fs-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 14v-2a7.5 7.5 0 0 1 15 0v2"/><rect x="3.5" y="13.5" width="4" height="6" rx="1.5"/><rect x="16.5" y="13.5" width="4" height="6" rx="1.5"/></svg></span>
+                    <strong>Instant Replies</strong>
+                    <small>Questions answered day and night</small>
+                  </li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="fs-reviews" id="reviews">
+          <div class="fs-wrap">
+            <div class="fs-title"><h2>What Our Customers Say</h2></div>
+            <div class="fs-review-list" data-carousel tabindex="0" aria-label="Customer reviews">
+              <figure class="fs-review">
+                    <span class="fs-stars" role="img" aria-label="5 out of 5"
+    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
+  >
+                    <blockquote>Arrived hot and fresh, exactly when they said. My new go-to!</blockquote>
+                    <figcaption>
+                      <span class="fs-initial" aria-hidden="true"
+                              >T</span
+                            >
+                      <span><strong>Tolu A.</strong><small>Customer</small></span>
+                    </figcaption>
+                  </figure><figure class="fs-review">
+                    <span class="fs-stars" role="img" aria-label="5 out of 5"
+    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
+  >
+                    <blockquote>Generous portions and the taste is always the same. Ordering again this weekend.</blockquote>
+                    <figcaption>
+                      <span class="fs-initial" aria-hidden="true"
+                              >C</span
+                            >
+                      <span><strong>Chidi O.</strong><small>Customer</small></span>
+                    </figcaption>
+                  </figure><figure class="fs-review">
+                    <span class="fs-stars" role="img" aria-label="5 out of 5"
+    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
+  >
+                    <blockquote>Paid by card in seconds and got my confirmation at once. So easy.</blockquote>
+                    <figcaption>
+                      <span class="fs-initial" aria-hidden="true"
+                              >A</span
+                            >
+                      <span><strong>Amaka E.</strong><small>Customer</small></span>
+                    </figcaption>
+                  </figure>
+            </div>
+            <p class="fs-note">Example reviews: your customers&#39; real reviews appear here.</p>
+          </div>
+        </section>
+
+        <section class="fs-social" id="contact">
+          <div class="fs-wrap">
+            <div class="fs-title">
+              <h2>
+                <a
+                        href="https://www.instagram.com/5fingerschops/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >@5fingerschops</a
+                      >
+              </h2>
+              <p>Follow us for daily specials &amp; behind the scenes</p>
+            </div>
+            <div class="fs-grid" data-lightbox data-photos="hero.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-2.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-3.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-4.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-6.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-7.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-10.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-11.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-12.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-14.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-15.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16.webp">
+              <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </div>
+          </div>
+        </section>
+
+        <section class="fs-helpers" id="owner" aria-label="What comes with your shop">
+    <div class="fs-wrap fs-helpers-inner">
+      <div class="fs-chat" data-chat data-testid="chat-demo" aria-label="Example chat">
+        <p class="fs-chat-top">
+          <span>5F</span>
+          <span><strong>5fingerschops</strong><small>replies instantly</small></span>
+        </p>
+        <ol>
+          <li class="shop-bubble is-them" data-bubble>Hi, how much is the Traditional attire?</li><li class="shop-bubble is-shop" data-bubble>Hi! The Traditional attire is ₦6,500, made fresh when you order. Shall I send you a link to pay?</li><li class="shop-bubble is-them" data-bubble>Yes please. Delivery to Lekki</li><li class="shop-bubble is-shop" data-bubble>Done. Delivery to Lekki is ₦3,500. Pay here and your order is confirmed at once: 5fingerschops.shop/pay</li><li class="shop-bubble is-shop" data-bubble>Payment received. Your order is in the kitchen and goes out hot.</li>
+        </ol>
+      </div>
+      <div class="fs-owner" data-testid="owner-view" aria-label="Example owner view">
+        <p class="fs-owner-title">Today in the kitchen</p>
+        <div class="fs-owner-stats">
           <p><span>Sales today</span><strong>₦78,000</strong></p>
           <p><span>Orders</span><strong>9</strong></p>
           <p><span>Paid</span><strong>8</strong></p>
@@ -370,238 +716,12 @@
       </div>
     </div>
   </section>
-
-        <section class="bt-dishes" id="menu">
-          <div class="bt-intro">
-            <p class="bt-label">Our Menu</p>
-            <h2>The Choice is Yours</h2>
-            <p>At 5fingerschops, great food is all about variety. Whatever you are craving, we have something special for you.</p>
-          </div>
-          <div class="bt-tabs" role="tablist" aria-label="The Choice is Yours" data-tabs>
-            <button
-                  type="button"
-                  role="tab"
-                  id="bt-tab-0"
-                  aria-controls="bt-panel-0"
-                  aria-selected="true"
-                  tabindex="0"
-                >
-                  Small chops
-                </button><button
-                  type="button"
-                  role="tab"
-                  id="bt-tab-1"
-                  aria-controls="bt-panel-1"
-                  aria-selected="false"
-                  tabindex="-1"
-                >
-                  Platter packs
-                </button><button
-                  type="button"
-                  role="tab"
-                  id="bt-tab-2"
-                  aria-controls="bt-panel-2"
-                  aria-selected="false"
-                  tabindex="-1"
-                >
-                  Grilled items
-                </button>
-          </div>
-          <div
-                class="bt-dish-panel"
-                role="tabpanel"
-                id="bt-panel-0"
-                aria-labelledby="bt-tab-0"
-                
-              >
-                <div class="bt-dish-copy">
-                  <h3>Small chops</h3>
-                  <p class="bt-strong">Available for: Dine in, Takeaway, Delivery</p>
-                  <p>Freshly prepared small chops, made to order with care and served the way you like it.</p>
-                  <p class="bt-strong">From ₦6,500*</p>
-                </div>
-                <div class="bt-dish-photos" data-lightbox data-photos="hero.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-2.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-3.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-4.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-6.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-7.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-10.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-11.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-12.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-14.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-15.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16.webp">
-                  <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                </div>
-              </div><div
-                class="bt-dish-panel"
-                role="tabpanel"
-                id="bt-panel-1"
-                aria-labelledby="bt-tab-1"
-                hidden
-              >
-                <div class="bt-dish-copy">
-                  <h3>Platter packs</h3>
-                  <p class="bt-strong">Available for: Dine in, Takeaway, Delivery</p>
-                  <p>Freshly prepared platter packs, made to order with care and served the way you like it.</p>
-                  <p class="bt-strong">From ₦4,500*</p>
-                </div>
-                <div class="bt-dish-photos" data-lightbox data-photos="hero.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-2.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-3.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-4.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-6.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-7.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-10.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-11.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-12.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-14.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-15.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16.webp">
-                  <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                </div>
-              </div><div
-                class="bt-dish-panel"
-                role="tabpanel"
-                id="bt-panel-2"
-                aria-labelledby="bt-tab-2"
-                hidden
-              >
-                <div class="bt-dish-copy">
-                  <h3>Grilled items</h3>
-                  <p class="bt-strong">Available for: Dine in, Takeaway, Delivery</p>
-                  <p>Freshly prepared grilled items, made to order with care and served the way you like it.</p>
-                  <p class="bt-strong">From ₦15,000</p>
-                </div>
-                <div class="bt-dish-photos" data-lightbox data-photos="hero.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-2.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-3.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-4.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-6.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-7.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-10.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-11.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-12.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-14.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-15.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16.webp">
-                  <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                </div>
-              </div>
-        </section>
-
-        <section class="bt-places" id="locations">
-          <div class="bt-map">
-            <img src="/eumasom-samples/designs/bite/art/nigeria.svg" alt="" loading="lazy" />
-            <span
-              class="bt-map-pin"
-              style="left: 7.5%; top: 76.7%"
-              aria-hidden="true"
-              ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span
-            >
-          </div>
-          <div class="bt-places-copy">
-            <p class="bt-label">Location</p>
-            <h2>Find 5fingerschops Near You!</h2>
-            <a
-              class="bt-button bt-caps"
-              href="https://www.google.com/maps/search/?api=1&amp;query=5fingerschops%20Lagos%2C%20Lagos"
-              target="_blank" rel="noopener noreferrer"
-              >Get Directions<span class="bt-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a
-            >
-            <ul class="bt-branches">
-              <li class="is-on">
-                    <strong>5fingerschops</strong><span>Lagos, Lagos</span>
-                  </li>
-            </ul>
-          </div>
-        </section>
-
-        <section class="bt-social" id="social">
-          <img class="bt-art bt-chef-two" src="/eumasom-samples/designs/bite/art/chef2.webp" alt="" loading="lazy" />
-          <div class="bt-intro">
-            <p class="bt-label">Social Media</p>
-            <h2>Follow Us &amp; Stay Connected</h2>
-            <p>Daily specials and fresh photos on Instagram at @5fingerschops.</p>
-          </div>
-          <div class="bt-mosaic" data-lightbox data-photos="hero.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-2.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-3.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-4.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-6.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-7.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-10.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-11.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-12.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-13.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-14.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-15.webp /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16.webp">
-            <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-16.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><div class="bt-mosaic-chat">
-                    <img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                    <div class="bt-chat" data-chat data-testid="chat-demo" aria-label="Example chat">
-    <p class="bt-chat-top">
-      <span>5F</span>
-      <span><strong>5fingerschops</strong><small>replies instantly</small></span>
-    </p>
-    <ol>
-      <li class="shop-bubble is-them" data-bubble>Hi, how much is the Traditional attire?</li><li class="shop-bubble is-shop" data-bubble>Hi! The Traditional attire is ₦6,500, made fresh when you order. Shall I send you a link to pay?</li><li class="shop-bubble is-them" data-bubble>Yes please. Delivery to Lekki</li><li class="shop-bubble is-shop" data-bubble>Done. Delivery to Lekki is ₦3,500. Pay here and your order is confirmed at once: 5fingerschops.shop/pay</li><li class="shop-bubble is-shop" data-bubble>Payment received. Your order is in the kitchen and goes out hot.</li>
-    </ol>
-  </div>
-                  </div><img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp" srcset="/eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9-sm.webp 1100w, /eumasom-samples/d/5fingerschops-lagos-fdszs/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-          </div>
-        </section>
-
-        <section
-          class="bt-contact"
-          id="contact"
-          style="--bt-contact-bg: url('/eumasom-samples/designs/bite/art/contact-bg.jpg')"
-        >
-          <div class="bt-contact-inner">
-            <aside class="bt-details">
-              <img class="bt-details-food" src="/eumasom-samples/designs/bite/art/sushi.webp" alt="" loading="lazy" />
-              <h3>Contact Details</h3>
-              <p class="bt-details-name">5fingerschops</p>
-              <ul>
-                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Lagos, Lagos</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg>@5fingerschops</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Open daily</li>
-              </ul>
-            </aside>
-            <div class="bt-form-side">
-              <div class="bt-intro">
-                <p class="bt-label">Contact Us</p>
-                <h2>Get in Touch with Us!</h2>
-              </div>
-              <form class="bt-form" data-preview-form>
-                <label
-                  >First name<input type="text" value="Ada"
-                /></label>
-                <label>Last name<input type="text" value="Okafor" /></label>
-                <label>Email<input type="email" value="ada@example.com" /></label>
-                <label
-                  >Phone Number<span class="bt-phone"
-                    ><span class="bt-flag" aria-hidden="true"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><input
-                      type="tel"
-                      value="+234 803 000 0000"
-                      aria-label="Phone number" /></span
-                ></label>
-                <label class="bt-wide"
-                  >Message<textarea rows="4" placeholder="Write your message..."></textarea>
-                </label>
-                <button class="bt-send bt-wide" type="submit">Send Message</button>
-              </form>
-            </div>
-          </div>
-          <div class="bt-contact-end"></div>
-        </section>
       </main>
 
-      <footer class="bt-foot">
-        <div class="bt-foot-inner">
-          <div class="bt-foot-brand">
-            <span class="bt-logo is-long"
-    ><span class="bt-logo-name">5fingerschops</span
-    ><svg
-      class="bt-logo-swoosh"
-      viewBox="0 0 120 14"
-      aria-hidden="true"
-    >
-      <path
-        d="M2 4c20 3 38 4.5 56 4.5S96 7 118 3.5"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2.4"
-        stroke-linecap="round"
-      />
-      <path
-        d="m52 8 6 5 6-5"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2.2"
-        stroke-linejoin="round"
-      /></svg
-  ></span>
-            <p>🔥 Great Food, Amazing Experience - Order from 5fingerschops Today!</p>
-          </div>
-          <nav class="bt-foot-list" aria-label="Pages">
-            <h3>Pages</h3>
-            <a href="#about">About</a><a href="#all-products">Shop</a><a href="#menu">Menu</a><a href="#locations">Locations</a><a href="#contact">Contact</a>
-          </nav>
-          <nav class="bt-foot-list" aria-label="Products">
-            <h3>Product</h3>
-            <a href="#menu">Small chops</a><a href="#menu">Platter packs</a><a href="#menu">Grilled items</a><a href="#all-products">Shop</a>
-          </nav>
-          <form class="bt-subscribe" data-preview-form>
-            <h3>Subscribe for exclusive deals and updates</h3>
-            <div>
-              <input type="email" placeholder="Enter your e-mail" aria-label="Email" />
-              <button class="bt-button" type="submit">Subscribe<span class="bt-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></button>
-            </div>
-          </form>
-        </div>
-        <div class="bt-foot-base">
-          <p class="bt-follow">
-            Follow Us
-            <a href="#social" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.9zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a>
-            <a href="#social" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5H16l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.1v3h2.5V21z"/></svg></a>
-            <a href="#social" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a>
-          </p>
-          <p class="bt-legal"><span>© 2026 5fingerschops</span><span>Sample by Eumasom</span></p>
+      <footer class="fs-foot">
+        <div class="fs-wrap fs-foot-inner">
+          <span class="fs-logo"><span class="fs-logo-name">5fingerschops</span></span>
+          <p>© 2026 5fingerschops. Sample by Eumasom.</p>
         </div>
       </footer>
     </div>
