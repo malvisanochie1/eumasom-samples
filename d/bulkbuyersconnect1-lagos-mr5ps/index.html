@@ -1,9 +1,9 @@
 <!doctype html>
     <html
       lang="en-NG"
-      data-template="feast"
+      data-template="stack"
       
-      
+      data-kit
       
       class="no-js"
     >
@@ -27,11 +27,11 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+          href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&amp;family=Inter:wght@400;500;600&amp;family=Kanit:wght@500;600&amp;display=swap"
         />
         <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
         <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/feast.css?v=502929748a" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/stack.css?v=8bba775064" />
         
         
         <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
@@ -39,694 +39,716 @@
       </head>
       <body>
         <div class="sample-bar"><strong>Sample preview</strong> made for Bulk Buyers Connect by
-        Eumasom. Prices marked with * are examples.</div>
-    <div class="fs-page">
-      <header class="fs-head">
-        <div class="fs-wrap fs-head-inner">
-          <a
-            class="fs-logo is-long"
-            href="#top"
-            aria-label="Bulk Buyers Connect, back to the top"
+      Eumasom. Prices marked with * are examples.</div>
+    <div class="st-page" id="top">
+      <header class="st-head">
+        <div class="st-wrap st-head-row">
+          <a class="st-logo" href="#top" aria-label="Bulk Buyers Connect, back to the top"
+            >Bulk Buyers Connect</a
           >
-            <span class="fs-logo-name">Bulk Buyers Connect</span>
-            
-          </a>
-          <nav class="fs-nav" aria-label="Main">
-            <a href="#top">Home</a><a href="#all-products">Menu</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+          <nav class="st-nav" aria-label="Main">
+            <a href="#all-products">Menu</a><a href="#signature">Favourites</a><a href="#why">Why us</a><a href="#ask">Ask us</a><a href="#contact">Contact</a>
           </nav>
-          <div class="fs-tools">
-            <a class="fs-tool" href="#all-products" data-catalog-open aria-label="Search the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
-            <a class="fs-tool" href="#reviews" aria-label="Your account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/></svg></a>
+          <div class="st-head-end">
             <button
-              class="fs-tool"
-              type="button"
-              data-cart-open data-testid="cart-open"
-              aria-label="Bag"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="fs-count" data-cart-count
-                >0</span
-              >
-            </button>
-            <a class="fs-button fs-order" href="#all-products" data-catalog-open>Order Now</a>
+    class="st-bag"
+    type="button"
+    data-cart-open
+    data-testid="cart-open"
+    aria-label="Bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="kit-count" data-cart-count>0</span>
+  </button>
+            <a class="st-button is-cream st-head-cta" href="#all-products" data-catalog-open>Order now</a>
           </div>
         </div>
       </header>
 
-      <main id="top">
-        <section class="fs-hero">
-          <div class="fs-wrap fs-hero-inner">
-            <div class="fs-hero-copy">
-              <p class="fs-pill"><span aria-hidden="true"></span>Delivering happiness in Abuja</p>
-              <h1>Cravings,<em>delivered fast.</em></h1>
-              <p class="fs-hero-lead">Your trusted source for wholesale groceries</p>
-              <p class="fs-hero-actions">
-                <a class="fs-button" href="#all-products" data-catalog-open data-testid="hero-shop">Order Now</a>
-                <a class="fs-outline fs-outline-big" href="#categories">View Menu</a>
-              </p>
-              
-            </div>
-            <div
-              class="fs-hero-art is-dish"
-            >
+      <main>
+        <section class="st-hero" aria-labelledby="st-hero-title">
+          <div class="st-hero-stage" style="--st-len: 5">
+            <h1 id="st-hero-title"><span>Made</span><span>fresh</span><span>every</span><span>day</span></h1>
+            <div class="st-hero-art " data-lightbox data-photos="hero.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-5.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-6.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-7.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-8.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-9.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-11.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-12.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-13.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-14.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-15.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-16.webp">
               <img src="hero-cut.webp" alt="" fetchpriority="high" />
             </div>
+            <a class="st-badge st-hero-badge" href="#all-products" data-catalog-open data-testid="hero-shop"
+              ><svg class="st-badge-ring" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <path id="st-hero-ring" d="M50 50m-36 0a36 36 0 1 1 72 0a36 36 0 1 1-72 0" />
+      </defs>
+      <text><textPath href="#st-hero-ring" textLength="224">Order now · Order now · </textPath></text>
+    </svg>
+    <span class="st-badge-core"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <path
+    d="M4 8a2 2 0 0 0 2-2h12a2 2 0 0 0 2 2v8a2 2 0 0 0-2 2H6a2 2 0 0 0-2-2Z"
+    stroke="currentColor"
+    stroke-width="1.8"
+    stroke-linejoin="round"
+  />
+  <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+</svg></span><span
+                class="st-visually-hidden"
+                >Order now</span
+              ></a
+            >
           </div>
-        </section>
-
-        <section class="fs-categories" id="categories">
-          <div class="fs-wrap">
-            <div class="fs-title">
-              <h2>Featured Categories</h2>
-              <p>Browse our most-loved food categories</p>
+          <div class="st-hero-foot">
+            <svg class="st-cloud is-hero" viewBox="0 0 1440 300" aria-hidden="true">
+    <ellipse cx="720" cy="150" rx="760" ry="72" />
+    <rect x="356" y="0" width="728" height="300" rx="150" />
+  </svg>
+            <div class="st-ticker" aria-label="Bulk Buyers Connect, Wholesale foodstuff prices, Online grocery store, Doorstep delivery in Abuja, Frozen chicken pieces, Fresh watermelons, Bunch of plantain">
+              <div class="st-ticker-track" aria-hidden="true">
+                <span>Bulk Buyers Connect</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Wholesale foodstuff prices</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Online grocery store</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Doorstep delivery in Abuja</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Frozen chicken pieces</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Fresh watermelons</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Bunch of plantain</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Bulk Buyers Connect</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Wholesale foodstuff prices</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Online grocery store</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Doorstep delivery in Abuja</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Frozen chicken pieces</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Fresh watermelons</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Bunch of plantain</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg>
+              </div>
             </div>
-            <ul class="fs-chips" data-lightbox data-photos="hero.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-5.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-6.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-7.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-8.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-9.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-11.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-12.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-13.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-14.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-15.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-16.webp">
-              <li>
-                    <a href="#arrivals">
-                      <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Meat</strong>
-                      <small>From ₦6,500*</small>
-                    </a>
-                  </li><li>
-                    <a href="#arrivals">
-                      <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Fresh Fruit</strong>
-                      <small>From ₦4,500*</small>
-                    </a>
-                  </li><li>
-                    <a href="#arrivals">
-                      <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Vegetables</strong>
-                      <small>From ₦7,500</small>
-                    </a>
-                  </li><li>
-                    <a href="#arrivals">
-                      <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Bulk Essentials</strong>
-                      <small>From ₦3,500*</small>
-                    </a>
-                  </li>
-            </ul>
           </div>
         </section>
 
-        <section class="fs-row " id="arrivals">
-    <div class="fs-wrap">
-      <div class="fs-row-head">
-        <div>
-          <h2>Our Menu</h2>
-          <p>Freshly made, ready to order</p>
-        </div>
-        <a class="fs-outline" href="#all-products" data-catalog-open>See All</a>
-      </div>
-      <div class="fs-cards">
-        <article class="fs-card">
-    <div class="fs-card-photo" >
+        <section class="st-signature" id="signature" aria-labelledby="st-sig-title">
+          <div class="st-wrap">
+            <header class="st-heading">
+              <h2 id="st-sig-title">Our Favourites</h2>
+              <p>The plates our customers order again and again. Tap + to add one to your order.</p>
+            </header>
+            <div class="st-sig-row">
+              <article class="st-sig is-photo">
+    <div class="st-sig-art">
+      <span class="st-sig-arch"></span>
       <button
-              class="fs-card-view"
-              type="button"
-              data-view="0"
-              aria-label="See Frozen chicken pieces in full"
-            >
-              <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Frozen chicken pieces">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
+    class="kit-view st-sig-photo"
+    type="button"
+    data-view="0"
+    aria-label="See Frozen chicken pieces in full"
+  >
+    <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+      <span class="st-badge is-small">
+        <svg class="st-badge-ring" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <path id="st-sig-ring-0" d="M50 50m-36 0a36 36 0 1 1 72 0a36 36 0 1 1-72 0" />
+      </defs>
+      <text><textPath href="#st-sig-ring-0" textLength="224">Number One · Our favourite · </textPath></text>
+    </svg>
+    <span class="st-badge-core"><b>1</b></span>
+      </span>
     </div>
-    <h3>Frozen chicken pieces</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦6,500*</strong>
+    <div class="st-pill">
+      <h3>Frozen chicken pieces</h3>
       <button
-        class="fs-plus"
-        type="button"
-        data-add="0"
-        data-testid="add-0"
-        aria-label="Add Frozen chicken pieces to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="1"
-              aria-label="See Fresh watermelons in full"
-            >
-              <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Fresh watermelons">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
+    class="st-add"
+    type="button"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add Frozen chicken pieces to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
     </div>
-    <h3>Fresh watermelons</h3>
-    <p class="fs-card-text">Made fresh to order</p>
+    <p class="st-sig-price">₦6,500*</p>
+  </article><article class="st-sig is-photo">
+    <div class="st-sig-art">
+      <span class="st-sig-arch"></span>
+      <button
+    class="kit-view st-sig-photo"
+    type="button"
+    data-view="1"
+    aria-label="See Fresh watermelons in full"
+  >
+    <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+      <span class="st-badge is-small">
+        <svg class="st-badge-ring" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <path id="st-sig-ring-1" d="M50 50m-36 0a36 36 0 1 1 72 0a36 36 0 1 1-72 0" />
+      </defs>
+      <text><textPath href="#st-sig-ring-1" textLength="224">Number Two · Our favourite · </textPath></text>
+    </svg>
+    <span class="st-badge-core"><b>2</b></span>
+      </span>
+    </div>
+    <div class="st-pill">
+      <h3>Fresh watermelons</h3>
+      <button
+    class="st-add"
+    type="button"
+    data-add="1"
+    data-testid="add-1"
+    aria-label="Add Fresh watermelons to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+    </div>
+    <p class="st-sig-price">₦4,500*</p>
+  </article><article class="st-sig is-photo">
+    <div class="st-sig-art">
+      <span class="st-sig-arch"></span>
+      <button
+    class="kit-view st-sig-photo"
+    type="button"
+    data-view="2"
+    aria-label="See Bunch of plantain in full"
+  >
+    <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+      <span class="st-badge is-small">
+        <svg class="st-badge-ring" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <path id="st-sig-ring-2" d="M50 50m-36 0a36 36 0 1 1 72 0a36 36 0 1 1-72 0" />
+      </defs>
+      <text><textPath href="#st-sig-ring-2" textLength="224">Number Three · Our favourite · </textPath></text>
+    </svg>
+    <span class="st-badge-core"><b>3</b></span>
+      </span>
+    </div>
+    <div class="st-pill">
+      <h3>Bunch of plantain</h3>
+      <button
+    class="st-add"
+    type="button"
+    data-add="2"
     
-    <p class="fs-card-foot">
-      <strong>₦4,500*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="1"
-        data-testid="add-1"
-        aria-label="Add Fresh watermelons to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="2"
-              aria-label="See Bunch of plantain in full"
-            >
+    aria-label="Add Bunch of plantain to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+    </div>
+    <p class="st-sig-price">₦7,500</p>
+  </article>
+            </div>
+            <p class="st-center">
+              <a class="st-button is-cream" href="#all-products" data-catalog-open>See the full menu</a>
+            </p>
+          </div>
+        </section>
+
+        <section class="st-why" id="why" aria-labelledby="st-why-title">
+          <svg
+    class="st-edge is-top"
+    viewBox="0 0 1440 120"
+    preserveAspectRatio="none"
+    aria-hidden="true"
+  >
+    <path
+      d="M0 120V96C0 70 18 54 60 52l260-6c30-1 42-10 54-24C394 6 418 0 470 0h500c52 0 76 6 96 22 12 14 24 23 54 24l260 6c42 2 60 18 60 44v24Z"
+    />
+  </svg>
+          <div class="st-why-body">
+            <div class="st-wrap">
+              <div class="st-why-head">
+                <h2 id="st-why-title">Why People Love Bulk Buyers Connect</h2>
+                <p>Bulk Buyers Connect operates from Abuja, offering wholesale foodstuff at competitive prices. We deliver fresh groceries straight to your door, handling both bulk and retail orders with reliable service.</p>
+              </div>
+              <div class="st-why-row">
+                <div class="st-why-art">
+                  <svg class="st-leaf is-a" viewBox="0 0 80 60" aria-hidden="true">
+    <defs>
+      <linearGradient id="st-leaf-is-a" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8fd14f" />
+        <stop offset="1" stop-color="#2f8a1f" />
+      </linearGradient>
+    </defs>
+    <path d="M4 52C10 22 34 4 76 6 70 40 44 58 4 52Z" fill="url(#st-leaf-is-a)" />
+    <path
+      d="M6 50C26 38 44 26 70 10"
+      stroke="#c9f09a"
+      stroke-width="1.6"
+      fill="none"
+      stroke-linecap="round"
+      opacity="0.7"
+    />
+  </svg> <svg class="st-leaf is-b" viewBox="0 0 80 60" aria-hidden="true">
+    <defs>
+      <linearGradient id="st-leaf-is-b" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8fd14f" />
+        <stop offset="1" stop-color="#2f8a1f" />
+      </linearGradient>
+    </defs>
+    <path d="M4 52C10 22 34 4 76 6 70 40 44 58 4 52Z" fill="url(#st-leaf-is-b)" />
+    <path
+      d="M6 50C26 38 44 26 70 10"
+      stroke="#c9f09a"
+      stroke-width="1.6"
+      fill="none"
+      stroke-linecap="round"
+      opacity="0.7"
+    />
+  </svg> <svg class="st-tomato is-a" viewBox="0 0 100 100" aria-hidden="true">
+    <circle cx="50" cy="50" r="47" fill="#e5412b" />
+    <circle cx="50" cy="50" r="40" fill="#f2603f" />
+    <g fill="#e3472f">
+      <path d="M50 18c6 0 9 10 0 24-9-14-6-24 0-24Z" />
+      <path d="M50 82c6 0 9-10 0-24-9 14-6 24 0 24Z" />
+      <path d="M18 50c0-6 10-9 24 0-14 9-24 6-24 0Z" />
+      <path d="M82 50c0-6-10-9-24 0 14 9 24 6 24 0Z" />
+    </g>
+    <g fill="#ffd48a">
+      <ellipse cx="38" cy="36" rx="3" ry="4.5" transform="rotate(-40 38 36)" />
+      <ellipse cx="62" cy="36" rx="3" ry="4.5" transform="rotate(40 62 36)" />
+      <ellipse cx="38" cy="64" rx="3" ry="4.5" transform="rotate(40 38 64)" />
+      <ellipse cx="62" cy="64" rx="3" ry="4.5" transform="rotate(-40 62 64)" />
+    </g>
+    <circle cx="50" cy="50" r="6" fill="#f7845f" />
+  </svg> <svg class="st-tomato is-b" viewBox="0 0 100 100" aria-hidden="true">
+    <circle cx="50" cy="50" r="47" fill="#e5412b" />
+    <circle cx="50" cy="50" r="40" fill="#f2603f" />
+    <g fill="#e3472f">
+      <path d="M50 18c6 0 9 10 0 24-9-14-6-24 0-24Z" />
+      <path d="M50 82c6 0 9-10 0-24-9 14-6 24 0 24Z" />
+      <path d="M18 50c0-6 10-9 24 0-14 9-24 6-24 0Z" />
+      <path d="M82 50c0-6-10-9-24 0 14 9 24 6 24 0Z" />
+    </g>
+    <g fill="#ffd48a">
+      <ellipse cx="38" cy="36" rx="3" ry="4.5" transform="rotate(-40 38 36)" />
+      <ellipse cx="62" cy="36" rx="3" ry="4.5" transform="rotate(40 62 36)" />
+      <ellipse cx="38" cy="64" rx="3" ry="4.5" transform="rotate(40 38 64)" />
+      <ellipse cx="62" cy="64" rx="3" ry="4.5" transform="rotate(-40 62 64)" />
+    </g>
+    <circle cx="50" cy="50" r="6" fill="#f7845f" />
+  </svg>
+                  <div class="st-why-photo " data-lightbox data-photos="hero.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-5.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-6.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-7.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-8.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-9.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-11.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-12.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-13.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-14.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-15.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-16.webp">
+                    <img src="hero-cut.webp" alt="" loading="lazy" />
+                  </div>
+                  <svg class="st-leaf is-c" viewBox="0 0 80 60" aria-hidden="true">
+    <defs>
+      <linearGradient id="st-leaf-is-c" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8fd14f" />
+        <stop offset="1" stop-color="#2f8a1f" />
+      </linearGradient>
+    </defs>
+    <path d="M4 52C10 22 34 4 76 6 70 40 44 58 4 52Z" fill="url(#st-leaf-is-c)" />
+    <path
+      d="M6 50C26 38 44 26 70 10"
+      stroke="#c9f09a"
+      stroke-width="1.6"
+      fill="none"
+      stroke-linecap="round"
+      opacity="0.7"
+    />
+  </svg> <svg class="st-leaf is-d" viewBox="0 0 80 60" aria-hidden="true">
+    <defs>
+      <linearGradient id="st-leaf-is-d" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8fd14f" />
+        <stop offset="1" stop-color="#2f8a1f" />
+      </linearGradient>
+    </defs>
+    <path d="M4 52C10 22 34 4 76 6 70 40 44 58 4 52Z" fill="url(#st-leaf-is-d)" />
+    <path
+      d="M6 50C26 38 44 26 70 10"
+      stroke="#c9f09a"
+      stroke-width="1.6"
+      fill="none"
+      stroke-linecap="round"
+      opacity="0.7"
+    />
+  </svg>
+                </div>
+                <ul class="st-points">
+                  <li>
+                        <h3><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path
+      d="M4 10a8 5 0 0 1 16 0Z M3 14h18 M5 17h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linejoin="round"
+    />
+  </svg>Meat</h3>
+                        <p>Shop the collection</p>
+                      </li><li>
+                        <h3><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <rect x="3" y="5" width="18" height="14" rx="1.5" stroke="currentColor" stroke-width="1.7" />
+    <path d="M3 10h18M3 14h18M9 5v14M15 5v14" stroke="currentColor" stroke-width="1.7" />
+  </svg>Fresh Fruit</h3>
+                        <p>Shop the collection</p>
+                      </li><li>
+                        <h3><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path
+      d="M13 2 4 14h7l-1 8 9-12h-7Z"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linejoin="round"
+    />
+  </svg>Vegetables</h3>
+                        <p>Shop the collection</p>
+                      </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <svg
+    class="st-edge is-bottom"
+    viewBox="0 0 1440 120"
+    preserveAspectRatio="none"
+    aria-hidden="true"
+  >
+    <path
+      d="M0 120V96C0 70 18 54 60 52l260-6c30-1 42-10 54-24C394 6 418 0 470 0h500c52 0 76 6 96 22 12 14 24 23 54 24l260 6c42 2 60 18 60 44v24Z"
+    />
+  </svg>
+        </section>
+
+        <section class="st-preview" id="menu-preview" aria-labelledby="st-preview-title">
+          <div class="st-wrap">
+            <header class="st-heading">
+              <h2 id="st-preview-title">Menu Preview</h2>
+              <p>A taste of what is cooking today.</p>
+            </header>
+            <div class="st-preview-row">
+              <article class="st-circle ">
+                    <button
+    class="kit-view st-circle-photo"
+    type="button"
+    data-view="3"
+    aria-label="See Assorted fresh produce in full"
+  >
+    <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                    <div class="st-pill is-small">
+                      <h3>Assorted fresh produce</h3>
+                      <button
+    class="st-add"
+    type="button"
+    data-add="3"
+    
+    aria-label="Add Assorted fresh produce to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+                    </div>
+                  </article><article class="st-circle is-lit">
+                    <button
+    class="kit-view st-circle-photo"
+    type="button"
+    data-view="4"
+    aria-label="See Fresh tomatoes in full"
+  >
+    <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-5.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-5-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                    <div class="st-pill is-small">
+                      <h3>Fresh tomatoes</h3>
+                      <button
+    class="st-add"
+    type="button"
+    data-add="4"
+    
+    aria-label="Add Fresh tomatoes to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+                    </div>
+                  </article><article class="st-circle ">
+                    <button
+    class="kit-view st-circle-photo"
+    type="button"
+    data-view="5"
+    aria-label="See Frozen fish portions in full"
+  >
+    <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-6.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-6-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                    <div class="st-pill is-small">
+                      <h3>Frozen fish portions</h3>
+                      <button
+    class="st-add"
+    type="button"
+    data-add="5"
+    
+    aria-label="Add Frozen fish portions to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+                    </div>
+                  </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="st-voices" id="reviews" aria-labelledby="st-voices-title">
+          <div class="st-wrap st-voices-inner" data-carousel-root>
+            <h2 id="st-voices-title">From the Kitchen</h2>
+            <figure class="st-voices-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-5.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-6.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-7.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-8.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-9.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-11.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-12.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-13.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-14.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-15.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-16.webp">
               <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Bunch of plantain">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Bunch of plantain</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦7,500</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="2"
-        
-        aria-label="Add Bunch of plantain to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="3"
-              aria-label="See Assorted fresh produce in full"
-            >
-              <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Assorted fresh produce">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Assorted fresh produce</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦3,500*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="3"
-        
-        aria-label="Add Assorted fresh produce to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article>
-      </div>
-    </div>
-  </section> <section class="fs-row is-tinted" id="bestsellers">
-    <div class="fs-wrap">
-      <div class="fs-row-head">
-        <div>
-          <h2>Best Sellers</h2>
-          <p>Our customers’ favourites</p>
+            </figure>
+            <div class="st-quotes" data-carousel tabindex="0">
+              <blockquote class="st-quote">
+                    <p>“We combine wholesale pricing with reliable doorstep delivery across Abuja.”</p>
+                    <footer>Bulk Buyers Connect</footer>
+                  </blockquote>
+            </div>
+            
+          </div>
+        </section>
+
+        <section class="kit-helpers" id="ask" aria-labelledby="kit-ask-title">
+    <div class="kit-helpers-inner">
+      <h2 class="kit-helpers-title" id="kit-ask-title">Ask us anything</h2>
+      <p class="kit-helpers-lead">
+        Every question answered in seconds, on WhatsApp, Instagram and right here.
+      </p>
+      <div class="kit-helpers-row">
+        <div class="kit-chat" data-chat data-testid="chat-demo" aria-label="Example chat">
+          <p class="kit-chat-top">
+            <span>BB</span>
+            <span><strong>Bulk Buyers Connect</strong><small>replies instantly</small></span>
+          </p>
+          <ol>
+            <li class="shop-bubble is-them" data-bubble>Hi, how much is the Frozen chicken pieces?</li><li class="shop-bubble is-shop" data-bubble>Hi! The Frozen chicken pieces is ₦6,500, and it&#39;s made fresh when you order. Shall I send you a link to pay?</li><li class="shop-bubble is-them" data-bubble>Yes please. Delivery to Abuja</li><li class="shop-bubble is-shop" data-bubble>Done. Delivery to Abuja is ₦3,500. Pay here and your order is confirmed at once: bulkbuyersconnect1.shop/pay</li><li class="shop-bubble is-shop" data-bubble>Payment received. Order confirmed, it goes out today.</li>
+          </ol>
         </div>
-        <a class="fs-outline" href="#all-products" data-catalog-open>See All</a>
-      </div>
-      <div class="fs-cards">
-        <article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="4"
-              aria-label="See Fresh tomatoes in full"
-            >
-              <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-5.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-5-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Fresh tomatoes">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Fresh tomatoes</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦8,000</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="4"
-        
-        aria-label="Add Fresh tomatoes to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="5"
-              aria-label="See Frozen fish portions in full"
-            >
-              <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-6.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-6-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Frozen fish portions">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Frozen fish portions</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦5,000*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="5"
-        
-        aria-label="Add Frozen fish portions to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="6"
-              aria-label="See Frozen chicken pieces in full"
-            >
-              <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-7.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-7-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Frozen chicken pieces">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Frozen chicken pieces</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦6,500*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="6"
-        
-        aria-label="Add Frozen chicken pieces to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="7"
-              aria-label="See Bags of red onions in full"
-            >
-              <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-8.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-8-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Bags of red onions">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Bags of red onions</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦4,500*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="7"
-        
-        aria-label="Add Bags of red onions to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article>
+        <div class="kit-owner" data-testid="owner-view" aria-label="Example owner view">
+          <p class="kit-owner-title">Today in your shop</p>
+          <div class="kit-owner-stats">
+            <p><span>Sales today</span><strong>₦37,000</strong></p>
+            <p><span>Orders</span><strong>6</strong></p>
+            <p><span>Paid</span><strong>5</strong></p>
+          </div>
+          <ul>
+            <li>
+                  <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  <span
+                    >Frozen chicken pieces<small
+                      >just now</small
+                    ></span
+                  >
+                  <em>Paid</em>
+                </li><li>
+                  <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  <span
+                    >Fresh watermelons<small
+                      >12 min ago</small
+                    ></span
+                  >
+                  <em>Paid</em>
+                </li><li>
+                  <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  <span
+                    >Bunch of plantain<small
+                      >40 min ago</small
+                    ></span
+                  >
+                  <em>Delivered</em>
+                </li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
 
-        <section class="fs-offer" aria-labelledby="offer-title">
-          <img class="fs-leaf is-left" src="/eumasom-samples/designs/feast/art/leaf-left.webp" alt="" loading="lazy" />
-          <img class="fs-leaf is-right" src="/eumasom-samples/designs/feast/art/leaf-right.webp" alt="" loading="lazy" />
-          <div class="fs-wrap fs-offer-inner">
-            <div class="fs-offer-copy">
-              <h2 id="offer-title">Today&#39;s Favourite</h2>
-              <p>Try our Frozen chicken pieces, made fresh when you order.</p>
-              <a class="fs-button" href="#all-products" data-catalog-open>Order Now</a>
-            </div>
-            <div class="fs-offer-art">
-              <span class="fs-doodle" aria-hidden="true"
-                ><span>Fresh</span
-                ><span>Daily</span></span
-              >
-              <img src="offer-cut.webp" alt="" loading="lazy" />
-            </div>
-          </div>
-        </section>
-
-        <section class="fs-row " id="trending">
-    <div class="fs-wrap">
-      <div class="fs-row-head">
-        <div>
-          <h2>More to Love</h2>
-          <p>Something for every craving</p>
-        </div>
-        <a class="fs-outline" href="#all-products" data-catalog-open>See All</a>
-      </div>
-      <div class="fs-cards">
-        <article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="8"
-              aria-label="See Fresh tomatoes in baskets in full"
-            >
-              <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-9.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-9-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Fresh tomatoes in baskets">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Fresh tomatoes in baskets</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦12,000*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="8"
-        
-        aria-label="Add Fresh tomatoes in baskets to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="9"
-              aria-label="See Assorted groceries and yams in full"
-            >
-              <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Assorted groceries and yams">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Assorted groceries and yams</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦3,500*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="9"
-        
-        aria-label="Add Assorted groceries and yams to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="10"
-              aria-label="See Fresh vegetables and tubers in full"
-            >
-              <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-11.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-11-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Fresh vegetables and tubers">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Fresh vegetables and tubers</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦25,000*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="10"
-        
-        aria-label="Add Fresh vegetables and tubers to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="11"
-              aria-label="See Grocery items display in full"
-            >
-              <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-12.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-12-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-12.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Grocery items display">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Grocery items display</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦5,000*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="11"
-        
-        aria-label="Add Grocery items display to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article>
-      </div>
-    </div>
-  </section>
-
-        <section class="fs-cravings" id="cravings">
-          <div class="fs-wrap">
-            <div class="fs-title">
-              <h2>Order by Craving</h2>
-              <p>Choose how you crave it today</p>
-            </div>
-            <ul class="fs-craving-list" data-lightbox data-photos="hero.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-5.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-6.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-7.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-8.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-9.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-11.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-12.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-13.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-14.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-15.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-16.webp">
-              <li>
-                    <a href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-7.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-7-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Fresh tomatoes</strong>
-                      <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
-                    </a>
-                  </li><li>
-                    <a href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-8.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-8-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Frozen fish portions</strong>
-                      <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
-                    </a>
-                  </li><li>
-                    <a href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-9.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-9-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Frozen chicken pieces</strong>
-                      <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
-                    </a>
-                  </li><li>
-                    <a href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Bags of red onions</strong>
-                      <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
-                    </a>
-                  </li>
-            </ul>
-          </div>
-        </section>
-
-        <section class="fs-perks" id="about">
-          <div class="fs-wrap">
-            <div class="fs-title"><h2>Why Choose Bulk Buyers Connect</h2></div>
-            <ul class="fs-perk-list">
-              <li>
-                    <span class="fs-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
-                    <strong>Quick Delivery</strong>
-                    <small>Sent out across Abuja as soon as it is ready</small>
-                  </li><li>
-                    <span class="fs-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19 13 11"/></svg></span>
-                    <strong>Always Fresh</strong>
-                    <small>Cooked to order</small>
-                  </li><li>
-                    <span class="fs-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10.5h18M7 15h3"/></svg></span>
-                    <strong>Secure Payments</strong>
-                    <small>Pay by card or transfer in seconds</small>
-                  </li><li>
-                    <span class="fs-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 14v-2a7.5 7.5 0 0 1 15 0v2"/><rect x="3.5" y="13.5" width="4" height="6" rx="1.5"/><rect x="16.5" y="13.5" width="4" height="6" rx="1.5"/></svg></span>
-                    <strong>Instant Replies</strong>
-                    <small>Questions answered day and night</small>
-                  </li>
-            </ul>
-          </div>
-        </section>
-
-        <section class="fs-reviews" id="reviews">
-          <div class="fs-wrap">
-            <div class="fs-title"><h2>What Our Customers Say</h2></div>
-            <div class="fs-review-list" data-carousel tabindex="0" aria-label="Customer reviews">
-              <figure class="fs-review">
-                    <span class="fs-stars" role="img" aria-label="5 out of 5"
-    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
+        <section class="st-visit" id="contact" aria-labelledby="st-visit-title">
+          <svg
+    class="st-edge is-top"
+    viewBox="0 0 1440 120"
+    preserveAspectRatio="none"
+    aria-hidden="true"
   >
-                    <blockquote>Arrived hot and fresh, exactly when they said. My new go-to!</blockquote>
-                    <figcaption>
-                      <span class="fs-initial" aria-hidden="true"
-                              >T</span
-                            >
-                      <span><strong>Tolu A.</strong><small>Customer</small></span>
-                    </figcaption>
-                  </figure><figure class="fs-review">
-                    <span class="fs-stars" role="img" aria-label="5 out of 5"
-    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
-  >
-                    <blockquote>Generous portions and the taste is always the same. Ordering again this weekend.</blockquote>
-                    <figcaption>
-                      <span class="fs-initial" aria-hidden="true"
-                              >C</span
-                            >
-                      <span><strong>Chidi O.</strong><small>Customer</small></span>
-                    </figcaption>
-                  </figure><figure class="fs-review">
-                    <span class="fs-stars" role="img" aria-label="5 out of 5"
-    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
-  >
-                    <blockquote>Paid by card in seconds and got my confirmation at once. So easy.</blockquote>
-                    <figcaption>
-                      <span class="fs-initial" aria-hidden="true"
-                              >A</span
-                            >
-                      <span><strong>Amaka E.</strong><small>Customer</small></span>
-                    </figcaption>
-                  </figure>
+    <path
+      d="M0 120V96C0 70 18 54 60 52l260-6c30-1 42-10 54-24C394 6 418 0 470 0h500c52 0 76 6 96 22 12 14 24 23 54 24l260 6c42 2 60 18 60 44v24Z"
+    />
+  </svg>
+          <div class="st-visit-body">
+            <div class="st-wrap">
+              <header class="st-heading is-dark">
+                <h2 id="st-visit-title">Come Enjoy With Us</h2>
+                <p>Book a table or plan your order with Bulk Buyers Connect, and we will confirm it shortly.</p>
+              </header>
+              <div class="st-visit-stage">
+                <svg class="st-leaf is-e" viewBox="0 0 80 60" aria-hidden="true">
+    <defs>
+      <linearGradient id="st-leaf-is-e" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8fd14f" />
+        <stop offset="1" stop-color="#2f8a1f" />
+      </linearGradient>
+    </defs>
+    <path d="M4 52C10 22 34 4 76 6 70 40 44 58 4 52Z" fill="url(#st-leaf-is-e)" />
+    <path
+      d="M6 50C26 38 44 26 70 10"
+      stroke="#c9f09a"
+      stroke-width="1.6"
+      fill="none"
+      stroke-linecap="round"
+      opacity="0.7"
+    />
+  </svg> <svg class="st-leaf is-f" viewBox="0 0 80 60" aria-hidden="true">
+    <defs>
+      <linearGradient id="st-leaf-is-f" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8fd14f" />
+        <stop offset="1" stop-color="#2f8a1f" />
+      </linearGradient>
+    </defs>
+    <path d="M4 52C10 22 34 4 76 6 70 40 44 58 4 52Z" fill="url(#st-leaf-is-f)" />
+    <path
+      d="M6 50C26 38 44 26 70 10"
+      stroke="#c9f09a"
+      stroke-width="1.6"
+      fill="none"
+      stroke-linecap="round"
+      opacity="0.7"
+    />
+  </svg>
+                <img
+                          class="st-decor is-a"
+                          src="hero-cut.webp"
+                          alt=""
+                          loading="lazy"
+                        />
+                        <img
+                          class="st-decor is-b"
+                          src="hero-cut.webp"
+                          alt=""
+                          loading="lazy"
+                        />
+                <form class="st-form" data-preview-form>
+                  <label
+                    ><span class="st-visually-hidden">Full name</span
+                    ><input type="text" placeholder="Full name:" autocomplete="name" required
+                  /></label>
+                  <label
+                    ><span class="st-visually-hidden">Email address</span
+                    ><input type="email" placeholder="Email address:" autocomplete="email"
+                  /></label>
+                  <label
+                    ><span class="st-visually-hidden">Phone number</span
+                    ><input
+                      type="tel"
+                      placeholder="Phone number:"
+                      autocomplete="tel"
+                      inputmode="tel"
+                      required
+                  /></label>
+                  <label class="st-select"
+                    ><span class="st-visually-hidden">Guests</span
+                    ><select required>
+                      <option value="">Guests:</option>
+                      <option>1 person</option>
+                      <option>2 people</option>
+                      <option>3 to 4 people</option>
+                      <option>5 or more</option>
+                    </select></label
+                  >
+                  <label
+                    ><span class="st-visually-hidden">Date</span><input type="date" required
+                  /></label>
+                  <label
+                    ><span class="st-visually-hidden">Time</span><input type="time" required
+                  /></label>
+                  <button class="st-button is-cream is-wide" type="submit">Send request</button>
+                  <p class="kit-sent" data-sent role="status">Thank you. We will confirm your table shortly.</p>
+                </form>
+              </div>
             </div>
-            <p class="fs-note">Example reviews: your customers&#39; real reviews appear here.</p>
           </div>
+          <svg
+    class="st-edge is-bottom"
+    viewBox="0 0 1440 120"
+    preserveAspectRatio="none"
+    aria-hidden="true"
+  >
+    <path
+      d="M0 120V96C0 70 18 54 60 52l260-6c30-1 42-10 54-24C394 6 418 0 470 0h500c52 0 76 6 96 22 12 14 24 23 54 24l260 6c42 2 60 18 60 44v24Z"
+    />
+  </svg>
         </section>
-
-        <section class="fs-social" id="contact">
-          <div class="fs-wrap">
-            <div class="fs-title">
-              <h2>
-                <a
-                        href="https://www.instagram.com/bulkbuyersconnect1/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        >@bulkbuyersconnect1</a
-                      >
-              </h2>
-              <p>Follow us for daily specials &amp; behind the scenes</p>
-            </div>
-            <div class="fs-grid" data-lightbox data-photos="hero.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-5.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-6.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-7.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-8.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-9.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-11.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-12.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-13.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-14.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-15.webp /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-16.webp">
-              <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-11.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-11-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-12.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-12-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-12.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-13.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-13-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-13.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-14.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-14-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-14.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-15.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-15-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-15.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </div>
-          </div>
-        </section>
-
-        <section class="fs-helpers" id="owner" aria-label="What comes with your shop">
-    <div class="fs-wrap fs-helpers-inner">
-      <div class="fs-chat" data-chat data-testid="chat-demo" aria-label="Example chat">
-        <p class="fs-chat-top">
-          <span>BB</span>
-          <span><strong>Bulk Buyers Connect</strong><small>replies instantly</small></span>
-        </p>
-        <ol>
-          <li class="shop-bubble is-them" data-bubble>Hi, how much is the Frozen chicken pieces?</li><li class="shop-bubble is-shop" data-bubble>Hi! The Frozen chicken pieces is ₦6,500, made fresh when you order. Shall I send you a link to pay?</li><li class="shop-bubble is-them" data-bubble>Yes please. Delivery to Abuja</li><li class="shop-bubble is-shop" data-bubble>Done. Delivery to Abuja is ₦3,500. Pay here and your order is confirmed at once: bulkbuyersconnect1.shop/pay</li><li class="shop-bubble is-shop" data-bubble>Payment received. Your order is in the kitchen and goes out hot.</li>
-        </ol>
-      </div>
-      <div class="fs-owner" data-testid="owner-view" aria-label="Example owner view">
-        <p class="fs-owner-title">Today in the kitchen</p>
-        <div class="fs-owner-stats">
-          <p><span>Sales today</span><strong>₦55,500</strong></p>
-          <p><span>Orders</span><strong>9</strong></p>
-          <p><span>Paid</span><strong>8</strong></p>
-        </div>
-        <ul>
-          <li>
-                <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                <span
-                  >Frozen chicken pieces<small
-                    >just now</small
-                  ></span
-                >
-                <em>Paid</em>
-              </li><li>
-                <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                <span
-                  >Fresh watermelons<small
-                    >8 min ago</small
-                  ></span
-                >
-                <em>Paid</em>
-              </li><li>
-                <img src="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp" srcset="/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3-sm.webp 1100w, /eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                <span
-                  >Bunch of plantain<small
-                    >25 min ago</small
-                  ></span
-                >
-                <em>Delivered</em>
-              </li>
-        </ul>
-      </div>
-    </div>
-  </section>
       </main>
 
-      <footer class="fs-foot">
-        <div class="fs-wrap fs-foot-inner">
-          <span class="fs-logo"><span class="fs-logo-name">Bulk Buyers Connect</span></span>
+      <footer class="st-foot">
+        <div class="st-wrap">
+          <div class="st-foot-intro">
+            <p class="st-logo">Bulk Buyers Connect</p>
+            <p>Your trusted source for wholesale groceries</p>
+          </div>
+          <div class="st-foot-grid">
+            <nav aria-label="Quick links">
+              <h3>Quick links</h3>
+              <a href="#all-products">Menu</a><a href="#signature">Favourites</a><a href="#why">Why us</a><a href="#ask">Ask us</a><a href="#contact">Contact</a>
+            </nav>
+            <nav aria-label="Follow us">
+                    <h3>Follow us</h3>
+                    <a href="https://www.instagram.com/bulkbuyersconnect1/" target="_blank" rel="noopener"
+                          >Instagram</a
+                        >
+                  </nav>
+            <div>
+              <h3>Contact us</h3>
+              <p>+2348099755559</p>
+              <a href="#ask">Chat with us</a>
+            </div>
+            
+          </div>
+        </div>
+        <div class="st-foot-base">
+          <svg class="st-cloud is-foot" viewBox="0 0 1440 300" aria-hidden="true">
+    <ellipse cx="720" cy="150" rx="760" ry="72" />
+    <rect x="356" y="0" width="728" height="300" rx="150" />
+  </svg>
           <p>© 2026 Bulk Buyers Connect. Sample by Eumasom.</p>
         </div>
       </footer>
@@ -1215,7 +1237,7 @@
       <button type="button" data-cart-open>View bag</button>
     </p>
   </dialog>
-            <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
+    <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
     <div class="shop-checkout-head">
       <h2 id="checkout-title" data-checkout-title>Your bag</h2>
       <button type="button" data-checkout-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
@@ -1265,8 +1287,8 @@
       </button>
     </div>
   </dialog>
-            <script type="application/json" id="shop-data">
-              {"name":"Bulk Buyers Connect","seed":"Bulk Buyers Connect","delivery":3500,"currency":"NGN","items":[{"name":"Frozen chicken pieces","price":6500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp"},{"name":"Fresh watermelons","price":4500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp"},{"name":"Bunch of plantain","price":7500,"example":false,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp"},{"name":"Assorted fresh produce","price":3500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4.webp"},{"name":"Fresh tomatoes","price":8000,"example":false,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-5.webp"},{"name":"Frozen fish portions","price":5000,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-6.webp"},{"name":"Frozen chicken pieces","price":6500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-7.webp"},{"name":"Bags of red onions","price":4500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-8.webp"},{"name":"Fresh tomatoes in baskets","price":12000,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-9.webp"},{"name":"Assorted groceries and yams","price":3500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10.webp"},{"name":"Fresh vegetables and tubers","price":25000,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-11.webp"},{"name":"Grocery items display","price":5000,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-12.webp"},{"name":"Fresh vegetables and produce","price":6500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-13.webp"},{"name":"Traditional Soup","price":4500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-14.webp"},{"name":"Big rice bag","price":12000,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-15.webp"},{"name":"Middle Eastern Garlic Herb Grilled Chicken Bowls","price":60000,"example":false,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-16.webp"}]}
-            </script>
+    <script type="application/json" id="shop-data">
+      {"name":"Bulk Buyers Connect","seed":"Bulk Buyers Connect","delivery":3500,"currency":"NGN","items":[{"name":"Frozen chicken pieces","price":6500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-1.webp"},{"name":"Fresh watermelons","price":4500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-2.webp"},{"name":"Bunch of plantain","price":7500,"example":false,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-3.webp"},{"name":"Assorted fresh produce","price":3500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-4.webp"},{"name":"Fresh tomatoes","price":8000,"example":false,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-5.webp"},{"name":"Frozen fish portions","price":5000,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-6.webp"},{"name":"Frozen chicken pieces","price":6500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-7.webp"},{"name":"Bags of red onions","price":4500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-8.webp"},{"name":"Fresh tomatoes in baskets","price":12000,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-9.webp"},{"name":"Assorted groceries and yams","price":3500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-10.webp"},{"name":"Fresh vegetables and tubers","price":25000,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-11.webp"},{"name":"Grocery items display","price":5000,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-12.webp"},{"name":"Fresh vegetables and produce","price":6500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-13.webp"},{"name":"Traditional Soup","price":4500,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-14.webp"},{"name":"Big rice bag","price":12000,"example":true,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-15.webp"},{"name":"Middle Eastern Garlic Herb Grilled Chicken Bowls","price":60000,"example":false,"photo":"/eumasom-samples/d/bulkbuyersconnect1-lagos-mr5ps/photo-16.webp"}]}
+    </script>
       </body>
     </html>

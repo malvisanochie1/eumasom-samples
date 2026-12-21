@@ -1,7 +1,7 @@
 <!doctype html>
     <html
       lang="en-NG"
-      data-template="glow"
+      data-template="blush"
       
       
       
@@ -27,11 +27,11 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Fondamento&amp;family=Lora&amp;family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&amp;display=swap"
+          href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,500&amp;family=Poppins:wght@400;500;600;700&amp;display=swap"
         />
         <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
         <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/glow.css?v=08995baae3" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/blush.css?v=42d307972d" />
         
         
         <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
@@ -40,721 +40,450 @@
       <body>
         <div class="sample-bar"><strong>Sample preview</strong> made for Thescentsemporia by
         Eumasom. Prices marked with * are examples.</div>
-
-    <p class="gw-announce">Delivery nationwide · Pay by card or transfer</p>
-
-    <header class="gw-header" data-header>
-      <div class="gw-bar">
-        <span aria-hidden="true"></span>
-        <a class="gw-logo" href="#top">Thescentsemporia</a>
-        <div class="gw-tools">
-          
-          <button
-            class="gw-cart"
-            type="button"
-            data-cart-open
-            data-testid="cart-open"
-            aria-label="Bag"
+    <div class="bl-page" id="top">
+      <header class="bl-head">
+        <div class="bl-wrap bl-head-row">
+          <a class="bl-brand" href="#top" aria-label="Thescentsemporia, back to the top"
+            ><span class="bl-logo "
+    ><span class="bl-logo-name">Thescentsemporia</span></span
+  ></a
           >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="gw-cart-total" data-cart-total
-              >₦0</span
+          <nav class="bl-nav" aria-label="Main">
+            <a href="#top">Home</a><a href="#all-products">Shop</a><a href="#team">Best sellers</a><a href="#ask">Ask us</a><a href="#contact">Contact</a>
+          </nav>
+          <div class="bl-head-end">
+            <a
+              class="bl-button is-pink is-small bl-head-cta"
+              href="#all-products" data-catalog-open
+              >Shop now</a
             >
-            <span class="gw-cart-count" data-cart-count>0</span>
-          </button>
+            
+            <button
+                    class="bl-bag"
+                    type="button"
+                    data-cart-open
+                    data-testid="cart-open"
+                    aria-label="Bag"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span data-cart-count>0</span>
+                  </button>
+          </div>
         </div>
-      </div>
-      <nav class="gw-menu" aria-label="Sections">
-        <a href="#all-products">Shop</a><a href="#best">Best sellers</a><a href="#collections">Collections</a><a href="#reviews">Reviews</a><a href="#ask">Ask us</a><a href="#contact">Contact us</a>
-      </nav>
-    </header>
+      </header>
 
-    <main id="top">
-      <section class="gw-hero">
-        <div class="gw-hero-photo">
-          <img src="hero.webp" srcset="hero-sm.webp 1100w, hero.webp 1600w" sizes="100vw" alt="" fetchpriority="high" />
-        </div>
-        <div class="gw-hero-copy">
-          <span class="gw-diamond" aria-hidden="true"></span>
-          <h1>
-            <span class="gw-hero-first"
-              ><span class="gw-hero-mark" aria-hidden="true"></span>Look good,</span
-            >
-            <span class="gw-hero-second">Feel good</span>
-          </h1>
-          <p>Nigeria’s No 1 Perfume Oil Merchant</p>
-          <a class="gw-pill" href="#all-products" data-catalog-open data-testid="hero-shop"
-            >Shop Now</a
-          >
-        </div>
-        <span class="gw-dot" aria-hidden="true"></span>
-      </section>
+      <main>
+        <section class="bl-hero">
+          <img class="bl-hero-photo" src="hero.webp" alt="" fetchpriority="high" />
+          <div class="bl-wrap bl-hero-copy">
+            <h1>We combine premium undiluted perfume oils with bespoke bottling and fast nationwide delivery, all under CAC verification.</h1>
+            <p>Nigeria’s No 1 Perfume Oil Merchant</p>
+            <div class="bl-actions">
+              <a class="bl-button is-pink" href="#all-products" data-catalog-open data-testid="hero-shop"
+                >Shop now</a
+              >
+              <a class="bl-button is-dark" href="#ask"
+                >Ask us anything</a
+              >
+            </div>
+          </div>
+        </section>
 
-      <p class="gw-intro"><strong>Thescentsemporia</strong> We are a Lagos based seller of quality undiluted perfume oils, offering luxury bottling and a range of fragrance accessories. Our service supports startups and delivers nationwide, backed by CAC verification.</p>
+        <section class="bl-services" id="services" aria-labelledby="services-label">
+          <div class="bl-wrap">
+            <p class="bl-pill" id="services-label">
+              <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1-1.8 4.8-9.3 9.4-9.3 9.4Z"/></svg></span>What we offer
+            </p>
+            <ul class="bl-service-row">
+              <li>
+                    <a class="bl-service" href="#all-products" data-catalog-open>
+                      <span class="bl-service-icon"
+                        ><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="34" r="6" fill="currentColor" fill-opacity=".18"/><circle cx="34" cy="34" r="6" fill="currentColor" fill-opacity=".18"/><path d="M18.5 30 36 8M29.5 30 12 8"/></svg></span
+                      >
+                      <strong>Perfume Oils</strong>
+                      <span class="bl-service-text">Shop the collection</span>
+                    </a>
+                  </li><li>
+                    <a class="bl-service" href="#all-products" data-catalog-open>
+                      <span class="bl-service-icon"
+                        ><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6c7 9 12 15.5 12 22a12 12 0 0 1-24 0c0-6.5 5-13 12-22Z" fill="currentColor" fill-opacity=".18"/><path d="M18 30a6 6 0 0 0 6 6"/></svg></span
+                      >
+                      <strong>Diffuser Refills</strong>
+                      <span class="bl-service-text">Shop the collection</span>
+                    </a>
+                  </li><li>
+                    <a class="bl-service" href="#all-products" data-catalog-open>
+                      <span class="bl-service-icon"
+                        ><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 6c-4 8 4 12 0 20s4 12 0 16M24 6c-4 8 4 12 0 20s4 12 0 16M32 6c-4 8 4 12 0 20s4 12 0 16"/></svg></span
+                      >
+                      <strong>Custom Fragrance</strong>
+                      <span class="bl-service-text">Shop the collection</span>
+                    </a>
+                  </li><li>
+                    <a class="bl-service" href="#all-products" data-catalog-open>
+                      <span class="bl-service-icon"
+                        ><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="30" r="10" fill="currentColor" fill-opacity=".18"/><circle cx="30" cy="30" r="10"/><path d="m24 6 3 5h-6z"/></svg></span
+                      >
+                      <strong>Fragrance Accessories</strong>
+                      <span class="bl-service-text">Shop the collection</span>
+                    </a>
+                  </li>
+            </ul>
+          </div>
+        </section>
 
-      <section class="gw-best" id="best" aria-labelledby="best-title">
-        <h2 class="gw-heading" id="best-title">Best sellers</h2>
-        <div class="gw-products" id="grid-best">
-          <article class="gw-product">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="0" aria-label="See Printed long sleeve top in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
-            </button>
-      
-      <button
-              class="gw-add"
-              type="button"
-              data-add="0"
-              data-testid="add-0"
-              aria-label="Add Printed long sleeve top to bag"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <section class="bl-story" id="story">
+          <figure class="bl-story-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-6.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-12.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-13.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-14.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-15.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-16.webp">
+            <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+          </figure>
+          <div class="bl-story-copy">
+            <h2 class="bl-title" >Where <span>Style</span> Meets Care</h2> <p>We are a Lagos based seller of quality undiluted perfume oils, offering luxury bottling and a range of fragrance accessories. Our service supports startups and delivers nationwide, backed by CAC verification.</p>
+            <p class="bl-signed">
+              <span class="bl-initials">TH</span>
+              <span><strong>Thescentsemporia</strong>Lagos</span>
+            </p>
+          </div>
+        </section>
+
+        <section class="bl-people" id="team">
+          <div class="bl-wrap">
+            <p class="bl-eyebrow">What customers pick first</p>
+            <h2 class="bl-title" >Our <span>Best Sellers</span></h2>
+            <div class="bl-people-row">
+              <article class="bl-person">
+    <div class="bl-person-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-6.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-12.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-13.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-14.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-15.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-16.webp">
+      <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="Printed long sleeve top" loading="lazy" />
+    </div>
+    <div class="bl-person-copy">
+      <h3>Printed long sleeve top</h3>
+      <p class="bl-person-role">₦12,500*</p>
+      <p class="bl-person-text">Quality undiluted scents</p>
+      <button class="bl-button is-pink is-small" type="button" data-add="0">
+              Add to bag
             </button>
     </div>
-    <h3>Printed long sleeve top</h3>
-    <p class="gw-price"><span>₦12,500*</span></p>
-  </article><article class="gw-product">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="1" aria-label="See Perfume oil wholesale order in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
-            </button>
-      
-      <button
-              class="gw-add"
-              type="button"
-              data-add="1"
-              data-testid="add-1"
-              aria-label="Add Perfume oil wholesale order to bag"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+  </article><article class="bl-person">
+    <div class="bl-person-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-6.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-12.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-13.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-14.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-15.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-16.webp">
+      <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="Perfume oil wholesale order" loading="lazy" />
+    </div>
+    <div class="bl-person-copy">
+      <h3>Perfume oil wholesale order</h3>
+      <p class="bl-person-role">₦8,000*</p>
+      <p class="bl-person-text">Luxury bottling</p>
+      <button class="bl-button is-pink is-small" type="button" data-add="1">
+              Add to bag
             </button>
     </div>
-    <h3>Perfume oil wholesale order</h3>
-    <p class="gw-price"><span>₦8,000*</span></p>
-  </article><article class="gw-product">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="2" aria-label="See Peach top and wig in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
-            </button>
-      
-      <button
-              class="gw-add"
-              type="button"
-              data-add="2"
-              data-testid="add-2"
-              aria-label="Add Peach top and wig to bag"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+  </article><article class="bl-person">
+    <div class="bl-person-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-6.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-12.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-13.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-14.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-15.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-16.webp">
+      <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="Peach top and wig" loading="lazy" />
+    </div>
+    <div class="bl-person-copy">
+      <h3>Peach top and wig</h3>
+      <p class="bl-person-role">₦18,000*</p>
+      <p class="bl-person-text">Nationwide delivery</p>
+      <button class="bl-button is-pink is-small" type="button" data-add="2">
+              Add to bag
             </button>
     </div>
-    <h3>Peach top and wig</h3>
-    <p class="gw-price"><span>₦18,000*</span></p>
-  </article><article class="gw-product">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="3" aria-label="See Green wrap top and headband in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="eager" />
-            </button>
-      
+  </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="bl-pieces" id="pieces">
+          <div class="bl-wrap">
+            <p class="bl-eyebrow">Every price, clear from the start</p>
+            <h2 class="bl-title" >Shop Our <span>Collection</span></h2>
+            <div class="bl-piece-grid">
+              <a class="bl-feature" href="#all-products" data-catalog-open>
+                <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                <span class="bl-feature-copy">
+                  <strong>See every product</strong>
+                  <span>Prices, photos and checkout in one place.</span>
+                </span>
+              </a>
+              <article class="bl-piece">
+    <div class="bl-piece-top">
+      <h3>Green wrap top and headband</h3>
+      <p class="bl-tag">₦6,500*</p>
+    </div>
+    <p class="bl-piece-text">Example price</p>
+    <div class="bl-piece-photo">
       <button
-              class="gw-add"
+              class="bl-piece-view"
+              type="button"
+              data-view="3"
+              aria-label="See Green wrap top and headband in full"
+            >
+              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </button>
+      <button
+              class="bl-add"
               type="button"
               data-add="3"
-              data-testid="add-3"
+              
               aria-label="Add Green wrap top and headband to bag"
             >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
             </button>
     </div>
-    <h3>Green wrap top and headband</h3>
-    <p class="gw-price"><span>₦6,500*</span></p>
-  </article><article class="gw-product is-extra">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="4" aria-label="See Wedding souvenir tags in full">
+  </article><article class="bl-piece">
+    <div class="bl-piece-top">
+      <h3>Wedding souvenir tags</h3>
+      <p class="bl-tag">₦25,000*</p>
+    </div>
+    <p class="bl-piece-text">Example price</p>
+    <div class="bl-piece-photo">
+      <button
+              class="bl-piece-view"
+              type="button"
+              data-view="4"
+              aria-label="See Wedding souvenir tags in full"
+            >
               <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
             </button>
-      
       <button
-              class="gw-add"
+              class="bl-add"
               type="button"
               data-add="4"
-              data-testid="add-4"
+              
               aria-label="Add Wedding souvenir tags to bag"
             >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
             </button>
     </div>
-    <h3>Wedding souvenir tags</h3>
-    <p class="gw-price"><span>₦25,000*</span></p>
-  </article><article class="gw-product is-extra">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="5" aria-label="See Blue top in full">
+  </article><article class="bl-piece">
+    <div class="bl-piece-top">
+      <h3>Blue top</h3>
+      <p class="bl-tag">₦9,500*</p>
+    </div>
+    <p class="bl-piece-text">Example price</p>
+    <div class="bl-piece-photo">
+      <button
+              class="bl-piece-view"
+              type="button"
+              data-view="5"
+              aria-label="See Blue top in full"
+            >
               <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-6.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-6-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
             </button>
-      
       <button
-              class="gw-add"
+              class="bl-add"
               type="button"
               data-add="5"
-              data-testid="add-5"
+              
               aria-label="Add Blue top to bag"
             >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
             </button>
     </div>
-    <h3>Blue top</h3>
-    <p class="gw-price"><span>₦9,500*</span></p>
-  </article><article class="gw-product is-extra">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="6" aria-label="See Car diffuser glass bottles in full">
+  </article><article class="bl-piece">
+    <div class="bl-piece-top">
+      <h3>Car diffuser glass bottles</h3>
+      <p class="bl-tag">₦12,500*</p>
+    </div>
+    <p class="bl-piece-text">Example price</p>
+    <div class="bl-piece-photo">
+      <button
+              class="bl-piece-view"
+              type="button"
+              data-view="6"
+              aria-label="See Car diffuser glass bottles in full"
+            >
               <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
             </button>
-      
       <button
-              class="gw-add"
+              class="bl-add"
               type="button"
               data-add="6"
-              data-testid="add-6"
+              
               aria-label="Add Car diffuser glass bottles to bag"
             >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
             </button>
     </div>
-    <h3>Car diffuser glass bottles</h3>
-    <p class="gw-price"><span>₦12,500*</span></p>
-  </article><article class="gw-product is-extra">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="7" aria-label="See Blue shirt in full">
+  </article><article class="bl-piece">
+    <div class="bl-piece-top">
+      <h3>Blue shirt</h3>
+      <p class="bl-tag">₦8,000*</p>
+    </div>
+    <p class="bl-piece-text">Example price</p>
+    <div class="bl-piece-photo">
+      <button
+              class="bl-piece-view"
+              type="button"
+              data-view="7"
+              aria-label="See Blue shirt in full"
+            >
               <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
             </button>
-      
       <button
-              class="gw-add"
+              class="bl-add"
               type="button"
               data-add="7"
-              data-testid="add-7"
+              
               aria-label="Add Blue shirt to bag"
             >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
             </button>
     </div>
-    <h3>Blue shirt</h3>
-    <p class="gw-price"><span>₦8,000*</span></p>
-  </article><article class="gw-product is-extra">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="8" aria-label="See Diffuser refill bottle in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button
-              class="gw-add"
-              type="button"
-              data-add="8"
-              data-testid="add-8"
-              aria-label="Add Diffuser refill bottle to bag"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
-            </button>
-    </div>
-    <h3>Diffuser refill bottle</h3>
-    <p class="gw-price"><span>₦10,000</span></p>
-  </article><article class="gw-product is-extra">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="9" aria-label="See White and pink lace gown in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button
-              class="gw-add"
-              type="button"
-              data-add="9"
-              data-testid="add-9"
-              aria-label="Add White and pink lace gown to bag"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
-            </button>
-    </div>
-    <h3>White and pink lace gown</h3>
-    <p class="gw-price"><span>₦6,500*</span></p>
-  </article><article class="gw-product is-extra">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="10" aria-label="See Custom luxury car fragrances in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button
-              class="gw-add"
-              type="button"
-              data-add="10"
-              data-testid="add-10"
-              aria-label="Add Custom luxury car fragrances to bag"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
-            </button>
-    </div>
-    <h3>Custom luxury car fragrances</h3>
-    <p class="gw-price"><span>₦25,000*</span></p>
-  </article><article class="gw-product is-extra">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="11" aria-label="See Green shirt and smoothie in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-12.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-12-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-12.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button
-              class="gw-add"
-              type="button"
-              data-add="11"
-              data-testid="add-11"
-              aria-label="Add Green shirt and smoothie to bag"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
-            </button>
-    </div>
-    <h3>Green shirt and smoothie</h3>
-    <p class="gw-price"><span>₦9,500*</span></p>
-  </article><article class="gw-product is-extra">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="12" aria-label="See Perfume oil sales in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-13.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-13-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-13.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button
-              class="gw-add"
-              type="button"
-              data-add="12"
-              data-testid="add-12"
-              aria-label="Add Perfume oil sales to bag"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
-            </button>
-    </div>
-    <h3>Perfume oil sales</h3>
-    <p class="gw-price"><span>₦12,500*</span></p>
-  </article><article class="gw-product is-extra">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="13" aria-label="See Pink Sugar Perfume Oil in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-14.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-14-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-14.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button
-              class="gw-add"
-              type="button"
-              data-add="13"
-              data-testid="add-13"
-              aria-label="Add Pink Sugar Perfume Oil to bag"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
-            </button>
-    </div>
-    <h3>Pink Sugar Perfume Oil</h3>
-    <p class="gw-price"><span>₦15,000</span></p>
-  </article><article class="gw-product is-extra">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="14" aria-label="See Pink Chiffon Perfume Oil in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-15.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-15-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-15.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button
-              class="gw-add"
-              type="button"
-              data-add="14"
-              data-testid="add-14"
-              aria-label="Add Pink Chiffon Perfume Oil to bag"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
-            </button>
-    </div>
-    <h3>Pink Chiffon Perfume Oil</h3>
-    <p class="gw-price"><span>₦15,000</span></p>
-  </article><article class="gw-product is-extra">
-    <div class="gw-product-photo">
-      <button class="gw-photo" type="button" data-view="15" aria-label="See Tommy Girl Perfume Oil in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-16.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-16-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-16.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button
-              class="gw-add"
-              type="button"
-              data-add="15"
-              data-testid="add-15"
-              aria-label="Add Tommy Girl Perfume Oil to bag"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
-            </button>
-    </div>
-    <h3>Tommy Girl Perfume Oil</h3>
-    <p class="gw-price"><span>₦15,000</span></p>
   </article>
-        </div>
-        <a class="gw-view-all" href="#all-products" data-catalog-open
-                >Shop all products</a
-              >
-      </section>
+            </div>
+          </div>
+        </section>
 
-      <section class="gw-half" aria-labelledby="story-one-title">
-        <div class="gw-half-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-6.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-12.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-13.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-14.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-15.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-16.webp">
-          <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-        </div>
-        <div class="gw-half-copy">
-          <h2 id="story-one-title">Pieces that will transform your look</h2>
-          <p>Shop our selection: quality undiluted scents, luxury bottling, nationwide delivery, and more.</p>
-          <button class="gw-square" type="button" data-view="0" aria-label="See Shop now in full">
-      Shop now
-    </button>
-        </div>
-      </section>
+        <section class="bl-about" id="about">
+          <div class="bl-about-copy">
+            <h2 class="bl-title" >The <span>Story</span> of Thescentsemporia</h2>
+            <p>We are a Lagos based seller of quality undiluted perfume oils, offering luxury bottling and a range of fragrance accessories. Our service supports startups and delivers nationwide, backed by CAC verification.</p>
+            <ul>
+              <li><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1-1.8 4.8-9.3 9.4-9.3 9.4Z"/></svg></span>Quality undiluted scents</li><li><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1-1.8 4.8-9.3 9.4-9.3 9.4Z"/></svg></span>Luxury bottling</li><li><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1-1.8 4.8-9.3 9.4-9.3 9.4Z"/></svg></span>Nationwide delivery</li>
+            </ul>
+          </div>
+          <figure class="bl-about-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-6.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-12.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-13.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-14.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-15.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-16.webp">
+            <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+          </figure>
+        </section>
 
-      <section class="gw-half is-flipped" id="ask" aria-labelledby="story-two-title">
-        <div class="gw-half-copy">
-          <h2 id="story-two-title">Get your style goals</h2>
-          <p>Ask us anything about prices, sizes and colours or delivery. You get an answer on WhatsApp and Instagram at once, day or night.</p>
-          <button class="gw-square" type="button" data-view="1" aria-label="See Shop now in full">
-      Shop now
-    </button>
+        <section class="bl-helpers" id="ask" aria-label="What comes with your shop">
+    <div class="bl-wrap bl-helpers-row">
+      <div class="bl-chat" data-chat data-testid="chat-demo" aria-label="Example chat">
+        <p class="bl-chat-top">
+          <span>TH</span>
+          <span><strong>Thescentsemporia</strong><small>replies instantly</small></span>
+        </p>
+        <ol>
+          <li class="shop-bubble is-them" data-bubble>Hi, how much is the Printed long sleeve top?</li><li class="shop-bubble is-shop" data-bubble>Hi! The Printed long sleeve top is ₦12,500, and it&#39;s in stock right now. Shall I send you a link to pay?</li><li class="shop-bubble is-them" data-bubble>Yes please. Delivery to Lekki</li><li class="shop-bubble is-shop" data-bubble>Done. Delivery to Lekki is ₦3,500. Pay here and your order is confirmed at once: thescentsemporia.shop/pay</li><li class="shop-bubble is-shop" data-bubble>Payment received. Order confirmed, it goes out today.</li>
+        </ol>
+      </div>
+      <div class="bl-owner" data-testid="owner-view" aria-label="Example owner view">
+        <p class="bl-owner-title">Today in your shop</p>
+        <div class="bl-owner-stats">
+          <p><span>Sales today</span><strong>₦77,000</strong></p>
+          <p><span>Orders</span><strong>6</strong></p>
+          <p><span>Paid</span><strong>5</strong></p>
         </div>
-        <div class="gw-half-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-6.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-12.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-13.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-14.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-15.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-16.webp">
-          <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-          <div
-                  class="gw-chat"
-                  data-chat
-                  data-testid="chat-demo"
-                  aria-label="Example chat"
+        <ul>
+          <li>
+                <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                <span
+                  >Printed long sleeve top<small
+                    >just now</small
+                  ></span
                 >
-                  <p class="gw-chat-top">
-                    <span>TH</span>
-                    <span><strong>Thescentsemporia</strong><small>replies instantly</small></span>
-                  </p>
-                  <ol>
-                    <li class="shop-bubble is-them" data-bubble>
-                          Hi, how much is the Printed long sleeve top?
-                        </li><li class="shop-bubble is-shop" data-bubble>
-                          Hi! The Printed long sleeve top is ₦12,500, and it&#39;s in stock right now. Shall I send you a link to pay?
-                        </li><li class="shop-bubble is-them" data-bubble>
-                          Yes please. Delivery to Lekki
-                        </li><li class="shop-bubble is-shop" data-bubble>
-                          Done. Delivery to Lekki is ₦3,500. Pay here and your order is confirmed at once: thescentsemporia.shop/pay
-                        </li><li class="shop-bubble is-shop" data-bubble>
-                          Payment received. Order confirmed, it goes out today.
-                        </li>
-                  </ol>
-                </div>
-        </div>
-      </section>
-
-      <section class="gw-banner" aria-labelledby="banner-title">
-        <img src="hero.webp" srcset="hero-sm.webp 1100w, hero.webp 1600w" sizes="100vw" alt="" loading="lazy" />
-        <div class="gw-banner-copy">
-          <h2 id="banner-title">For every style and size</h2>
-          <p>Shop our wide selection to find the perfect fit for your style and size</p>
-          <button class="gw-white" type="button" >
-      Order now
-    </button>
-        </div>
-      </section>
-
-      <section class="gw-collections" id="collections" aria-labelledby="collections-title">
-        <h2 class="gw-heading is-small" id="collections-title">Collections for you</h2>
-        <div class="gw-tiles">
-          <button
-                class="gw-tile"
-                type="button"
-                data-view="1" aria-label="See Perfume Oils in full"
-              >
+                <em>Paid</em>
+              </li><li>
                 <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                <span>Perfume Oils</span>
-              </button><button
-                class="gw-tile"
-                type="button"
-                data-view="6" aria-label="See Diffuser Refills in full"
-              >
-                <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                <span>Diffuser Refills</span>
-              </button><button
-                class="gw-tile"
-                type="button"
-                data-view="10" aria-label="See Custom Fragrance in full"
-              >
-                <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                <span>Custom Fragrance</span>
-              </button><button
-                class="gw-tile"
-                type="button"
-                data-view="2" aria-label="See Fragrance Accessories in full"
-              >
+                <span
+                  >Perfume oil wholesale order<small
+                    >12 min ago</small
+                  ></span
+                >
+                <em>Paid</em>
+              </li><li>
                 <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                <span>Fragrance Accessories</span>
-              </button>
-        </div>
-      </section>
-
-      <section
-    class="gw-voices"
-    id="reviews"
-    aria-labelledby="reviews-title"
-    data-carousel-root
-  >
-    <div class="gw-voices-head">
-      <h2 id="reviews-title">Loved by our customers</h2>
-      
-      <div class="gw-voices-arrows">
-        <button type="button" data-carousel-step="-1" aria-label="Previous review">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
-        </button>
-        <button type="button" data-carousel-step="1" aria-label="Next review">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
-        </button>
+                <span
+                  >Peach top and wig<small
+                    >40 min ago</small
+                  ></span
+                >
+                <em>Delivered</em>
+              </li>
+        </ul>
       </div>
     </div>
-    <div class="gw-voices-track" data-carousel tabindex="0" aria-label="Customer reviews">
-      <figure class="gw-voice">
-            <span class="gw-stars" role="img" aria-label="5 out of 5"
-    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
-  >
-            <blockquote>It fits exactly like the picture and the quality is even better in person. Thescentsemporia is my plug now.</blockquote>
-            <figcaption>
-              <span class="gw-avatar" aria-hidden="true"
-                      >S</span
-                    >
-              <span class="gw-voice-who"
-                ><strong>Sandra</strong
-                ><small>Bought the Printed long sleeve top</small></span
-              >
-              <button
-                      class="gw-voice-piece"
-                      type="button"
-                      data-view="0" aria-label="See Printed long sleeve top in full"
-                    >
-                      <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                    </button>
-            </figcaption>
-          </figure><figure class="gw-voice">
-            <span class="gw-stars" role="img" aria-label="5 out of 5"
-    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
-  >
-            <blockquote>I asked about my size at midnight and got an answer at once. Paid by card, order confirmed, delivered in two days.</blockquote>
-            <figcaption>
-              <span class="gw-avatar" aria-hidden="true"
-                      >G</span
-                    >
-              <span class="gw-voice-who"
-                ><strong>Grace</strong
-                ><small>Bought the Perfume oil wholesale order</small></span
-              >
-              <button
-                      class="gw-voice-piece"
-                      type="button"
-                      data-view="1" aria-label="See Perfume oil wholesale order in full"
-                    >
-                      <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                    </button>
-            </figcaption>
-          </figure><figure class="gw-voice">
-            <span class="gw-stars" role="img" aria-label="5 out of 5"
-    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
-  >
-            <blockquote>I have bought three times already. Everything comes neatly packed and true to size.</blockquote>
-            <figcaption>
-              <span class="gw-avatar" aria-hidden="true"
-                      >D</span
-                    >
-              <span class="gw-voice-who"
-                ><strong>Debby</strong
-                ><small>Bought the Peach top and wig</small></span
-              >
-              <button
-                      class="gw-voice-piece"
-                      type="button"
-                      data-view="2" aria-label="See Peach top and wig in full"
-                    >
-                      <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                    </button>
-            </figcaption>
-          </figure><figure class="gw-voice">
-            <span class="gw-stars" role="img" aria-label="5 out of 5"
-    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
-  >
-            <blockquote>Paying was so easy and I got my confirmation straight away, no back and forth.</blockquote>
-            <figcaption>
-              <span class="gw-avatar" aria-hidden="true"
-                      >A</span
-                    >
-              <span class="gw-voice-who"
-                ><strong>Amaka</strong
-                ><small>Bought the Green wrap top and headband</small></span
-              >
-              <button
-                      class="gw-voice-piece"
-                      type="button"
-                      data-view="3" aria-label="See Green wrap top and headband in full"
-                    >
-                      <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                    </button>
-            </figcaption>
-          </figure><figure class="gw-voice">
-            <span class="gw-stars" role="img" aria-label="5 out of 5"
-    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
-  >
-            <blockquote>The colour has not faded at all after many washes. Worth every naira.</blockquote>
-            <figcaption>
-              <span class="gw-avatar" aria-hidden="true"
-                      >T</span
-                    >
-              <span class="gw-voice-who"
-                ><strong>Tolu</strong
-                ><small>Bought the Wedding souvenir tags</small></span
-              >
-              <button
-                      class="gw-voice-piece"
-                      type="button"
-                      data-view="4" aria-label="See Wedding souvenir tags in full"
-                    >
-                      <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                    </button>
-            </figcaption>
-          </figure>
-    </div>
-    <div class="gw-voices-dots" data-carousel-dots></div>
-    <p class="gw-example">Example reviews: your customers&#39; real reviews appear here.</p>
   </section>
 
-      <section class="gw-signup" aria-labelledby="signup-title">
-        <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-        <div class="gw-signup-copy">
-          <h2 id="signup-title">Sign up for our new arrivals</h2>
-          <p>Sign up now to get the latest news, deals and more.</p>
-          <form class="gw-joined gw-signup-form" data-preview-form>
-            <input type="email" placeholder="Email here" aria-label="Email" />
-            <button type="submit">Sign up</button>
-          </form>
-        </div>
-      </section>
-
-      <div class="gw-row" aria-label="More photos">
-        <button type="button" data-view="7" aria-label="See this photo in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button><button type="button" data-view="8" aria-label="See this photo in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button><button type="button" data-view="9" aria-label="See this photo in full">
-              <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      </div>
-
-      <section class="gw-offer-wrap" id="owner" aria-labelledby="offer-title">
-        <h2 class="gw-heading" id="offer-title">Something for you</h2>
-        <div class="gw-offer">
-          <div class="gw-offer-copy">
-            <h3>Extra, extra! Your shop on your phone</h3>
-            <p>Every order, payment and item in stock in one place. Snap a new piece, add its price, and it is in your shop in seconds. Payment is confirmed by the bank itself, never a screenshot.</p>
+        <section class="bl-contact" id="contact" aria-labelledby="contact-title">
+          <div class="bl-wrap bl-contact-row">
+            <div class="bl-contact-copy">
+              <h2 class="bl-title" id="contact-title">
+                Get in Touch to <span>Order</span> Today
+                <i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1-1.8 4.8-9.3 9.4-9.3 9.4Z"/></svg></i>
+              </h2>
+              <p>Send a message and we will reply with prices, sizes and delivery.</p>
+            </div>
+            <form class="bl-form" data-preview-form>
+              <label>
+                <span class="bl-hidden">Your name</span>
+                <input type="text" placeholder="Your name" autocomplete="name" required />
+              </label>
+              <label>
+                <span class="bl-hidden">Your message</span>
+                <textarea placeholder="Your message" rows="4" required></textarea>
+              </label>
+              <button class="bl-button is-pink" type="submit">Send message</button>
+              <p class="bl-sent" data-sent role="status">Thank you. Your message is on its way.</p>
+            </form>
           </div>
-          <div class="gw-offer-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-6.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-12.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-13.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-14.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-15.webp /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-16.webp">
-            <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            <div
-                    class="gw-owner"
-                    data-testid="owner-view"
-                    aria-label="Example owner view"
+        </section>
+      </main>
+
+      <footer class="bl-foot">
+        <div class="bl-wrap bl-foot-grid">
+          <div class="bl-foot-brand">
+            <a class="bl-brand" href="#top" aria-label="Thescentsemporia, back to the top"
+              ><span class="bl-logo "
+    ><span class="bl-logo-name">Thescentsemporia</span></span
+  ></a
+            >
+            <p>Nigeria’s No 1 Perfume Oil Merchant</p>
+          </div>
+          <nav class="bl-foot-col" aria-label="Footer">
+            <h3>Quick links</h3>
+            <a href="#top">Home</a><a href="#all-products">Shop</a><a href="#team">Best sellers</a><a href="#ask">Ask us</a><a href="#contact">Contact</a>
+          </nav>
+          <div class="bl-foot-col">
+            <h3>Opening hours</h3>
+            <p>Shop online at any time</p><p>Instant answers in the chat</p>
+          </div>
+          <div class="bl-foot-col">
+            <h3>Get in touch</h3>
+            
+            <a href="#contact">Send us a message</a>
+            <a
+                    class="bl-social"
+                    href="https://www.instagram.com/thescentsemporia/"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="Instagram"
+                    ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a
                   >
-                    <div class="gw-owner-stats">
-                      <p><span>Sales today</span><strong>₦77,000</strong></p>
-                      <p><span>Orders</span><strong>6</strong></p>
-                      <p><span>Low stock</span><strong>2</strong></p>
-                    </div>
-                    <ul>
-                      <li>
-                            <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                            <span
-                              >Printed long sleeve top<small
-                                >just now</small
-                              ></span
-                            >
-                            <em>Paid</em>
-                          </li><li>
-                            <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                            <span
-                              >Perfume oil wholesale order<small
-                                >12 min ago</small
-                              ></span
-                            >
-                            <em>Paid</em>
-                          </li><li>
-                            <img src="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp" srcset="/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3-sm.webp 1100w, /eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                            <span
-                              >Peach top and wig<small
-                                >1 hour ago</small
-                              ></span
-                            >
-                            <em>Sold in shop</em>
-                          </li>
-                    </ul>
-                  </div>
           </div>
         </div>
-      </section>
-    </main>
-
-    <footer class="gw-footer" id="contact">
-      <div class="gw-footer-cols">
-        <div>
-          <h2 class="gw-footer-logo">Thescentsemporia</h2>
-          <p>We are a Lagos based seller of quality undiluted perfume oils, offering luxury bottling and a range of fragrance accessories. Our service supports startups and delivers nationwide, backed by CAC verification.</p>
-        </div>
-        <div>
-          <h3>Footer menu</h3>
-          <a
-                href="https://www.instagram.com/thescentsemporia/"
-                rel="noopener" target="_blank"
-                >Instagram @thescentsemporia</a
-              ><a
-                href="#owner"
-                
-                >For the owner</a
-              >
-        </div>
-        <div>
-          <h3>Newsletter</h3>
-          <form class="gw-joined" data-preview-form>
-            <input type="email" placeholder="Email here" aria-label="Email" />
-            <button type="submit">Sign up</button>
-          </form>
-        </div>
-      </div>
-      <div class="gw-footer-base">
-        <span>© 2026 Thescentsemporia. Sample shop by Eumasom.</span>
-        <span class="gw-cards" aria-label="We accept">
-                <b>Verve</b><b>VISA</b><b>Mastercard</b><b>Transfer</b>
-              </span>
-      </div>
-    </footer>
-
-    <dialog class="gw-viewer" data-viewer aria-label="Product photo">
-              <button class="gw-viewer-close" type="button" data-viewer-close aria-label="Close">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
-              </button>
-              <button
-                class="gw-viewer-step is-prev"
-                type="button"
-                data-viewer-step="-1"
-                aria-label="Previous piece"
-              >
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
-              </button>
-              <figure>
-                <img src="" alt="" data-viewer-photo />
-                <figcaption>
-                  <span><strong data-viewer-name></strong><em data-viewer-price></em></span>
-                  <button class="gw-square viewer-add" type="button" data-viewer-add>
+        <p class="bl-wrap bl-foot-line">© 2026 Thescentsemporia. Sample by Eumasom.</p>
+      </footer>
+    </div>
+    <dialog class="shop-viewer" data-viewer aria-label="Product photo">
+    <button class="shop-viewer-close" type="button" data-viewer-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button
+      class="shop-viewer-step is-prev"
+      type="button"
+      data-viewer-step="-1"
+      aria-label="Previous piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+    </button>
+    <figure>
+      <img src="" alt="" data-viewer-photo />
+      <figcaption>
+        <span><strong data-viewer-name></strong><em data-viewer-price></em></span>
+        <button class="shop-viewer-add viewer-add" type="button" data-viewer-add>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-viewer-add-label>Add to bag</span>
   </button>
-                </figcaption>
-              </figure>
-              <button
-                class="gw-viewer-step is-next"
-                type="button"
-                data-viewer-step="1"
-                aria-label="Next piece"
-              >
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
-              </button>
-            </dialog>
-
-            <dialog
+      </figcaption>
+    </figure>
+    <button
+      class="shop-viewer-step is-next"
+      type="button"
+      data-viewer-step="1"
+      aria-label="Next piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+    </button>
+  </dialog> <dialog
     class="catalog"
     id="all-products"
     data-catalog
@@ -1208,7 +937,8 @@
       <span data-catalog-toast-text>Added to your bag</span>
       <button type="button" data-cart-open>View bag</button>
     </p>
-  </dialog> <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
+  </dialog>
+            <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
     <div class="shop-checkout-head">
       <h2 id="checkout-title" data-checkout-title>Your bag</h2>
       <button type="button" data-checkout-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
@@ -1259,7 +989,7 @@
     </div>
   </dialog>
             <script type="application/json" id="shop-data">
-              {"name":"Thescentsemporia","seed":"Thescentsemporia","delivery":3500,"items":[{"name":"Printed long sleeve top","price":12500,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp"},{"name":"Perfume oil wholesale order","price":8000,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp"},{"name":"Peach top and wig","price":18000,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp"},{"name":"Green wrap top and headband","price":6500,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp"},{"name":"Wedding souvenir tags","price":25000,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5.webp"},{"name":"Blue top","price":9500,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-6.webp"},{"name":"Car diffuser glass bottles","price":12500,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp"},{"name":"Blue shirt","price":8000,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8.webp"},{"name":"Diffuser refill bottle","price":10000,"example":false,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9.webp"},{"name":"White and pink lace gown","price":6500,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10.webp"},{"name":"Custom luxury car fragrances","price":25000,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp"},{"name":"Green shirt and smoothie","price":9500,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-12.webp"},{"name":"Perfume oil sales","price":12500,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-13.webp"},{"name":"Pink Sugar Perfume Oil","price":15000,"example":false,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-14.webp"},{"name":"Pink Chiffon Perfume Oil","price":15000,"example":false,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-15.webp"},{"name":"Tommy Girl Perfume Oil","price":15000,"example":false,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-16.webp"}]}
+              {"name":"Thescentsemporia","seed":"Thescentsemporia","delivery":3500,"currency":"NGN","items":[{"name":"Printed long sleeve top","price":12500,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-1.webp"},{"name":"Perfume oil wholesale order","price":8000,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-2.webp"},{"name":"Peach top and wig","price":18000,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-3.webp"},{"name":"Green wrap top and headband","price":6500,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-4.webp"},{"name":"Wedding souvenir tags","price":25000,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-5.webp"},{"name":"Blue top","price":9500,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-6.webp"},{"name":"Car diffuser glass bottles","price":12500,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-7.webp"},{"name":"Blue shirt","price":8000,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-8.webp"},{"name":"Diffuser refill bottle","price":10000,"example":false,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-9.webp"},{"name":"White and pink lace gown","price":6500,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-10.webp"},{"name":"Custom luxury car fragrances","price":25000,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-11.webp"},{"name":"Green shirt and smoothie","price":9500,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-12.webp"},{"name":"Perfume oil sales","price":12500,"example":true,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-13.webp"},{"name":"Pink Sugar Perfume Oil","price":15000,"example":false,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-14.webp"},{"name":"Pink Chiffon Perfume Oil","price":15000,"example":false,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-15.webp"},{"name":"Tommy Girl Perfume Oil","price":15000,"example":false,"photo":"/eumasom-samples/d/thescentsemporia-lagos-7cb35/photo-16.webp"}]}
             </script>
       </body>
     </html>
