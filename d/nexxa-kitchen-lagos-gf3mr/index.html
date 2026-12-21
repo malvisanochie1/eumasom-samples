@@ -1,7 +1,7 @@
 <!doctype html>
     <html
       lang="en-NG"
-      data-template="zest"
+      data-template="ember"
       
       data-kit
       
@@ -27,11 +27,11 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&amp;family=Raleway:wght@400;500;600;700&amp;display=swap"
+          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Rubik:wght@400;500;600&amp;display=swap"
         />
         <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
         <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/zest.css?v=a0fd5d26d6" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/ember.css?v=c4982487fb" />
         
         
         <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
@@ -40,39 +40,45 @@
       <body>
         <div class="sample-bar"><strong>Sample preview</strong> made for Local Food Vendor in Lagos. by
       Eumasom. Prices marked with * are examples.</div>
-    <div class="zs-page" id="top">
-      <header class="zs-head">
-        <div class="zs-wrap zs-head-row">
-          <a class="zs-brand" href="#top" aria-label="Local Food Vendor in Lagos., back to the top">
-            <span class="zs-tile"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
-  <circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="3" />
-  <circle cx="24" cy="24" r="4.5" stroke="currentColor" stroke-width="2.4" />
-  <path
-    d="M8 10v9a3 3 0 0 0 3 3v16M8 10v7M11 10v7M14 10v9a3 3 0 0 1-3 3M38 10c-3 2-4 6-4 10 0 3 2 4 4 4v14"
-    stroke="currentColor"
-    stroke-width="2.6"
-    stroke-linecap="round"
-    stroke-linejoin="round"
-  />
-</svg></span>
-            <span class="zs-brand-name">Local Food Vendor in Lagos.</span>
-          </a>
-          <nav class="zs-nav" aria-label="Main">
+    <div class="em-page" id="top">
+      <div class="em-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <header class="em-head">
+        <div class="em-wrap em-head-row">
+          <nav class="em-nav" aria-label="Main">
             <a href="#top" class="is-current"
                   >Home</a
                 ><a href="#about" class=""
                   >About</a
-                ><a href="#services" class=""
-                  >Services</a
                 ><a href="#all-products" class=""
                   >Menu</a
+                ><a href="#reserve" class=""
+                  >Requests</a
                 ><a href="#contact" class=""
                   >Contact</a
                 >
           </nav>
-          <div class="zs-head-end">
+          <a class="em-brand" href="#top" aria-label="Local Food Vendor in Lagos., back to the top">
+            <span class="em-mark"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <path
+    d="M6 36h36M9 33a15 15 0 0 1 30 0Z"
+    stroke="currentColor"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <circle cx="24" cy="15" r="2.4" stroke="currentColor" stroke-width="2.2" />
+  <path
+    d="M17 9c0-2 2-2 2-4M24 8c0-2 2-2 2-4M31 9c0-2 2-2 2-4"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg></span>
+            <span class="em-brand-name">Local Food Vendor in Lagos.</span>
+          </a>
+          <div class="em-head-end">
+            <a class="em-icon" href="#all-products" data-catalog-open aria-label="Search the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
             <button
-    class="zs-bag"
+    class="em-icon em-bag"
     type="button"
     data-cart-open
     data-testid="cart-open"
@@ -80,12 +86,10 @@
   >
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="kit-count" data-cart-count>0</span>
   </button>
-            <details class="zs-menu">
-              <summary class="zs-tile is-menu" aria-label="Open the menu"><svg viewBox="0 0 24 24" aria-hidden="true">
-  <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-</svg></summary>
-              <nav class="zs-menu-panel" aria-label="Menu">
-                <a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#all-products">Menu</a><a href="#contact">Contact</a>
+            <details class="em-menu">
+              <summary aria-label="Open the menu"><i></i><i></i><i></i></summary>
+              <nav aria-label="Menu">
+                <a href="#top">Home</a><a href="#about">About</a><a href="#all-products">Menu</a><a href="#reserve">Requests</a><a href="#contact">Contact</a>
               </nav>
             </details>
           </div>
@@ -93,129 +97,205 @@
       </header>
 
       <main>
-        <section class="zs-hero" aria-labelledby="zs-hero-title">
-          <div class="zs-hero-art " data-lightbox data-photos="hero.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-10.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-11.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-12.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-13.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-14.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-15.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-16.webp">
-            <img src="hero-cut.webp" alt="" fetchpriority="high" />
-          </div>
-          <div class="zs-wrap zs-hero-copy">
-            <h1 id="zs-hero-title">We tailor every meal to the client’s preferences.</h1>
-            <p>Homemade Nigerian meals delivered same day</p>
-            <a class="zs-button is-solid" href="#all-products" data-catalog-open data-testid="hero-shop">Order now</a>
-            <div class="zs-hero-foot">
-              <p class="zs-social">
-                      <a
-                            href="https://www.instagram.com/nexxa_kitchen/"
-                            target="_blank"
-                            rel="noopener"
-                            aria-label="Instagram"
-                            ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a
-                          >
-                    </p>
-              <p class="zs-count" aria-hidden="true"><span>01</span><i></i><span>05</span></p>
-            </div>
-          </div>
-        </section>
-
-        <section class="zs-about" id="about" aria-labelledby="zs-about-title">
-          <header class="zs-heading">
-            <h2 id="zs-about-title">About Local Food Vendor in Lagos.</h2>
-            <p>Homemade Nigerian meals delivered same day</p>
-          </header>
-          <div class="zs-about-row">
-            <div class="zs-about-art is-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-10.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-11.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-12.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-13.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-14.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-15.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-16.webp">
-              <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </div>
-            <div class="zs-about-copy">
-              <p>Nexxa Kitchen is a local food vendor in Ajah, Lagos. We prepare homemade Nigerian meals and soups to each client’s specifications and deliver them on the same day. Bulk orders, trays and frozen meals for travel are also available.</p>
-              <a class="zs-button is-solid" href="#menu">See our menu</a>
-            </div>
-          </div>
-        </section>
-
-        <section class="zs-services" id="services" aria-labelledby="zs-services-title">
-          <div class="zs-wrap">
-            <header class="zs-heading">
-              <h2 id="zs-services-title">What We Offer</h2>
-              <p>Tap any card to see every item and price.</p>
-            </header>
-            <ul class="zs-service-grid is-photos">
-              <li>
-                    <a class="zs-service" href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <span>Native soup</span>
-                    </a>
-                  </li><li>
-                    <a class="zs-service" href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <span>Asun pepper sauce</span>
-                    </a>
-                  </li><li>
-                    <a class="zs-service" href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <span>Native soup</span>
-                    </a>
-                  </li><li>
-                    <a class="zs-service" href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <span>Native soup with meat</span>
-                    </a>
-                  </li><li>
-                    <a class="zs-service" href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <span>Edikaikong soup</span>
-                    </a>
-                  </li><li>
-                    <a class="zs-service" href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <span>Party jollof rice</span>
-                    </a>
-                  </li><li>
-                    <a class="zs-service" href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <span>Asun</span>
-                    </a>
-                  </li><li>
-                    <a class="zs-service" href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <span>Native soup</span>
-                    </a>
-                  </li>
-            </ul>
-            <p class="zs-center"><a class="zs-button is-solid" href="#all-products" data-catalog-open>View more</a></p>
-          </div>
-        </section>
-
-        <section class="zs-food" id="menu" aria-labelledby="zs-food-title">
-          <div class="zs-wrap">
-            <header class="zs-heading">
-              <h2 id="zs-food-title">Our Menu</h2>
-              <p>Tap Order now to add a dish to your order.</p>
-            </header>
-            <div class="zs-tabs">
-              <input
-                    class="zs-tab-input"
-                    type="radio"
-                    name="zs-tab"
-                    id="zs-tab-0"
-                    checked
-                  /><input
-                    class="zs-tab-input"
-                    type="radio"
-                    name="zs-tab"
-                    id="zs-tab-1"
-                    
-                  />
-              <div class="zs-tab-row" role="presentation">
-                      <label class="zs-tab" for="zs-tab-0">Our picks</label><label class="zs-tab" for="zs-tab-1">More to try</label>
+        <section class="em-hero" aria-labelledby="em-hero-title">
+          <img
+    class="em-deco is-leaf"
+    src="/eumasom-samples/designs/ember/art/leaf.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap em-hero-row">
+            <div class="em-hero-copy">
+              <h1 id="em-hero-title">We tailor every meal to the client’s preferences.</h1>
+              <div class="em-hero-text">
+                <i aria-hidden="true"></i>
+                <div>
+                  <p>Homemade Nigerian meals delivered same day</p>
+                  <a class="em-button" href="#all-products" data-catalog-open data-testid="hero-shop">See our menu</a>
+                </div>
+              </div>
+              <dl class="em-stats">
+                <div>
+                      <dt>On our menu</dt>
+                      <dd>16</dd>
+                    </div><div>
+                      <dt>Kinds of food</dt>
+                      <dd>4</dd>
+                    </div><div>
+                      <dt>Chat with us</dt>
+                      <dd>24/7</dd>
                     </div>
-              <div class="zs-panel" data-panel="0">
-                    <article class="zs-dish ">
-    <div class="zs-dish-copy">
+              </dl>
+            </div>
+            <div class="em-hero-art " data-lightbox data-photos="hero.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-10.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-11.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-12.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-13.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-14.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-15.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-16.webp">
+              <img src="hero-cut.webp" alt="" fetchpriority="high" />
+            </div>
+            <div class="em-badge" aria-hidden="true">
+              <svg viewBox="0 0 120 120">
+                <defs>
+                  <path id="em-ring" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0" />
+                </defs>
+                <text>
+                  <textPath href="#em-ring" textLength="286" lengthAdjust="spacing">
+                    ORDER ONLINE • SEE OUR MENU • 
+                  </textPath>
+                </text>
+              </svg>
+              <p><strong>16</strong><span>Dishes to try</span></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="em-band" aria-label="Inside Local Food Vendor in Lagos.">
+          <div class="em-wrap">
+            <figure class="em-band-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-10.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-11.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-12.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-13.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-14.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-15.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-16.webp">
+              <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+              <span class="em-band-open" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </figure>
+          </div>
+        </section>
+
+        <section class="em-section em-about" id="about" aria-labelledby="em-about-title">
+          <img
+    class="em-deco is-pizza"
+    src="/eumasom-samples/designs/ember/art/pizza.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap em-about-row">
+            <div class="em-collage">
+              <figure data-lightbox data-photos="hero.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-10.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-11.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-12.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-13.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-14.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-15.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-16.webp">
+                <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+              </figure>
+              <p class="em-collage-stat">
+                <strong>04</strong><span>Kinds of food</span>
+              </p>
+              <figure data-lightbox data-photos="hero.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-10.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-11.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-12.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-13.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-14.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-15.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-16.webp">
+                <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+              </figure>
+              <figure data-lightbox data-photos="hero.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-10.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-11.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-12.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-13.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-14.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-15.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-16.webp">
+                <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+              </figure>
+            </div>
+            <div class="em-about-copy">
+              <p class="em-eyebrow"><span>About us</span></p>
+              <h2 id="em-about-title">About Local Food Vendor in Lagos.</h2>
+              <p>Nexxa Kitchen is a local food vendor in Ajah, Lagos. We prepare homemade Nigerian meals and soups to each client’s specifications and deliver them on the same day. Bulk orders, trays and frozen meals for travel are also available.</p>
+              <ul class="em-points">
+                <li>
+                      <span class="em-point-icon"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <path
+    d="M6 36h36M9 33a15 15 0 0 1 30 0Z"
+    stroke="currentColor"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <circle cx="24" cy="15" r="2.4" stroke="currentColor" stroke-width="2.2" />
+  <path
+    d="M17 9c0-2 2-2 2-4M24 8c0-2 2-2 2-4M31 9c0-2 2-2 2-4"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg></span>
+                      <div>
+                        <h3>Meals</h3>
+                        <p>Shop the collection</p>
+                      </div>
+                    </li><li>
+                      <span class="em-point-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span>
+                      <div>
+                        <h3>Soups</h3>
+                        <p>Shop the collection</p>
+                      </div>
+                    </li>
+              </ul>
+              <a class="em-button" href="#menu">See the menu</a>
+            </div>
+          </div>
+        </section>
+
+        <div class="em-marquee" aria-hidden="true">
+          <p>
+            <span>Meals</span><i>✽</i><span>Soups</span><i>✽</i><span>Bowls</span><i>✽</i><span>Seafood</span><i>✽</i><span>Meals</span><i>✽</i><span>Soups</span><i>✽</i><span>Bowls</span><i>✽</i><span>Seafood</span><i>✽</i>
+          </p>
+        </div>
+
+        <section class="em-section em-booking" aria-labelledby="em-booking-title">
+          <img
+    class="em-deco is-rings"
+    src="/eumasom-samples/designs/ember/art/rings.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap em-booking-row">
+            <div class="em-booking-copy">
+              <p class="em-eyebrow"><span>Easy ordering</span></p>
+              <h2 id="em-booking-title">Ordering from us is easy. Pick, pay and we get to work</h2>
+              <p>See every dish and price on our menu, add what you like to your bag and check out safely online.</p>
+              <ul class="em-checks">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Every dish and price in one place</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Questions answered any time in our chat</li>
+              </ul>
+              <p class="em-request">
+                <span>Message us on WhatsApp</span>
+                <a href="https://wa.me/2349023170337">+2349023170337</a>
+              </p>
+              <a class="em-button" href="#reserve">Send a request</a>
+            </div>
+            <div class="em-booking-photos">
+              <figure data-lightbox data-photos="hero.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-10.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-11.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-12.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-13.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-14.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-15.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-16.webp">
+                    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  </figure><figure data-lightbox data-photos="hero.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-10.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-11.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-12.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-13.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-14.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-15.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-16.webp">
+                    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  </figure><figure data-lightbox data-photos="hero.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-10.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-11.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-12.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-13.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-14.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-15.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-16.webp">
+                    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="em-section em-food" id="menu" aria-labelledby="em-food-title">
+          <img
+    class="em-deco is-chilli"
+    src="/eumasom-samples/designs/ember/art/chilli.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap">
+            <header class="em-heading">
+              <p class="em-eyebrow"><span>Our menu</span></p>
+              <h2 id="em-food-title">Made Fresh, Ready When You Are</h2>
+            </header>
+            <div class="em-tabs">
+              <input
+                    class="em-tab-input"
+                    type="radio"
+                    name="em-tab"
+                    id="em-tab-0"
+                    checked
+                  />
+              
+              <div class="em-panel" data-panel="0">
+                    <article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="0"
+    aria-label="See Native soup in full"
+  >
+    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
       <h3>Native soup</h3>
+      
       <p>Shop the collection</p>
-      <p class="zs-price">₦6,500*</p>
+      <p class="em-price">₦6,500*</p>
       <button
-    class="zs-button is-solid zs-dish-add"
+    class="em-button is-small"
     type="button"
     data-add="0"
     data-testid="add-0"
@@ -224,21 +304,22 @@
     <span>Order now</span>
   </button>
     </div>
+  </article><article class="em-dish">
     <button
-    class="kit-view zs-dish-photo"
+    class="kit-view em-dish-photo"
     type="button"
-    data-view="0"
-    aria-label="See Native soup in full"
+    data-view="1"
+    aria-label="See Asun pepper sauce in full"
   >
-    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
-  </article><article class="zs-dish is-flipped">
-    <div class="zs-dish-copy">
+    <div class="em-dish-copy">
       <h3>Asun pepper sauce</h3>
+      
       <p>Shop the collection</p>
-      <p class="zs-price">₦4,500*</p>
+      <p class="em-price">₦4,500*</p>
       <button
-    class="zs-button is-outline zs-dish-add"
+    class="em-button is-small"
     type="button"
     data-add="1"
     data-testid="add-1"
@@ -247,21 +328,22 @@
     <span>Order now</span>
   </button>
     </div>
+  </article><article class="em-dish">
     <button
-    class="kit-view zs-dish-photo"
+    class="kit-view em-dish-photo"
     type="button"
-    data-view="1"
-    aria-label="See Asun pepper sauce in full"
+    data-view="2"
+    aria-label="See Native soup in full"
   >
-    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
-  </article><article class="zs-dish ">
-    <div class="zs-dish-copy">
+    <div class="em-dish-copy">
       <h3>Native soup</h3>
+      
       <p>Shop the collection</p>
-      <p class="zs-price">₦12,000*</p>
+      <p class="em-price">₦12,000*</p>
       <button
-    class="zs-button is-outline zs-dish-add"
+    class="em-button is-small"
     type="button"
     data-add="2"
     
@@ -270,23 +352,22 @@
     <span>Order now</span>
   </button>
     </div>
+  </article><article class="em-dish">
     <button
-    class="kit-view zs-dish-photo"
+    class="kit-view em-dish-photo"
     type="button"
-    data-view="2"
-    aria-label="See Native soup in full"
+    data-view="3"
+    aria-label="See Native soup with meat in full"
   >
-    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
-  </article>
-                  </div><div class="zs-panel" data-panel="1">
-                    <article class="zs-dish ">
-    <div class="zs-dish-copy">
+    <div class="em-dish-copy">
       <h3>Native soup with meat</h3>
+      
       <p>Shop the collection</p>
-      <p class="zs-price">₦3,500*</p>
+      <p class="em-price">₦3,500*</p>
       <button
-    class="zs-button is-solid zs-dish-add"
+    class="em-button is-small"
     type="button"
     data-add="3"
     
@@ -295,21 +376,22 @@
     <span>Order now</span>
   </button>
     </div>
+  </article><article class="em-dish">
     <button
-    class="kit-view zs-dish-photo"
+    class="kit-view em-dish-photo"
     type="button"
-    data-view="3"
-    aria-label="See Native soup with meat in full"
+    data-view="4"
+    aria-label="See Edikaikong soup in full"
   >
-    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
-  </article><article class="zs-dish is-flipped">
-    <div class="zs-dish-copy">
+    <div class="em-dish-copy">
       <h3>Edikaikong soup</h3>
+      
       <p>Shop the collection</p>
-      <p class="zs-price">₦25,000*</p>
+      <p class="em-price">₦25,000*</p>
       <button
-    class="zs-button is-outline zs-dish-add"
+    class="em-button is-small"
     type="button"
     data-add="4"
     
@@ -318,21 +400,22 @@
     <span>Order now</span>
   </button>
     </div>
+  </article><article class="em-dish">
     <button
-    class="kit-view zs-dish-photo"
+    class="kit-view em-dish-photo"
     type="button"
-    data-view="4"
-    aria-label="See Edikaikong soup in full"
+    data-view="5"
+    aria-label="See Party jollof rice in full"
   >
-    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
-  </article><article class="zs-dish ">
-    <div class="zs-dish-copy">
+    <div class="em-dish-copy">
       <h3>Party jollof rice</h3>
+      
       <p>Shop the collection</p>
-      <p class="zs-price">₦5,000*</p>
+      <p class="em-price">₦5,000*</p>
       <button
-    class="zs-button is-outline zs-dish-add"
+    class="em-button is-small"
     type="button"
     data-add="5"
     
@@ -341,42 +424,136 @@
     <span>Order now</span>
   </button>
     </div>
-    <button
-    class="kit-view zs-dish-photo"
-    type="button"
-    data-view="5"
-    aria-label="See Party jollof rice in full"
-  >
-    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-  </button>
   </article>
                   </div>
+            </div>
+            <p class="em-center"><a class="em-button" href="#all-products" data-catalog-open>View more</a></p>
+          </div>
+        </section>
+
+        <section class="em-reserve" id="reserve" aria-labelledby="em-reserve-title">
+          <img class="em-reserve-bg" src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp" alt="" loading="lazy" />
+          <div class="em-wrap em-reserve-row">
+            <div class="em-reserve-copy">
+              <p class="em-eyebrow"><span>Requests</span></p>
+              <h2 id="em-reserve-title">Planning Something? Tell Us When</h2>
+              <p>Orders for events, parties and the office. Send your details and we will get back to you.</p>
+            </div>
+            <form class="em-form" data-preview-form>
+              <h3>Send a request</h3>
+              <label>
+                <span class="em-hidden">Full name</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/></svg>
+                <input type="text" placeholder="Full name" autocomplete="name" required />
+              </label>
+              <label>
+                <span class="em-hidden">Date</span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8" />
+  <path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+</svg>
+                <input type="date" required />
+              </label>
+              <label>
+                <span class="em-hidden">Phone number</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+                <input type="tel" placeholder="Phone number" autocomplete="tel" required />
+              </label>
+              <label>
+                <span class="em-hidden">Email address</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg>
+                <input type="email" placeholder="Email address" autocomplete="email" />
+              </label>
+              <button class="em-button is-wide" type="submit">Send request</button>
+              <p class="kit-sent" data-sent role="status">Thank you. We will get back to you shortly.</p>
+            </form>
+          </div>
+        </section>
+
+        <section class="em-section em-voices" aria-labelledby="em-voices-title">
+          <div class="em-wrap" data-carousel-root>
+            <header class="em-heading">
+              <p class="em-eyebrow"><span>Our story</span></p>
+              <h2 id="em-voices-title">From the Kitchen at Local Food Vendor in Lagos.</h2>
+            </header>
+            <div class="em-quote-row">
+              
+              <div class="em-quotes" data-carousel tabindex="0">
+                <blockquote class="em-quote is-plain">
+                      
+                      <div>
+                        <span class="em-quote-mark"><svg viewBox="0 0 48 40" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M4 40V22C4 10 10 3 20 0l2 5c-6 3-9 8-9 14h9v21Zm24 0V22c0-12 6-19 16-22l2 5c-6 3-9 8-9 14h9v21Z"
+  />
+</svg></span>
+                        <footer>
+                          <strong>Local Food Vendor in Lagos.</strong>
+                          <span>Our promise</span>
+                        </footer>
+                        <p>Nexxa Kitchen is a local food vendor in Ajah, Lagos. We prepare homemade Nigerian meals and soups to each client’s specifications and deliver them on the same day. Bulk orders, trays and frozen meals for travel are also available.</p>
+                        
+                      </div>
+                    </blockquote>
+              </div>
+              
             </div>
           </div>
         </section>
 
-        <section class="zs-band" aria-labelledby="zs-band-title">
-          <div class="zs-wrap zs-band-row">
-            <div class="zs-phone" aria-hidden="true">
-              <div class="zs-phone-screen">
-                <p class="zs-phone-top"><span></span>Local Food Vendor in Lagos.<span></span></p>
-                <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                <p class="zs-phone-bar"><i></i><b>Order</b></p>
-                <img
-                  src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp"
-                  alt=""
-                  loading="lazy"
-                />
-              </div>
-            </div>
-            <div class="zs-band-copy">
-              <h2 id="zs-band-title">Order From Local Food Vendor in Lagos. in <strong>Seconds</strong></h2>
-              <p>See every item and price, pay safely online, and we get your order at once.</p>
-              <div class="zs-band-actions">
-                <a class="zs-pill" href="#all-products" data-catalog-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span>Order online</span></a>
-                <a class="zs-pill" href="#ask"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg><span>Chat with us</span></a>
-              </div>
-            </div>
+        <section class="em-section em-stories" aria-labelledby="em-stories-title">
+          <img
+    class="em-deco is-sushi"
+    src="/eumasom-samples/designs/ember/art/sushi.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap">
+            <header class="em-heading">
+              <p class="em-eyebrow"><span>Try these</span></p>
+              <h2 id="em-stories-title">Favourites from Our Kitchen</h2>
+            </header>
+            <ul class="em-cards">
+              <li class="em-card">
+                    <figure data-lightbox data-photos="hero.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-10.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-11.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-12.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-13.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-14.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-15.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-16.webp">
+                      <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <figcaption>₦6,500*</figcaption>
+                    </figure>
+                    <div class="em-card-body">
+                      <h3>Asun</h3>
+                      <p>Shop the collection</p>
+                      <a href="#all-products" aria-label="Asun"
+                        ><span>Find out more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
+                      >
+                    </div>
+                  </li><li class="em-card">
+                    <figure data-lightbox data-photos="hero.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-10.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-11.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-12.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-13.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-14.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-15.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-16.webp">
+                      <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <figcaption>₦4,500*</figcaption>
+                    </figure>
+                    <div class="em-card-body">
+                      <h3>Native soup</h3>
+                      <p>Shop the collection</p>
+                      <a href="#all-products" aria-label="Native soup"
+                        ><span>Find out more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
+                      >
+                    </div>
+                  </li><li class="em-card">
+                    <figure data-lightbox data-photos="hero.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-3.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-4.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-5.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-6.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-7.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-8.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-10.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-11.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-12.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-13.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-14.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-15.webp /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-16.webp">
+                      <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                      <figcaption>₦12,000*</figcaption>
+                    </figure>
+                    <div class="em-card-body">
+                      <h3>Seafood okra soup</h3>
+                      <p>Shop the collection</p>
+                      <a href="#all-products" aria-label="Seafood okra soup"
+                        ><span>Find out more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
+                      >
+                    </div>
+                  </li>
+            </ul>
           </div>
         </section>
 
@@ -436,56 +613,103 @@
   </section>
       </main>
 
-      <footer class="zs-foot" id="contact">
-        <div class="zs-wrap zs-foot-grid">
-          <div class="zs-foot-brand">
-            <span class="zs-foot-logo"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
-  <circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="3" />
-  <circle cx="24" cy="24" r="4.5" stroke="currentColor" stroke-width="2.4" />
+      <footer class="em-foot" id="contact">
+        <img
+    class="em-deco is-side-l"
+    src="/eumasom-samples/designs/ember/art/side-l.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  /> <img
+    class="em-deco is-side-r"
+    src="/eumasom-samples/designs/ember/art/side-r.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+        <div class="em-wrap em-foot-grid">
+          <div class="em-foot-brand">
+            <a class="em-brand" href="#top">
+              <span class="em-mark"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
   <path
-    d="M8 10v9a3 3 0 0 0 3 3v16M8 10v7M11 10v7M14 10v9a3 3 0 0 1-3 3M38 10c-3 2-4 6-4 10 0 3 2 4 4 4v14"
+    d="M6 36h36M9 33a15 15 0 0 1 30 0Z"
     stroke="currentColor"
-    stroke-width="2.6"
-    stroke-linecap="round"
+    stroke-width="2.4"
     stroke-linejoin="round"
   />
+  <circle cx="24" cy="15" r="2.4" stroke="currentColor" stroke-width="2.2" />
+  <path
+    d="M17 9c0-2 2-2 2-4M24 8c0-2 2-2 2-4M31 9c0-2 2-2 2-4"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
 </svg></span>
-            
-            <p class="zs-foot-line">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>+2349023170337<br /></span>
-                  </p>
-            <p class="zs-foot-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg><a href="#ask">Chat with us</a></p>
+              <span class="em-brand-name">Local Food Vendor in Lagos.</span>
+            </a>
+            <p>Homemade Nigerian meals delivered same day</p>
           </div>
-          <nav aria-label="Useful links">
-            <h3>Useful links</h3>
-            <a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#all-products">Menu</a><a href="#contact">Contact</a>
+          <nav aria-label="Quick links">
+            <h3>Quick links</h3>
+            <a href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Home</a><a href="#about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>About</a><a href="#all-products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Menu</a><a href="#reserve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Requests</a><a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Contact</a>
           </nav>
           <div>
             <h3>Our services</h3>
-            <p>Meals</p><p>Soups</p><p>Bowls</p><p>Seafood</p>
+            <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Meals</p><p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Soups</p><p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Bowls</p><p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Seafood</p>
           </div>
-          <form class="zs-news" data-preview-form>
-            <h3>Subscribe for our newsletter</h3>
-            <label>
-              <span class="zs-hidden">Your email</span>
-              <input type="email" placeholder="Your email here" autocomplete="email" required />
-            </label>
-            <button class="zs-button is-solid is-square" type="submit">Subscribe</button>
-            <p class="kit-sent" data-sent role="status">Thank you. You are on the list.</p>
-          </form>
+          <div class="em-foot-picks">
+            <h3>Popular now</h3>
+            <div class="em-foot-pick">
+                  <button
+    class="kit-view em-foot-pick-photo"
+    type="button"
+    data-view="0"
+    aria-label="See Native soup in full"
+  >
+    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                  <p><span>₦6,500*</span><strong>Native soup</strong></p>
+                </div><div class="em-foot-pick">
+                  <button
+    class="kit-view em-foot-pick-photo"
+    type="button"
+    data-view="1"
+    aria-label="See Asun pepper sauce in full"
+  >
+    <img src="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp" srcset="/eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2-sm.webp 1100w, /eumasom-samples/d/nexxa-kitchen-lagos-gf3mr/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                  <p><span>₦4,500*</span><strong>Asun pepper sauce</strong></p>
+                </div>
+          </div>
         </div>
-        <div class="zs-wrap zs-foot-base">
-          <p class="zs-social">
-                  <a
-                        href="https://www.instagram.com/nexxa_kitchen/"
-                        target="_blank"
-                        rel="noopener"
-                        aria-label="Instagram"
-                        ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a
-                      >
-                </p>
-          <p>© 2026 Local Food Vendor in Lagos.. Sample by Eumasom.</p>
+        <div class="em-wrap em-foot-info">
+          <div>
+            <span class="em-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+            <div>
+              <h3>Location</h3>
+              <p><a href="#ask">Ask us where to find us</a></p>
+            </div>
+          </div>
+          <div>
+            <span class="em-info-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8" />
+  <path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+</svg></span>
+            <div>
+              <h3>Opening hours</h3>
+              <p>Order online any time</p>
+            </div>
+          </div>
+          <div>
+            <span class="em-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+            <div>
+              <h3>Contact us</h3>
+              <p>+2349023170337</p>
+              <p><a href="#ask">Chat with us</a></p>
+            </div>
+          </div>
         </div>
+        <p class="em-foot-base">© 2026 Local Food Vendor in Lagos.. Sample by Eumasom.</p>
       </footer>
     </div>
     <dialog class="shop-viewer" data-viewer aria-label="Product photo">

@@ -1,9 +1,9 @@
 <!doctype html>
     <html
       lang="en-NG"
-      data-template="feast"
+      data-template="noir"
       
-      
+      data-kit
       
       class="no-js"
     >
@@ -27,11 +27,11 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&amp;family=DM+Serif+Display:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;display=swap"
+          href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&amp;family=Playfair+Display:wght@500;600&amp;display=swap"
         />
         <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
         <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/feast.css?v=502929748a" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/noir.css?v=d061623c60" />
         
         
         <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
@@ -39,695 +39,535 @@
       </head>
       <body>
         <div class="sample-bar"><strong>Sample preview</strong> made for Basket 247 by
-        Eumasom. Prices marked with * are examples.</div>
-    <div class="fs-page">
-      <header class="fs-head">
-        <div class="fs-wrap fs-head-inner">
-          <a
-            class="fs-logo "
-            href="#top"
-            aria-label="Basket 247, back to the top"
-          >
-            <span class="fs-logo-name">Basket 247</span>
-            
-          </a>
-          <nav class="fs-nav" aria-label="Main">
-            <a href="#top">Home</a><a href="#all-products">Menu</a><a href="#categories">Categories</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
-          </nav>
-          <div class="fs-tools">
-            <a class="fs-tool" href="#all-products" data-catalog-open aria-label="Search the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
-            <a class="fs-tool" href="#reviews" aria-label="Your account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/></svg></a>
-            <button
-              class="fs-tool"
-              type="button"
-              data-cart-open data-testid="cart-open"
-              aria-label="Bag"
-            >
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="fs-count" data-cart-count
-                >0</span
-              >
-            </button>
-            <a class="fs-button fs-order" href="#all-products" data-catalog-open>Order Now</a>
-          </div>
-        </div>
-      </header>
-
-      <main id="top">
-        <section class="fs-hero">
-          <div class="fs-wrap fs-hero-inner">
-            <div class="fs-hero-copy">
-              <p class="fs-pill"><span aria-hidden="true"></span>Delivering happiness in Lagos</p>
-              <h1>Cravings,<em>delivered fast.</em></h1>
-              <p class="fs-hero-lead">Trusted bulk food service for Lagos</p>
-              <p class="fs-hero-actions">
-                <a class="fs-button" href="#all-products" data-catalog-open data-testid="hero-shop">Order Now</a>
-                <a class="fs-outline fs-outline-big" href="#categories">View Menu</a>
-              </p>
-              
+      Eumasom. Prices marked with * are examples.</div>
+    <div class="nr-page" id="top">
+      <div class="nr-top">
+        <header class="nr-header">
+          <div class="nr-wrap nr-header-row">
+            <a class="nr-brand" href="#top">Basket 247</a>
+            <nav class="nr-nav" aria-label="Main">
+              <a href="#top" class="is-current"
+                    >Home</a
+                  ><a href="#all-products" class=""
+                    >Menu</a
+                  ><a href="#about" class=""
+                    >About us</a
+                  ><a href="#reserve" class=""
+                    >Requests</a
+                  ><a href="#contact" class=""
+                    >Contact</a
+                  >
+            </nav>
+            <div class="nr-header-end">
+              <button
+    class="nr-bag"
+    type="button"
+    data-cart-open
+    data-testid="cart-open"
+    aria-label="Bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="kit-count" data-cart-count>0</span>
+  </button> <a class="nr-pill is-head" href="#all-products" data-catalog-open
+    ><span>Order now</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i></a
+  >
+              <details class="nr-menu">
+                <summary aria-label="Open the menu"><i></i><i></i><i></i></summary>
+                <nav aria-label="Menu">
+                  <a href="#top">Home</a><a href="#all-products">Menu</a><a href="#about">About us</a><a href="#reserve">Requests</a><a href="#contact">Contact</a>
+                </nav>
+              </details>
             </div>
-            <div
-              class="fs-hero-art is-dish"
-            >
+          </div>
+        </header>
+
+        <section class="nr-hero" aria-labelledby="nr-hero-title">
+          <div class="nr-wrap nr-hero-row">
+            <div class="nr-hero-copy">
+              <h1 id="nr-hero-title">
+                <span>Our fast, reliable,</span> <span>stress‑free delivery</span>
+                <em>sets us apart.</em>
+              </h1>
+              <svg class="nr-doodle" viewBox="0 0 200 60" fill="none" aria-hidden="true">
+  <path
+    d="M2 22C30 4 70 0 96 8c18 6 22 22 8 26-14 4-26-8-18-20 12-16 52-18 82 0 10 6 18 14 24 24"
+    stroke="currentColor"
+    stroke-width="1.6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M184 30l8 10-12 2"
+    stroke="currentColor"
+    stroke-width="1.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
+              <p>Trusted bulk food service for Lagos</p>
+              <p class="nr-actions">
+                <a class="nr-pill " href="#all-products" data-catalog-open
+    ><span>See our menu</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i></a
+  >
+                <a class="nr-text-link" href="#all-products" data-catalog-open data-testid="hero-shop">See the menu</a>
+              </p>
+            </div>
+            <div class="nr-plate " data-lightbox data-photos="hero.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-13.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-14.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-15.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-16.webp">
               <img src="hero-cut.webp" alt="" fetchpriority="high" />
             </div>
-          </div>
-        </section>
-
-        <section class="fs-categories" id="categories">
-          <div class="fs-wrap">
-            <div class="fs-title">
-              <h2>Featured Categories</h2>
-              <p>Browse our most-loved food categories</p>
-            </div>
-            <ul class="fs-chips" data-lightbox data-photos="hero.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-13.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-14.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-15.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-16.webp">
+            <ul class="nr-highlights">
               <li>
-                    <a href="#arrivals">
-                      <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-1-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Bulk Meals</strong>
-                      <small>From ₦133,000</small>
-                    </a>
+                    <span class="nr-hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span>
+                    <div>
+                      <h3>Order online</h3>
+                      <p>Every dish and price in one place</p>
+                    </div>
                   </li><li>
-                    <a href="#arrivals">
-                      <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-2-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Event Catering</strong>
-                      <small>From ₦4,500*</small>
-                    </a>
+                    <span class="nr-hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg></span>
+                    <div>
+                      <h3>Pay safely</h3>
+                      <p>Check out online in a few taps</p>
+                    </div>
                   </li><li>
-                    <a href="#arrivals">
-                      <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-3-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Christmas Packages</strong>
-                      <small>From ₦12,000*</small>
-                    </a>
-                  </li><li>
-                    <a href="#arrivals">
-                      <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-4-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Moi Moi</strong>
-                      <small>From ₦3,500*</small>
-                    </a>
+                    <span class="nr-hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg></span>
+                    <div>
+                      <h3>Chat with us</h3>
+                      <p>Questions answered any time</p>
+                    </div>
                   </li>
             </ul>
           </div>
         </section>
+      </div>
 
-        <section class="fs-row " id="arrivals">
-    <div class="fs-wrap">
-      <div class="fs-row-head">
-        <div>
-          <h2>Our Menu</h2>
-          <p>Freshly made, ready to order</p>
-        </div>
-        <a class="fs-outline" href="#all-products" data-catalog-open>See All</a>
-      </div>
-      <div class="fs-cards">
-        <article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="0"
-              aria-label="See Caterer buffet trays in full"
-            >
-              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-1-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Caterer buffet trays">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Caterer buffet trays</h3>
-    <p class="fs-card-text">Made fresh to order</p>
+      <main>
+        <section class="nr-section" id="dishes" aria-labelledby="nr-dishes-title">
+          <div class="nr-wrap" data-carousel-root>
+            <header class="nr-head-row">
+    <h2 id="nr-dishes-title">Our Favourite Dishes</h2>
+    <p>Tap a dish to see it up close, or order it straight away.</p>
+  </header>
+            <ul class="nr-dishes" data-carousel tabindex="0">
+              <li class="nr-dish">
+                    <button
+    class="kit-view nr-dish-photo"
+    type="button"
+    data-view="0"
+    aria-label="See Caterer buffet trays in full"
+  >
+    <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-1-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                    <div class="nr-dish-card">
+                      <h3>Caterer buffet trays</h3>
+                      <div class="nr-dish-price">
+                        <p>₦133,000</p>
+                        <label class="nr-fav">
+                          <input type="checkbox" id="nr-fav-0" />
+                          <span class="nr-hidden">Keep Caterer buffet trays as a favourite</span>
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+                        </label>
+                      </div>
+                      <div class="nr-dish-foot">
+                        <button
+    class="nr-pill is-small"
+    type="button"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add Caterer buffet trays to bag"
+  >
+    <i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i><span>Order now</span>
+  </button>
+                        <a class="nr-more" href="#all-products" data-catalog-open>See all</a>
+                      </div>
+                    </div>
+                  </li><li class="nr-dish">
+                    <button
+    class="kit-view nr-dish-photo"
+    type="button"
+    data-view="1"
+    aria-label="See Party Jollof rice and fried rice in full"
+  >
+    <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-2-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                    <div class="nr-dish-card">
+                      <h3>Party Jollof rice and fried rice</h3>
+                      <div class="nr-dish-price">
+                        <p>₦4,500*</p>
+                        <label class="nr-fav">
+                          <input type="checkbox" id="nr-fav-1" />
+                          <span class="nr-hidden">Keep Party Jollof rice and fried rice as a favourite</span>
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+                        </label>
+                      </div>
+                      <div class="nr-dish-foot">
+                        <button
+    class="nr-pill is-small"
+    type="button"
+    data-add="1"
+    data-testid="add-1"
+    aria-label="Add Party Jollof rice and fried rice to bag"
+  >
+    <i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i><span>Order now</span>
+  </button>
+                        <a class="nr-more" href="#all-products" data-catalog-open>See all</a>
+                      </div>
+                    </div>
+                  </li><li class="nr-dish">
+                    <button
+    class="kit-view nr-dish-photo"
+    type="button"
+    data-view="2"
+    aria-label="See Fried rice with chicken and plantain in full"
+  >
+    <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-3-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                    <div class="nr-dish-card">
+                      <h3>Fried rice with chicken and plantain</h3>
+                      <div class="nr-dish-price">
+                        <p>₦12,000*</p>
+                        <label class="nr-fav">
+                          <input type="checkbox" id="nr-fav-2" />
+                          <span class="nr-hidden">Keep Fried rice with chicken and plantain as a favourite</span>
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+                        </label>
+                      </div>
+                      <div class="nr-dish-foot">
+                        <button
+    class="nr-pill is-small"
+    type="button"
+    data-add="2"
     
-    <p class="fs-card-foot">
-      <strong>₦133,000</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="0"
-        data-testid="add-0"
-        aria-label="Add Caterer buffet trays to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="1"
-              aria-label="See Party Jollof rice and fried rice in full"
-            >
-              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-2-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Party Jollof rice and fried rice">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Party Jollof rice and fried rice</h3>
-    <p class="fs-card-text">Made fresh to order</p>
+    aria-label="Add Fried rice with chicken and plantain to bag"
+  >
+    <i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i><span>Order now</span>
+  </button>
+                        <a class="nr-more" href="#all-products" data-catalog-open>See all</a>
+                      </div>
+                    </div>
+                  </li><li class="nr-dish">
+                    <button
+    class="kit-view nr-dish-photo"
+    type="button"
+    data-view="3"
+    aria-label="See Jollof rice and chicken pack in full"
+  >
+    <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-4-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                    <div class="nr-dish-card">
+                      <h3>Jollof rice and chicken pack</h3>
+                      <div class="nr-dish-price">
+                        <p>₦3,500*</p>
+                        <label class="nr-fav">
+                          <input type="checkbox" id="nr-fav-3" />
+                          <span class="nr-hidden">Keep Jollof rice and chicken pack as a favourite</span>
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+                        </label>
+                      </div>
+                      <div class="nr-dish-foot">
+                        <button
+    class="nr-pill is-small"
+    type="button"
+    data-add="3"
     
-    <p class="fs-card-foot">
-      <strong>₦4,500*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="1"
-        data-testid="add-1"
-        aria-label="Add Party Jollof rice and fried rice to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="2"
-              aria-label="See Fried rice with chicken and plantain in full"
-            >
-              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-3-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Fried rice with chicken and plantain">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Fried rice with chicken and plantain</h3>
-    <p class="fs-card-text">Made fresh to order</p>
+    aria-label="Add Jollof rice and chicken pack to bag"
+  >
+    <i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i><span>Order now</span>
+  </button>
+                        <a class="nr-more" href="#all-products" data-catalog-open>See all</a>
+                      </div>
+                    </div>
+                  </li><li class="nr-dish">
+                    <button
+    class="kit-view nr-dish-photo"
+    type="button"
+    data-view="4"
+    aria-label="See Party Jollof rice and fried rice in full"
+  >
+    <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-5-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                    <div class="nr-dish-card">
+                      <h3>Party Jollof rice and fried rice</h3>
+                      <div class="nr-dish-price">
+                        <p>₦25,000*</p>
+                        <label class="nr-fav">
+                          <input type="checkbox" id="nr-fav-4" />
+                          <span class="nr-hidden">Keep Party Jollof rice and fried rice as a favourite</span>
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+                        </label>
+                      </div>
+                      <div class="nr-dish-foot">
+                        <button
+    class="nr-pill is-small"
+    type="button"
+    data-add="4"
     
-    <p class="fs-card-foot">
-      <strong>₦12,000*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="2"
-        
-        aria-label="Add Fried rice with chicken and plantain to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="3"
-              aria-label="See Jollof rice and chicken pack in full"
-            >
-              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-4-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Jollof rice and chicken pack">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Jollof rice and chicken pack</h3>
-    <p class="fs-card-text">Made fresh to order</p>
+    aria-label="Add Party Jollof rice and fried rice to bag"
+  >
+    <i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i><span>Order now</span>
+  </button>
+                        <a class="nr-more" href="#all-products" data-catalog-open>See all</a>
+                      </div>
+                    </div>
+                  </li><li class="nr-dish">
+                    <button
+    class="kit-view nr-dish-photo"
+    type="button"
+    data-view="5"
+    aria-label="See Fried rice pack in full"
+  >
+    <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-6-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                    <div class="nr-dish-card">
+                      <h3>Fried rice pack</h3>
+                      <div class="nr-dish-price">
+                        <p>₦5,000*</p>
+                        <label class="nr-fav">
+                          <input type="checkbox" id="nr-fav-5" />
+                          <span class="nr-hidden">Keep Fried rice pack as a favourite</span>
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+                        </label>
+                      </div>
+                      <div class="nr-dish-foot">
+                        <button
+    class="nr-pill is-small"
+    type="button"
+    data-add="5"
     
-    <p class="fs-card-foot">
-      <strong>₦3,500*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="3"
-        
-        aria-label="Add Jollof rice and chicken pack to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article>
-      </div>
-    </div>
-  </section> <section class="fs-row is-tinted" id="bestsellers">
-    <div class="fs-wrap">
-      <div class="fs-row-head">
-        <div>
-          <h2>Best Sellers</h2>
-          <p>Our customers’ favourites</p>
-        </div>
-        <a class="fs-outline" href="#all-products" data-catalog-open>See All</a>
-      </div>
-      <div class="fs-cards">
-        <article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="4"
-              aria-label="See Party Jollof rice and fried rice in full"
-            >
-              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-5-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Party Jollof rice and fried rice">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Party Jollof rice and fried rice</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦25,000*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="4"
-        
-        aria-label="Add Party Jollof rice and fried rice to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="5"
-              aria-label="See Fried rice pack in full"
-            >
-              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-6-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Fried rice pack">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Fried rice pack</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦5,000*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="5"
-        
-        aria-label="Add Fried rice pack to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="6"
-              aria-label="See Party food spread in full"
-            >
-              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-7-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Party food spread">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Party food spread</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦6,500*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="6"
-        
-        aria-label="Add Party food spread to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="7"
-              aria-label="See Party Jollof rice tray in full"
-            >
-              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-8-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Party Jollof rice tray">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Party Jollof rice tray</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦4,500*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="7"
-        
-        aria-label="Add Party Jollof rice tray to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article>
-      </div>
-    </div>
-  </section>
-
-        <section class="fs-offer" aria-labelledby="offer-title">
-          <img class="fs-leaf is-left" src="/eumasom-samples/designs/feast/art/leaf-left.webp" alt="" loading="lazy" />
-          <img class="fs-leaf is-right" src="/eumasom-samples/designs/feast/art/leaf-right.webp" alt="" loading="lazy" />
-          <div class="fs-wrap fs-offer-inner">
-            <div class="fs-offer-copy">
-              <h2 id="offer-title">Today&#39;s Favourite</h2>
-              <p>Try our Caterer buffet trays, made fresh when you order.</p>
-              <a class="fs-button" href="#all-products" data-catalog-open>Order Now</a>
-            </div>
-            <div class="fs-offer-art">
-              <span class="fs-doodle" aria-hidden="true"
-                ><span>Fresh</span
-                ><span>Daily</span></span
-              >
-              <img src="offer-cut.webp" alt="" loading="lazy" />
-            </div>
-          </div>
-        </section>
-
-        <section class="fs-row " id="trending">
-    <div class="fs-wrap">
-      <div class="fs-row-head">
-        <div>
-          <h2>More to Love</h2>
-          <p>Something for every craving</p>
-        </div>
-        <a class="fs-outline" href="#all-products" data-catalog-open>See All</a>
-      </div>
-      <div class="fs-cards">
-        <article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="8"
-              aria-label="See Food preparation tray in full"
-            >
-              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-9-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Food preparation tray">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Food preparation tray</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦12,000*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="8"
-        
-        aria-label="Add Food preparation tray to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="9"
-              aria-label="See Party Jollof rice in full"
-            >
-              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-10-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Party Jollof rice">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Party Jollof rice</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦3,500*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="9"
-        
-        aria-label="Add Party Jollof rice to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="10"
-              aria-label="See Event catering package in full"
-            >
-              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-11-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Event catering package">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Event catering package</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦25,000*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="10"
-        
-        aria-label="Add Event catering package to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article><article class="fs-card">
-    <div class="fs-card-photo" >
-      <button
-              class="fs-card-view"
-              type="button"
-              data-view="11"
-              aria-label="See Fried rice and Jollof rice in full"
-            >
-              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-12-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-            </button>
-      
-      <button class="fs-heart" type="button" aria-pressed="false" aria-label="Save Fried rice and Jollof rice">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
-      </button>
-    </div>
-    <h3>Fried rice and Jollof rice</h3>
-    <p class="fs-card-text">Made fresh to order</p>
-    
-    <p class="fs-card-foot">
-      <strong>₦5,000*</strong>
-      <button
-        class="fs-plus"
-        type="button"
-        data-add="11"
-        
-        aria-label="Add Fried rice and Jollof rice to bag"
-      >
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-      </button>
-    </p>
-  </article>
-      </div>
-    </div>
-  </section>
-
-        <section class="fs-cravings" id="cravings">
-          <div class="fs-wrap">
-            <div class="fs-title">
-              <h2>Order by Craving</h2>
-              <p>Choose how you crave it today</p>
-            </div>
-            <ul class="fs-craving-list" data-lightbox data-photos="hero.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-13.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-14.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-15.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-16.webp">
-              <li>
-                    <a href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-7-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Party Jollof rice and fried rice</strong>
-                      <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
-                    </a>
-                  </li><li>
-                    <a href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-8-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Fried rice pack</strong>
-                      <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
-                    </a>
-                  </li><li>
-                    <a href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-9-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Party food spread</strong>
-                      <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
-                    </a>
-                  </li><li>
-                    <a href="#all-products" data-catalog-open>
-                      <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-10-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                      <strong>Party Jollof rice tray</strong>
-                      <small>Order now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></small>
-                    </a>
+    aria-label="Add Fried rice pack to bag"
+  >
+    <i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i><span>Order now</span>
+  </button>
+                        <a class="nr-more" href="#all-products" data-catalog-open>See all</a>
+                      </div>
+                    </div>
                   </li>
             </ul>
+            <div class="nr-arrows">
+    <button type="button" data-carousel-step="-1" aria-label="Previous">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M20 12H4m6-6-6 6 6 6"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+    <button type="button" data-carousel-step="1" aria-label="Next">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M4 12h16m-6-6 6 6-6 6"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+  </div>
           </div>
         </section>
 
-        <section class="fs-perks" id="about">
-          <div class="fs-wrap">
-            <div class="fs-title"><h2>Why Choose Basket 247</h2></div>
-            <ul class="fs-perk-list">
-              <li>
-                    <span class="fs-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
-                    <strong>Quick Delivery</strong>
-                    <small>Sent out across Lagos as soon as it is ready</small>
-                  </li><li>
-                    <span class="fs-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14z"/><path d="M5 19 13 11"/></svg></span>
-                    <strong>Always Fresh</strong>
-                    <small>Cooked to order</small>
-                  </li><li>
-                    <span class="fs-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10.5h18M7 15h3"/></svg></span>
-                    <strong>Secure Payments</strong>
-                    <small>Pay by card or transfer in seconds</small>
-                  </li><li>
-                    <span class="fs-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 14v-2a7.5 7.5 0 0 1 15 0v2"/><rect x="3.5" y="13.5" width="4" height="6" rx="1.5"/><rect x="16.5" y="13.5" width="4" height="6" rx="1.5"/></svg></span>
-                    <strong>Instant Replies</strong>
-                    <small>Questions answered day and night</small>
-                  </li>
-            </ul>
+        <section class="nr-section" id="about" aria-labelledby="nr-serving-title">
+          <div class="nr-wrap nr-split">
+            <div class="nr-split-copy">
+              <h2 id="nr-serving-title">About Basket 247</h2>
+              <p>We are a trusted bulk food service in Lagos, offering corporate lunches, events and family packs. Our delivery is fast, reliable and stress‑free. We take the cooking off your hands so you can enjoy your celebrations.</p>
+              <ul class="nr-features">
+                <li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span>Order online</li><li><span><svg viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      fill="currentColor"
+      d="M7 2h1.5v6a1.5 1.5 0 0 0 1 1.4V22h-2V9.4A1.5 1.5 0 0 0 6 8V2h1v5.5h0V2Zm-3 0h1v6c0 .6.4 1 1 1V2M17 2c2 1 3 4 3 7s-1 4-2.5 4.4V22h-2V2Z"
+    />
+  </svg></span>See every price</li><li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg></span>Pay safely online</li><li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg></span>Chat with us</li><li><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <rect x="4" y="5" width="16" height="15" rx="2" stroke="currentColor" stroke-width="2" />
+    <path d="M4 10h16M9 3v4M15 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+  </svg></span>Send a request</li><li><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="2" />
+    <path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+  </svg></span>Any time</li>
+              </ul>
+              <a class="nr-pill " href="#all-products" data-catalog-open
+    ><span>See the full menu</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i></a
+  >
+            </div>
+            <div class="nr-pair">
+              <figure class="is-small" data-lightbox data-photos="hero.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-13.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-14.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-15.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-16.webp">
+                <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-2-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+              </figure>
+              <figure class="is-large" data-lightbox data-photos="hero.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-13.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-14.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-15.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-16.webp">
+                <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-3-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+              </figure>
+            </div>
           </div>
         </section>
 
-        <section class="fs-reviews" id="reviews">
-          <div class="fs-wrap">
-            <div class="fs-title"><h2>What Our Customers Say</h2></div>
-            <div class="fs-review-list" data-carousel tabindex="0" aria-label="Customer reviews">
-              <figure class="fs-review">
-                    <span class="fs-stars" role="img" aria-label="5 out of 5"
-    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
-  >
-                    <blockquote>Arrived hot and fresh, exactly when they said. My new go-to!</blockquote>
-                    <figcaption>
-                      <span class="fs-initial" aria-hidden="true"
-                              >T</span
-                            >
-                      <span><strong>Tolu A.</strong><small>Customer</small></span>
-                    </figcaption>
-                  </figure><figure class="fs-review">
-                    <span class="fs-stars" role="img" aria-label="5 out of 5"
-    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
-  >
-                    <blockquote>Generous portions and the taste is always the same. Ordering again this weekend.</blockquote>
-                    <figcaption>
-                      <span class="fs-initial" aria-hidden="true"
-                              >C</span
-                            >
-                      <span><strong>Chidi O.</strong><small>Customer</small></span>
-                    </figcaption>
-                  </figure><figure class="fs-review">
-                    <span class="fs-stars" role="img" aria-label="5 out of 5"
-    ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span
-  >
-                    <blockquote>Paid by card in seconds and got my confirmation at once. So easy.</blockquote>
-                    <figcaption>
-                      <span class="fs-initial" aria-hidden="true"
-                              >A</span
-                            >
-                      <span><strong>Amaka E.</strong><small>Customer</small></span>
-                    </figcaption>
+        <section class="nr-section" aria-labelledby="nr-luxury-title">
+          <div class="nr-wrap nr-split is-flipped">
+            <div class="nr-collage">
+              <figure class="is-0" data-lightbox data-photos="hero.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-13.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-14.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-15.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-16.webp">
+                    <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-4-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  </figure><figure class="is-1" data-lightbox data-photos="hero.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-13.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-14.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-15.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-16.webp">
+                    <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-5-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  </figure><figure class="is-2" data-lightbox data-photos="hero.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-13.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-14.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-15.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-16.webp">
+                    <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-6-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
                   </figure>
             </div>
-            <p class="fs-note">Example reviews: your customers&#39; real reviews appear here.</p>
-          </div>
-        </section>
-
-        <section class="fs-social" id="contact">
-          <div class="fs-wrap">
-            <div class="fs-title">
-              <h2>
-                <a
-                        href="https://www.instagram.com/basket_247/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        >@basket_247</a
-                      >
-              </h2>
-              <p>Follow us for daily specials &amp; behind the scenes</p>
-            </div>
-            <div class="fs-grid" data-lightbox data-photos="hero.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-13.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-14.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-15.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-16.webp">
-              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-10-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-11-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-12-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-13.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-13-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-13.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-14.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-14-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-14.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" /><img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-15.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-15-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-15.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            <div class="nr-split-copy">
+              <h2 id="nr-luxury-title" class="is-large">Made for you</h2>
+              <p>Trusted bulk food service for Lagos</p>
+              <a class="nr-pill " href="#reserve"
+    ><span>Send a request</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i></a
+  >
             </div>
           </div>
         </section>
 
-        <section class="fs-helpers" id="owner" aria-label="What comes with your shop">
-    <div class="fs-wrap fs-helpers-inner">
-      <div class="fs-chat" data-chat data-testid="chat-demo" aria-label="Example chat">
-        <p class="fs-chat-top">
-          <span>B2</span>
-          <span><strong>Basket 247</strong><small>replies instantly</small></span>
-        </p>
-        <ol>
-          <li class="shop-bubble is-them" data-bubble>Hi, how much is the Caterer buffet trays?</li><li class="shop-bubble is-shop" data-bubble>Hi! The Caterer buffet trays is ₦133,000, made fresh when you order. Shall I send you a link to pay?</li><li class="shop-bubble is-them" data-bubble>Yes please. Delivery to Lekki</li><li class="shop-bubble is-shop" data-bubble>Done. Delivery to Lekki is ₦3,500. Pay here and your order is confirmed at once: basket_247.shop/pay</li><li class="shop-bubble is-shop" data-bubble>Payment received. Your order is in the kitchen and goes out hot.</li>
-        </ol>
-      </div>
-      <div class="fs-owner" data-testid="owner-view" aria-label="Example owner view">
-        <p class="fs-owner-title">Today in the kitchen</p>
-        <div class="fs-owner-stats">
-          <p><span>Sales today</span><strong>₦448,500</strong></p>
-          <p><span>Orders</span><strong>9</strong></p>
-          <p><span>Paid</span><strong>8</strong></p>
+        
+        
+
+        <section class="nr-section" id="reserve" aria-labelledby="nr-reserve-title">
+          <div class="nr-wrap nr-reserve">
+            <figure class="nr-reserve-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-13.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-14.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-15.webp /eumasom-samples/d/basket-247-lagos-a5uja/photo-16.webp">
+              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-7-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            </figure>
+            <form class="nr-form" data-preview-form>
+              <h2 id="nr-reserve-title">Send a Request</h2>
+              <label class="is-wide">
+                <span>Your name</span>
+                <input type="text" placeholder="Full name" autocomplete="name" required />
+              </label>
+              <label class="is-wide">
+                <span>Phone number</span>
+                <input type="tel" placeholder="Your phone number" autocomplete="tel" required />
+              </label>
+              <label class="is-wide">
+                <span>Guests</span>
+                <select required>
+                  <option value="">How many seats would you like?</option>
+                  <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10+</option>
+                </select>
+              </label>
+              <label>
+                <span>Date</span>
+                <input type="date" required />
+              </label>
+              <label>
+                <span>Time</span>
+                <input type="time" required />
+              </label>
+              <button class="nr-confirm" type="submit">Send request</button>
+              <p class="kit-sent" data-sent role="status">Thank you. We will get back to you shortly.</p>
+            </form>
+          </div>
+        </section>
+
+        <section class="nr-section" aria-labelledby="nr-closing-title">
+          <div class="nr-wrap">
+            <div class="nr-closing">
+              <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-8-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+              <div class="nr-closing-copy">
+                <h2 id="nr-closing-title">Let Flavour Lead the Way</h2>
+                <p>See everything Basket 247 makes, with every price, and order in a few taps.</p>
+                <a class="nr-pill " href="#all-products" data-catalog-open
+    ><span>See our menu</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i></a
+  >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="kit-helpers" id="ask" aria-labelledby="kit-ask-title">
+    <div class="kit-helpers-inner">
+      <h2 class="kit-helpers-title" id="kit-ask-title">Ask us anything</h2>
+      <p class="kit-helpers-lead">
+        Every question answered in seconds, on WhatsApp, Instagram and right here.
+      </p>
+      <div class="kit-helpers-row">
+        <div class="kit-chat" data-chat data-testid="chat-demo" aria-label="Example chat">
+          <p class="kit-chat-top">
+            <span>B2</span>
+            <span><strong>Basket 247</strong><small>replies instantly</small></span>
+          </p>
+          <ol>
+            <li class="shop-bubble is-them" data-bubble>Hi, how much is the Caterer buffet trays?</li><li class="shop-bubble is-shop" data-bubble>Hi! The Caterer buffet trays is ₦133,000, and it&#39;s made fresh when you order. Shall I send you a link to pay?</li><li class="shop-bubble is-them" data-bubble>Yes please. Delivery to Lekki</li><li class="shop-bubble is-shop" data-bubble>Done. Delivery to Lekki is ₦3,500. Pay here and your order is confirmed at once: basket_247.shop/pay</li><li class="shop-bubble is-shop" data-bubble>Payment received. Order confirmed, it goes out today.</li>
+          </ol>
         </div>
-        <ul>
-          <li>
-                <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-1-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                <span
-                  >Caterer buffet trays<small
-                    >just now</small
-                  ></span
-                >
-                <em>Paid</em>
-              </li><li>
-                <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-2-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                <span
-                  >Party Jollof rice and fried rice<small
-                    >8 min ago</small
-                  ></span
-                >
-                <em>Paid</em>
-              </li><li>
-                <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-3-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-                <span
-                  >Fried rice with chicken and plantain<small
-                    >25 min ago</small
-                  ></span
-                >
-                <em>Delivered</em>
-              </li>
-        </ul>
+        <div class="kit-owner" data-testid="owner-view" aria-label="Example owner view">
+          <p class="kit-owner-title">Today in your shop</p>
+          <div class="kit-owner-stats">
+            <p><span>Sales today</span><strong>₦299,000</strong></p>
+            <p><span>Orders</span><strong>6</strong></p>
+            <p><span>Paid</span><strong>5</strong></p>
+          </div>
+          <ul>
+            <li>
+                  <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-1-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  <span
+                    >Caterer buffet trays<small
+                      >just now</small
+                    ></span
+                  >
+                  <em>Paid</em>
+                </li><li>
+                  <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-2-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  <span
+                    >Party Jollof rice and fried rice<small
+                      >12 min ago</small
+                    ></span
+                  >
+                  <em>Paid</em>
+                </li><li>
+                  <img src="/eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp" srcset="/eumasom-samples/d/basket-247-lagos-a5uja/photo-3-sm.webp 1100w, /eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+                  <span
+                    >Fried rice with chicken and plantain<small
+                      >40 min ago</small
+                    ></span
+                  >
+                  <em>Delivered</em>
+                </li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
       </main>
 
-      <footer class="fs-foot">
-        <div class="fs-wrap fs-foot-inner">
-          <span class="fs-logo"><span class="fs-logo-name">Basket 247</span></span>
+      <footer class="nr-foot" id="contact">
+        <div class="nr-wrap nr-foot-grid">
+          <div class="nr-foot-brand">
+            <p class="nr-foot-name">Basket 247</p>
+            <p>Trusted bulk food service for Lagos</p>
+            <h3>Visit us</h3>
+                    <p class="nr-social">
+                      <a
+                            href="https://www.instagram.com/basket_247/"
+                            target="_blank"
+                            rel="noopener"
+                            aria-label="Instagram"
+                            ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a
+                          >
+                    </p>
+          </div>
+          <nav aria-label="Basket 247">
+            <h3>Basket 247</h3>
+            <a href="#top">Home</a><a href="#all-products">Menu</a><a href="#about">About us</a><a href="#reserve">Requests</a><a href="#contact">Contact</a>
+            <a href="#reserve">Send a Request</a>
+          </nav>
+          <div class="nr-foot-contact">
+            <h3>Connect with us</h3>
+            
+            
+            
+            
+            <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg><a href="#ask">Chat with us</a></p>
+          </div>
+        </div>
+        <div class="nr-wrap nr-foot-base">
           <p>© 2026 Basket 247. Sample by Eumasom.</p>
+          <p>
+            <a href="#all-products" data-catalog-open>Order online</a> | <a href="#ask">Chat with us</a> |
+            <a href="#top">Back to top</a>
+          </p>
         </div>
       </footer>
     </div>
@@ -1215,7 +1055,7 @@
       <button type="button" data-cart-open>View bag</button>
     </p>
   </dialog>
-            <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
+    <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
     <div class="shop-checkout-head">
       <h2 id="checkout-title" data-checkout-title>Your bag</h2>
       <button type="button" data-checkout-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
@@ -1265,8 +1105,8 @@
       </button>
     </div>
   </dialog>
-            <script type="application/json" id="shop-data">
-              {"name":"Basket 247","seed":"Basket 247","delivery":3500,"currency":"NGN","items":[{"name":"Caterer buffet trays","price":133000,"example":false,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp"},{"name":"Party Jollof rice and fried rice","price":4500,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp"},{"name":"Fried rice with chicken and plantain","price":12000,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp"},{"name":"Jollof rice and chicken pack","price":3500,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp"},{"name":"Party Jollof rice and fried rice","price":25000,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp"},{"name":"Fried rice pack","price":5000,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp"},{"name":"Party food spread","price":6500,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp"},{"name":"Party Jollof rice tray","price":4500,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp"},{"name":"Food preparation tray","price":12000,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp"},{"name":"Party Jollof rice","price":3500,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp"},{"name":"Event catering package","price":25000,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp"},{"name":"Fried rice and Jollof rice","price":5000,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp"},{"name":"Jollof rice and chicken","price":6500,"example":false,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-13.webp"},{"name":"Native rice","price":4500,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-14.webp"},{"name":"Moi moi","price":12000,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-15.webp"},{"name":"Assorted meat stew","price":3500,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-16.webp"}]}
-            </script>
+    <script type="application/json" id="shop-data">
+      {"name":"Basket 247","seed":"Basket 247","delivery":3500,"currency":"NGN","items":[{"name":"Caterer buffet trays","price":133000,"example":false,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-1.webp"},{"name":"Party Jollof rice and fried rice","price":4500,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-2.webp"},{"name":"Fried rice with chicken and plantain","price":12000,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-3.webp"},{"name":"Jollof rice and chicken pack","price":3500,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-4.webp"},{"name":"Party Jollof rice and fried rice","price":25000,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-5.webp"},{"name":"Fried rice pack","price":5000,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-6.webp"},{"name":"Party food spread","price":6500,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-7.webp"},{"name":"Party Jollof rice tray","price":4500,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-8.webp"},{"name":"Food preparation tray","price":12000,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-9.webp"},{"name":"Party Jollof rice","price":3500,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-10.webp"},{"name":"Event catering package","price":25000,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-11.webp"},{"name":"Fried rice and Jollof rice","price":5000,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-12.webp"},{"name":"Jollof rice and chicken","price":6500,"example":false,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-13.webp"},{"name":"Native rice","price":4500,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-14.webp"},{"name":"Moi moi","price":12000,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-15.webp"},{"name":"Assorted meat stew","price":3500,"example":true,"photo":"/eumasom-samples/d/basket-247-lagos-a5uja/photo-16.webp"}]}
+    </script>
       </body>
     </html>
