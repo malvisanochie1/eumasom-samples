@@ -1,7 +1,7 @@
 <!doctype html>
     <html
       lang="en-NG"
-      data-template="bare"
+      data-template="nova"
       
       data-kit
       
@@ -27,11 +27,11 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&amp;family=DM+Serif+Display:ital@0;1&amp;display=swap"
+          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
         />
         <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
         <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
-        <link rel="stylesheet" href="/eumasom-samples/assets/bare.css?v=e5dd2dcb34" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/nova.css?v=59cc31ef8a" />
         
         
         <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
@@ -40,142 +40,378 @@
       <body>
         <div class="sample-bar"><strong>Sample preview</strong> made for Monnessluxuryhairs by
       Eumasom. Prices marked with * are examples.</div>
-    <div class="br-page" id="top">
-      <header class="br-head">
-        <a
-          class="br-logo is-long"
-          href="#top"
-          aria-label="Monnessluxuryhairs, back to the top"
-          >Monnessluxuryhairs</a
-        >
-        <nav class="br-nav" aria-label="Main">
-          <a href="#all-products">Shop</a><a href="#categories">Categories</a><a href="#story">Our story</a><a href="#ask">Ask us</a>
-        </nav>
-        <div class="br-icons">
-          <a class="br-icon" href="#all-products" data-catalog-open aria-label="Search the shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
-          <button
-    class="br-icon br-bag"
+    <div class="nv-page" id="top">
+      <ul class="nv-bar">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h12v9H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg><span>Order online in minutes</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12 12 20 4 12V4h8Z"/><circle cx="8.5" cy="8.5" r="1.2"/></svg><span>Pay by card or bank transfer</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg><span>Instant answers in the chat</span></li>
+      </ul>
+      <header class="nv-head">
+        <div class="nv-wrap nv-head-row">
+          <a class="nv-brand" href="#top" aria-label="Monnessluxuryhairs, back to the top"
+            ><span class="nv-logo is-long"
+    >Monnesslu<em>xuryhairs</em></span
+  ></a
+          >
+          <nav class="nv-nav" aria-label="Main"><a href="#top" aria-current="page">Home</a><a href="#all-products" data-catalog-open >Shop</a><a href="#new" >New Arrivals</a><a href="#best" >Best Sellers</a><a href="#categories" >Categories</a><a href="#ask" >Ask us</a><a href="#contact" >Contact</a></nav>
+          <div class="nv-icons">
+            <a class="nv-icon" href="#all-products" data-catalog-open aria-label="Search the shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+            <a class="nv-icon nv-extra" href="#best" aria-label="Best sellers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></a>
+            <a class="nv-icon nv-extra" href="#contact" aria-label="Contact us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/></svg></a>
+            <button
+    class="nv-icon nv-bag"
     type="button"
     data-cart-open
     data-testid="cart-open"
     aria-label="Bag"
   >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="kit-count" data-cart-count>0</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg><span class="kit-count" data-cart-count>0</span>
   </button>
+          </div>
         </div>
       </header>
 
       <main>
-        <section class="br-hero">
-          <div class="br-hero-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-5.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-6.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-7.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-8.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-9.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-10.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-11.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-12.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-13.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-14.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-15.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-16.webp">
-            <img src="hero.webp" srcset="hero-sm.webp 1100w, hero.webp 1600w" sizes="100vw" alt="" fetchpriority="high" />
-            <span class="br-hero-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
+        <section class="nv-wrap nv-hero">
+          <div class="nv-hero-copy">
+            <p class="nv-eyebrow">Elegant wigs for the discerning queen</p>
+            <h1>We combine raw single‑donor hair with bespoke craftsmanship<br />to deliver timeless wigs that customers trust.</h1>
+            <p class="nv-hero-text">Monness Luxury Hairs offers raw single‑donor hair crafted into custom ready‑to‑wear wigs. With over two thousand satisfied customers we stand by a money‑back guarantee and ship worldwide. Our focus is timeless quality for women who value luxury.</p>
+            <div class="nv-actions">
+              <a class="nv-button is-orange" href="#all-products" data-catalog-open data-testid="hero-shop"
+                >Shop now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
+              >
+              <a class="nv-button is-outline" href="#categories">Explore collection</a>
+            </div>
+            
           </div>
-          <div class="br-hero-panel">
-            <svg
-              class="br-hero-curve"
-              viewBox="0 0 200 400"
-              preserveAspectRatio="none"
-              aria-hidden="true"
+          <div class="nv-hero-art">
+            <svg class="nv-blob" viewBox="0 0 500 320" aria-hidden="true">
+  <defs>
+    <radialGradient id="nv-gloss" cx="0.7" cy="0.25" r="0.9">
+      <stop offset="0" stop-color="#ff9c84" />
+      <stop offset="0.4" stop-color="#f6593c" />
+      <stop offset="1" stop-color="#c22f1c" />
+    </radialGradient>
+    <linearGradient id="nv-shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.6" />
+      <stop offset="0.6" stop-color="#fff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M40 190C20 120 60 60 140 50c70-9 130 8 200-8 70-16 140 6 150 70 9 58-30 96-36 150-6 50-60 70-130 58-60-10-110-12-170 0-70 14-140-50-164-130Z"
+    fill="url(#nv-gloss)"
+  />
+  <path
+    d="M330 52c50-10 110-4 135 30 12 17-4 24-28 14-34-14-80-18-112-12-26 5-28-26 5-32Z"
+    fill="url(#nv-shine)"
+  />
+</svg>
+            <div class="nv-model " data-lightbox data-photos="hero.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-5.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-6.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-7.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-8.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-9.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-10.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-11.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-12.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-13.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-14.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-15.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-16.webp">
+              <img src="hero-cut.webp" alt="" fetchpriority="high" />
+            </div>
+            <button
+                  class="nv-float is-1"
+                  type="button"
+                  data-view="0"
+                  aria-label="See White top and wig"
+                >
+                  <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" />
+                  <span>White top and wig</span>
+                  <strong>₦12,500*</strong>
+                </button><button
+                  class="nv-float is-2"
+                  type="button"
+                  data-view="1"
+                  aria-label="See Black satin shirt"
+                >
+                  <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" />
+                  <span>Black satin shirt</span>
+                  <strong>₦8,000*</strong>
+                </button><button
+                  class="nv-float is-3"
+                  type="button"
+                  data-view="2"
+                  aria-label="See Black top and white trousers"
+                >
+                  <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" />
+                  <span>Black top and white trousers</span>
+                  <strong>₦18,000*</strong>
+                </button><button
+                  class="nv-float is-4"
+                  type="button"
+                  data-view="3"
+                  aria-label="See Black bow top"
+                >
+                  <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" />
+                  <span>Black bow top</span>
+                  <strong>₦150,000</strong>
+                </button>
+          </div>
+        </section>
+
+        <section class="nv-wrap nv-perks" aria-label="Shopping with us">
+          <div class="nv-perk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h12v9H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>
+                <span><strong>Secure Checkout</strong>Card or bank transfer</span>
+              </div><div class="nv-perk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15" r="1.2"/></svg>
+                <span><strong>Instant Answers</strong>Our assistant replies</span>
+              </div><div class="nv-perk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4h-4"/></svg>
+                <span><strong>Easy Ordering</strong>Right here, any time</span>
+              </div><div class="nv-perk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18v-4a7 7 0 0 1 14 0v4"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>
+                <span><strong>Chosen With Care</strong>Raw single donor hair</span>
+              </div>
+        </section>
+
+        <section class="nv-wrap nv-section" id="categories" aria-labelledby="nv-cat-title">
+          <header class="nv-section-head">
+            <h2 id="nv-cat-title">Shop by Categories</h2>
+            <a href="#all-products" data-catalog-open>View all categories <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </header>
+          <div class="nv-cats">
+            <a class="nv-cat" href="#all-products" data-catalog-open>
+                  <span class="nv-cat-photo"
+                    ><img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy"
+                  /></span>
+                  <span class="nv-cat-foot"
+                    ><span><strong>Wigs</strong>Shop now</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span
+                  >
+                </a><a class="nv-cat" href="#all-products" data-catalog-open>
+                  <span class="nv-cat-photo"
+                    ><img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy"
+                  /></span>
+                  <span class="nv-cat-foot"
+                    ><span><strong>Bob units</strong>Shop now</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span
+                  >
+                </a><a class="nv-cat" href="#all-products" data-catalog-open>
+                  <span class="nv-cat-photo"
+                    ><img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy"
+                  /></span>
+                  <span class="nv-cat-foot"
+                    ><span><strong>Pixie curls</strong>Shop now</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span
+                  >
+                </a><a class="nv-cat" href="#all-products" data-catalog-open>
+                  <span class="nv-cat-photo"
+                    ><img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy"
+                  /></span>
+                  <span class="nv-cat-foot"
+                    ><span><strong>Custom RTW</strong>Shop now</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span
+                  >
+                </a>
+          </div>
+        </section>
+
+        <section
+          class="nv-wrap nv-section"
+          id="new"
+          aria-labelledby="nv-new-title"
+          data-carousel-root
+        >
+          <header class="nv-section-head">
+            <h2 id="nv-new-title">New Arrivals</h2>
+            <a href="#all-products" data-catalog-open>View all new arrivals <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </header>
+          <div class="nv-slider">
+            <button
+              class="nv-arrow is-prev"
+              type="button"
+              data-carousel-step="-1"
+              aria-label="Previous"
             >
-              <path d="M200 0H90c40 60 70 120 40 190-30 80 10 150 70 210Z" />
-            </svg>
-            <div class="br-hero-copy">
-              <p class="br-eyebrow">Lagos · Beauty</p>
-              <h1>We combine raw single‑donor hair with bespoke craftsmanship<br />to deliver timeless wigs that customers trust.</h1>
-              <p>Elegant wigs for the discerning queen</p>
-              <a class="br-button" href="#all-products" data-catalog-open data-testid="hero-shop">Shop the glow <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+            </button>
+            <div class="nv-track" data-carousel tabindex="0">
+              <article class="nv-card">
+                    <div class="nv-card-photo">
+                      <button
+    class="kit-view "
+    type="button"
+    data-view="0"
+    aria-label="See White top and wig in full"
+  >
+    <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                      
+                      <span class="nv-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
+                    </div>
+                    <h3>White top and wig</h3>
+                    <p class="nv-price">
+                      ₦12,500*
+                    </p>
+                    <div class="nv-card-foot">
+                      <span></span>
+                      <button
+    class="nv-cart"
+    type="button"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add White top and wig to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg>
+  </button>
+                    </div>
+                  </article><article class="nv-card">
+                    <div class="nv-card-photo">
+                      <button
+    class="kit-view "
+    type="button"
+    data-view="1"
+    aria-label="See Black satin shirt in full"
+  >
+    <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                      
+                      <span class="nv-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
+                    </div>
+                    <h3>Black satin shirt</h3>
+                    <p class="nv-price">
+                      ₦8,000*
+                    </p>
+                    <div class="nv-card-foot">
+                      <span></span>
+                      <button
+    class="nv-cart"
+    type="button"
+    data-add="1"
+    data-testid="add-1"
+    aria-label="Add Black satin shirt to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg>
+  </button>
+                    </div>
+                  </article><article class="nv-card">
+                    <div class="nv-card-photo">
+                      <button
+    class="kit-view "
+    type="button"
+    data-view="2"
+    aria-label="See Black top and white trousers in full"
+  >
+    <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                      
+                      <span class="nv-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
+                    </div>
+                    <h3>Black top and white trousers</h3>
+                    <p class="nv-price">
+                      ₦18,000*
+                    </p>
+                    <div class="nv-card-foot">
+                      <span></span>
+                      <button
+    class="nv-cart"
+    type="button"
+    data-add="2"
+    
+    aria-label="Add Black top and white trousers to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg>
+  </button>
+                    </div>
+                  </article><article class="nv-card">
+                    <div class="nv-card-photo">
+                      <button
+    class="kit-view "
+    type="button"
+    data-view="3"
+    aria-label="See Black bow top in full"
+  >
+    <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                      
+                      <span class="nv-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
+                    </div>
+                    <h3>Black bow top</h3>
+                    <p class="nv-price">
+                      ₦150,000
+                    </p>
+                    <div class="nv-card-foot">
+                      <span></span>
+                      <button
+    class="nv-cart"
+    type="button"
+    data-add="3"
+    
+    aria-label="Add Black bow top to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg>
+  </button>
+                    </div>
+                  </article><article class="nv-card">
+                    <div class="nv-card-photo">
+                      <button
+    class="kit-view "
+    type="button"
+    data-view="4"
+    aria-label="See Black bow top and white pants in full"
+  >
+    <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-5.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-5-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-5.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                      
+                      <span class="nv-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
+                    </div>
+                    <h3>Black bow top and white pants</h3>
+                    <p class="nv-price">
+                      ₦150,000
+                    </p>
+                    <div class="nv-card-foot">
+                      <span></span>
+                      <button
+    class="nv-cart"
+    type="button"
+    data-add="4"
+    
+    aria-label="Add Black bow top and white pants to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg>
+  </button>
+                    </div>
+                  </article><article class="nv-card">
+                    <div class="nv-card-photo">
+                      <button
+    class="kit-view "
+    type="button"
+    data-view="5"
+    aria-label="See Red dress and curly wig in full"
+  >
+    <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-6.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-6-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-6.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+  </button>
+                      
+                      <span class="nv-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
+                    </div>
+                    <h3>Red dress and curly wig</h3>
+                    <p class="nv-price">
+                      ₦1,380,000
+                    </p>
+                    <div class="nv-card-foot">
+                      <span></span>
+                      <button
+    class="nv-cart"
+    type="button"
+    data-add="5"
+    
+    aria-label="Add Red dress and curly wig to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg>
+  </button>
+                    </div>
+                  </article>
             </div>
-            <div class="br-hero-art " data-lightbox data-photos="hero.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-5.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-6.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-7.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-8.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-9.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-10.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-11.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-12.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-13.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-14.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-15.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-16.webp">
-              <img src="hero-cut.webp" alt="" />
-            </div>
+            <button class="nv-arrow is-next" type="button" data-carousel-step="1" aria-label="Next">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
           </div>
         </section>
 
-        <section class="br-section" id="categories" aria-labelledby="br-cat-title">
-          <header class="br-section-head">
-            <div>
-              <p class="br-eyebrow is-spaced">Shop by category</p>
-              <h2 class="br-title" id="br-cat-title">Find your <em>perfect</em> match</h2>
-            </div>
-            <a class="br-more" href="#all-products" data-catalog-open>Explore all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <section class="nv-wrap nv-section" id="best" aria-labelledby="nv-best-title">
+          <header class="nv-section-head">
+            <h2 id="nv-best-title">Best Sellers</h2>
+            <a href="#all-products" data-catalog-open>View all best sellers <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </header>
-          <ul class="br-tiles">
-            <li>
-                  <a href="#all-products" data-catalog-open>
-                    <span class="br-tile-photo"
-                      ><img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy"
-                    /></span>
-                    <span class="br-tile-label">Wigs</span>
-                  </a>
-                </li><li>
-                  <a href="#all-products" data-catalog-open>
-                    <span class="br-tile-photo"
-                      ><img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy"
-                    /></span>
-                    <span class="br-tile-label">Bob units</span>
-                  </a>
-                </li><li>
-                  <a href="#all-products" data-catalog-open>
-                    <span class="br-tile-photo"
-                      ><img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy"
-                    /></span>
-                    <span class="br-tile-label">Pixie curls</span>
-                  </a>
-                </li><li>
-                  <a href="#all-products" data-catalog-open>
-                    <span class="br-tile-photo"
-                      ><img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy"
-                    /></span>
-                    <span class="br-tile-label">Custom RTW</span>
-                  </a>
-                </li>
-          </ul>
-        </section>
-
-        <section class="br-band" id="story" aria-labelledby="br-story-title">
-          <div class="br-band-copy">
-            <p class="br-eyebrow is-spaced">Our story</p>
-            <h2 class="br-title" id="br-story-title">
-              Simple care.<br />Lasting <em>confidence.</em>
-            </h2>
-            <p>Monness Luxury Hairs offers raw single‑donor hair crafted into custom ready‑to‑wear wigs. With over two thousand satisfied customers we stand by a money‑back guarantee and ship worldwide. Our focus is timeless quality for women who value luxury.</p>
-            <a class="br-button" href="#ask" >Ask us anything <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </div>
-          <figure class="br-band-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-5.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-6.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-7.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-8.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-9.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-10.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-11.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-12.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-13.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-14.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-15.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-16.webp">
-            <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-          </figure>
-        </section>
-
-        <section class="br-perks" aria-label="What we stand for">
-          <ul>
-            <li>
-                  <span class="br-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C5 10 11 5 19 5c0 8-5 14-14 14Z"/><path d="M5 19l8-8"/></svg></span>
-                  <strong>Raw single donor hair</strong>
-                  <span>Chosen with care.</span>
-                </li><li>
-                  <span class="br-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14c1 1.5 2.2 2.2 3.5 2.2s2.5-.7 3.5-2.2"/><circle cx="9" cy="10" r=".7" fill="currentColor"/><circle cx="15" cy="10" r=".7" fill="currentColor"/></svg></span>
-                  <strong>Custom ready‑to‑wear wigs</strong>
-                  <span>Order in minutes.</span>
-                </li><li>
-                  <span class="br-perk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
-                  <strong>Money‑back guarantee</strong>
-                  <span>Every day.</span>
-                </li>
-          </ul>
-        </section>
-
-        <section class="br-section" id="favorites" aria-labelledby="br-fav-title">
-          <header class="br-section-head">
-            <div>
-              <p class="br-eyebrow is-spaced">Best-sellers</p>
-              <h2 class="br-title" id="br-fav-title">Our <em>favourites</em></h2>
-            </div>
-            <a class="br-more" href="#all-products" data-catalog-open>Shop all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </header>
-          <div class="br-cards">
-            <article class="br-card">
-                  <div class="br-card-photo">
+          <div class="nv-best">
+            <article class="nv-best-card">
+                  <div class="nv-best-photo">
                     <button
     class="kit-view "
     type="button"
@@ -184,21 +420,30 @@
   >
     <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
-                    <span class="br-card-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
-                    <button
-    class="br-add"
+                    
+                  </div>
+                  <div class="nv-best-copy">
+                    <h3>White top and wig</h3>
+                    <p class="nv-price is-big">₦12,500*</p>
+                    
+                    <p class="nv-best-text">Raw single donor hair</p>
+                    <div class="nv-best-buy">
+                      <button
+    class="nv-quick"
     type="button"
     data-add="0"
     data-testid="add-0"
     aria-label="Add White top and wig to bag"
   >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    <span>Quick add</span>
   </button>
+                      <a class="nv-cart-link" href="#all-products" data-catalog-open aria-label="See it on the product page"
+                        ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg></a
+                      >
+                    </div>
                   </div>
-                  <h3>White top and wig</h3>
-                  <p>₦12,500*</p>
-                </article><article class="br-card">
-                  <div class="br-card-photo">
+                </article><article class="nv-best-card">
+                  <div class="nv-best-photo">
                     <button
     class="kit-view "
     type="button"
@@ -207,21 +452,30 @@
   >
     <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
-                    <span class="br-card-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
-                    <button
-    class="br-add"
+                    
+                  </div>
+                  <div class="nv-best-copy">
+                    <h3>Black satin shirt</h3>
+                    <p class="nv-price is-big">₦8,000*</p>
+                    
+                    <p class="nv-best-text">Custom ready‑to‑wear wigs</p>
+                    <div class="nv-best-buy">
+                      <button
+    class="nv-quick"
     type="button"
     data-add="1"
     data-testid="add-1"
     aria-label="Add Black satin shirt to bag"
   >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    <span>Quick add</span>
   </button>
+                      <a class="nv-cart-link" href="#all-products" data-catalog-open aria-label="See it on the product page"
+                        ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg></a
+                      >
+                    </div>
                   </div>
-                  <h3>Black satin shirt</h3>
-                  <p>₦8,000*</p>
-                </article><article class="br-card">
-                  <div class="br-card-photo">
+                </article><article class="nv-best-card">
+                  <div class="nv-best-photo">
                     <button
     class="kit-view "
     type="button"
@@ -230,58 +484,67 @@
   >
     <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
   </button>
-                    <span class="br-card-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
-                    <button
-    class="br-add"
+                    
+                  </div>
+                  <div class="nv-best-copy">
+                    <h3>Black top and white trousers</h3>
+                    <p class="nv-price is-big">₦18,000*</p>
+                    
+                    <p class="nv-best-text">Money‑back guarantee</p>
+                    <div class="nv-best-buy">
+                      <button
+    class="nv-quick"
     type="button"
     data-add="2"
     
     aria-label="Add Black top and white trousers to bag"
   >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    <span>Quick add</span>
   </button>
+                      <a class="nv-cart-link" href="#all-products" data-catalog-open aria-label="See it on the product page"
+                        ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="17" cy="19" r="1.4"/></svg></a
+                      >
+                    </div>
                   </div>
-                  <h3>Black top and white trousers</h3>
-                  <p>₦18,000*</p>
-                </article><article class="br-card">
-                  <div class="br-card-photo">
-                    <button
-    class="kit-view "
-    type="button"
-    data-view="3"
-    aria-label="See Black bow top in full"
-  >
-    <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-  </button>
-                    <span class="br-card-heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-9.3-9.4C1.4 7.6 3.8 4 7.4 4c2 0 3.5 1.1 4.6 2.6C13.1 5.1 14.6 4 16.6 4c3.6 0 6 3.6 4.7 7.1C19.5 15.4 12 20 12 20Z"/></svg></span>
-                    <button
-    class="br-add"
-    type="button"
-    data-add="3"
-    
-    aria-label="Add Black bow top to bag"
-  >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-  </button>
-                  </div>
-                  <h3>Black bow top</h3>
-                  <p>₦150,000</p>
                 </article>
           </div>
         </section>
 
-        <section class="br-band is-journal" id="journal" aria-labelledby="br-journal-title">
-          <div class="br-band-copy">
-            <p class="br-eyebrow is-spaced">Need advice?</p>
-            <h2 class="br-title" id="br-journal-title">
-              Ask for your<br />perfect routine
-            </h2>
-            <p>Tell us what you need and our assistant suggests the right products in seconds.</p>
-            <a class="br-button is-white" href="#ask" >Ask us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <section class="nv-wrap nv-banners" id="deals" aria-label="Offers">
+          <div class="nv-banner is-flash">
+            <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            <div class="nv-banner-copy">
+              <p>Shop today</p>
+              <h2>Our Best Sellers</h2>
+              
+              <a class="nv-button is-white" href="#all-products" data-catalog-open>Shop now</a>
+            </div>
           </div>
-          <figure class="br-band-photo" data-lightbox data-photos="hero.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-1.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-2.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-5.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-6.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-7.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-8.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-9.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-10.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-11.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-12.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-13.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-14.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-15.webp /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-16.webp">
-            <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-4.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
-          </figure>
+          <div class="nv-banner is-dark">
+            <img src="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp" srcset="/eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3-sm.webp 1100w, /eumasom-samples/d/monnessluxuryhairs-lagos-92qej/photo-3.webp 1200w" sizes="(max-width: 760px) 100vw, 50vw" alt="" loading="lazy" />
+            <div class="nv-banner-copy">
+              <p>New in</p>
+              <h2>Fresh Arrivals</h2>
+              <p class="nv-banner-text">The newest pieces from Monnessluxuryhairs, ready to order.</p>
+              <a class="nv-button is-white" href="#all-products" data-catalog-open>See them</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="nv-wrap nv-promises" aria-label="Our promise">
+          <div>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 7v5c0 4.5 3.4 8.3 8 9.5 4.6-1.2 8-5 8-9.5V7Z"/><path d="m9 12 2 2 4-4"/></svg>
+                <span><strong>Raw single donor hair</strong>Chosen with care</span>
+              </div><div>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7h12v9H2zM14 10h4l3 3v3h-7"/><circle cx="6" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>
+                <span><strong>Custom ready‑to‑wear wigs</strong>Pay safely online</span>
+              </div><div>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                <span><strong>Money‑back guarantee</strong>Answers in seconds</span>
+              </div><div>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg>
+                <span><strong>Worldwide delivery</strong>Order any time</span>
+              </div>
         </section>
 
         <section class="kit-helpers" id="ask" aria-labelledby="kit-ask-title">
@@ -340,60 +603,52 @@
   </section>
       </main>
 
-      <footer class="br-foot" id="contact">
-        <svg
-          class="br-foot-curve"
-          viewBox="0 0 800 300"
-          preserveAspectRatio="none"
-          aria-hidden="true"
-        >
-          <path d="M0 220C160 160 300 250 460 230s250-110 340-90V300H0Z" />
-        </svg>
-        <div class="br-foot-grid">
-          <div class="br-foot-brand">
-            <a class="br-logo is-light" href="#top" aria-label="Monnessluxuryhairs, back to the top"
-              >Monnessluxuryhairs</a
+      <footer class="nv-foot" id="contact">
+        <div class="nv-wrap nv-foot-grid">
+          <div>
+            <a class="nv-brand" href="#top" aria-label="Monnessluxuryhairs, back to the top"
+              ><span class="nv-logo is-long"
+    >Monnesslu<em>xuryhairs</em></span
+  ></a
             >
             <p>Elegant wigs for the discerning queen</p>
           </div>
-          <nav class="br-foot-col" aria-label="Shop">
+          <nav class="nv-foot-col" aria-label="Shop">
             <h3>Shop</h3>
             <a href="#all-products" data-catalog-open>Wigs</a><a href="#all-products" data-catalog-open>Bob units</a><a href="#all-products" data-catalog-open>Pixie curls</a><a href="#all-products" data-catalog-open>Custom RTW</a>
           </nav>
-          <nav class="br-foot-col" aria-label="About">
-            <h3>About</h3>
-            <a href="#story">Our story</a><a href="#favorites">Favourites</a><a href="#ask">Ask us</a><a href="#contact">Contact</a>
+          <nav class="nv-foot-col" aria-label="Explore">
+            <h3>Explore</h3>
+            <a href="#new">New arrivals</a>
+            <a href="#best">Best sellers</a>
+            <a href="#deals">Deals</a>
+            <a href="#ask">Ask us</a>
           </nav>
-          <form class="br-news" data-preview-form>
-            <h3>Stay in the loop</h3>
-            <p>Get skincare tips and exclusive offers.</p>
-            <div class="br-news-row">
-              <label class="br-hidden" for="br-email">Your email</label>
+          <form class="nv-news" data-preview-form>
+            <h3>Get the drops first</h3>
+            <div class="nv-news-row">
+              <label class="nv-hidden" for="nv-email">Your email</label>
               <input
-                id="br-email"
+                id="nv-email"
                 type="email"
                 placeholder="Your email"
                 autocomplete="email"
                 required
               />
-              <button type="submit" aria-label="Subscribe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <button type="submit">Join</button>
             </div>
-            <p class="kit-sent" data-sent role="status">Thank you. You are on the list.</p>
-            <p class="br-social">
-                    <a
-                      href="https://www.instagram.com/monnessluxuryhairs/"
-                      target="_blank"
-                      rel="noopener"
-                      aria-label="Instagram"
-                      ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a
-                    >
-                  </p>
+            <p class="kit-sent" data-sent role="status">You are on the list.</p>
+            <a
+                    class="nv-social"
+                    href="https://www.instagram.com/monnessluxuryhairs/"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="Instagram"
+                    ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a
+                  >
           </form>
         </div>
-        <div class="br-foot-bottom">
-          <p>© 2026 Monnessluxuryhairs. Sample by Eumasom.</p>
-          <p><a href="#top">Back to top</a><a href="#contact">Contact</a></p>
-        </div>
+        <p class="nv-wrap nv-copy">© 2026 Monnessluxuryhairs. Sample by Eumasom.</p>
       </footer>
     </div>
     <dialog class="shop-viewer" data-viewer aria-label="Product photo">
