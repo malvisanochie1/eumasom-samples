@@ -1,0 +1,1371 @@
+<!doctype html>
+    <html
+      lang="en-NG"
+      data-template="ember"
+      
+      data-kit
+      
+      class="no-js"
+    >
+      <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <!-- Kept out of search engines on every host, including ones that cannot send headers. -->
+        <meta name="robots" content="noindex, nofollow, noarchive" />
+        <title>Ember · design reference</title>
+        <meta name="description" content="The reference design for the Ember restaurant template." />
+        <meta name="theme-color" content="#17150f" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Ember · design reference" />
+        <meta property="og:description" content="The reference design for the Ember restaurant template." />
+        
+        
+        <link rel="icon" href="/eumasom-samples/assets/favicon.svg?v=9ffccbf7f7" type="image/svg+xml" />
+        <link rel="icon" href="/eumasom-samples/assets/favicon-32.png?v=99d11c6aa5" sizes="32x32" type="image/png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&amp;family=Rubik:wght@400;500;600&amp;display=swap"
+        />
+        <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/ember.css?v=c4982487fb" />
+        
+        
+        <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
+        <script src="/eumasom-samples/assets/shop.js?v=4d0bd0bb30" defer></script>
+      </head>
+      <body>
+        
+    <div class="em-page" id="top">
+      <div class="em-lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <header class="em-head">
+        <div class="em-wrap em-head-row">
+          <nav class="em-nav" aria-label="Main">
+            <a href="#top" class="is-current"
+                  >Home</a
+                ><a href="#about" class=""
+                  >About</a
+                ><a href="#all-products" class=""
+                  >Menu</a
+                ><a href="#reserve" class=""
+                  >Reservation</a
+                ><a href="#contact" class=""
+                  >Contact</a
+                >
+          </nav>
+          <a class="em-brand" href="#top" aria-label="Ember House, back to the top">
+            <span class="em-mark"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <path
+    d="M6 36h36M9 33a15 15 0 0 1 30 0Z"
+    stroke="currentColor"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <circle cx="24" cy="15" r="2.4" stroke="currentColor" stroke-width="2.2" />
+  <path
+    d="M17 9c0-2 2-2 2-4M24 8c0-2 2-2 2-4M31 9c0-2 2-2 2-4"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg></span>
+            <span class="em-brand-name">Ember House</span>
+          </a>
+          <div class="em-head-end">
+            <a class="em-icon" href="#all-products" data-catalog-open aria-label="Search the menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></a>
+            <button
+    class="em-icon em-bag"
+    type="button"
+    data-cart-open
+    data-testid="cart-open"
+    aria-label="Bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="kit-count" data-cart-count>0</span>
+  </button>
+            <details class="em-menu">
+              <summary aria-label="Open the menu"><i></i><i></i><i></i></summary>
+              <nav aria-label="Menu">
+                <a href="#top">Home</a><a href="#about">About</a><a href="#all-products">Menu</a><a href="#reserve">Reservation</a><a href="#contact">Contact</a>
+              </nav>
+            </details>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="em-hero" aria-labelledby="em-hero-title">
+          <img
+    class="em-deco is-leaf"
+    src="/eumasom-samples/designs/ember/art/leaf.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap em-hero-row">
+            <div class="em-hero-copy">
+              <h1 id="em-hero-title">Creating Memories One Dish at a Time</h1>
+              <div class="em-hero-text">
+                <i aria-hidden="true"></i>
+                <div>
+                  <p>We cook with fresh ingredients from local farms and markets, so every plate tastes the way it should.</p>
+                  <a class="em-button" href="#all-products" data-catalog-open data-testid="hero-shop">Discover more</a>
+                </div>
+              </div>
+              <dl class="em-stats">
+                <div>
+                      <dt>Daily guests</dt>
+                      <dd>356+</dd>
+                    </div><div>
+                      <dt>Branches</dt>
+                      <dd>26+</dd>
+                    </div><div>
+                      <dt>Dishes</dt>
+                      <dd>65+</dd>
+                    </div>
+              </dl>
+            </div>
+            <div class="em-hero-art " data-lightbox>
+              <img src="/eumasom-samples/designs/ember/reference/hero.webp" alt="" fetchpriority="high" />
+            </div>
+            <div class="em-badge" aria-hidden="true">
+              <svg viewBox="0 0 120 120">
+                <defs>
+                  <path id="em-ring" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0" />
+                </defs>
+                <text>
+                  <textPath href="#em-ring" textLength="286" lengthAdjust="spacing">
+                    BEST RESTAURANT OF THE YEAR 2025 • 
+                  </textPath>
+                </text>
+              </svg>
+              <p><strong>25</strong><span>Years serving</span></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="em-band" aria-label="Inside Ember House">
+          <div class="em-wrap">
+            <figure class="em-band-photo" data-lightbox>
+              <img src="/eumasom-samples/designs/ember/reference/band.webp" alt="" loading="lazy" />
+              <span class="em-band-open" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+            </figure>
+          </div>
+        </section>
+
+        <section class="em-section em-about" id="about" aria-labelledby="em-about-title">
+          <img
+    class="em-deco is-pizza"
+    src="/eumasom-samples/designs/ember/art/pizza.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap em-about-row">
+            <div class="em-collage">
+              <figure data-lightbox>
+                <img src="/eumasom-samples/designs/ember/reference/a1.webp" alt="" loading="lazy" />
+              </figure>
+              <p class="em-collage-stat">
+                <strong>02</strong><span>Restaurants</span>
+              </p>
+              <figure data-lightbox>
+                <img src="/eumasom-samples/designs/ember/reference/a2.webp" alt="" loading="lazy" />
+              </figure>
+              <figure data-lightbox>
+                <img src="/eumasom-samples/designs/ember/reference/a3.webp" alt="" loading="lazy" />
+              </figure>
+            </div>
+            <div class="em-about-copy">
+              <p class="em-eyebrow"><span>About us</span></p>
+              <h2 id="em-about-title">Where Flavour Meets Imagination</h2>
+              <p>We use fresh, local ingredients in every dish, and we take allergies seriously. Tell our team what you need and we will make your meal just right.</p>
+              <ul class="em-points">
+                <li>
+                      <span class="em-point-icon"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <path
+    d="M6 36h36M9 33a15 15 0 0 1 30 0Z"
+    stroke="currentColor"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <circle cx="24" cy="15" r="2.4" stroke="currentColor" stroke-width="2.2" />
+  <path
+    d="M17 9c0-2 2-2 2-4M24 8c0-2 2-2 2-4M31 9c0-2 2-2 2-4"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg></span>
+                      <div>
+                        <h3>Chef’s tasting nights</h3>
+                        <p>A seasonal menu served course by course, every Friday.</p>
+                      </div>
+                    </li><li>
+                      <span class="em-point-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span>
+                      <div>
+                        <h3>Catering for events</h3>
+                        <p>Booking our catering is easy. Message our events team.</p>
+                      </div>
+                    </li>
+              </ul>
+              <a class="em-button" href="#menu">See the menu</a>
+            </div>
+          </div>
+        </section>
+
+        <div class="em-marquee" aria-hidden="true">
+          <p>
+            <span>Fine dining</span><i>✽</i><span>Outdoor catering</span><i>✽</i><span>Banquet hall</span><i>✽</i><span>Private chef</span><i>✽</i><span>Grill nights</span><i>✽</i><span>Fine dining</span><i>✽</i><span>Outdoor catering</span><i>✽</i><span>Banquet hall</span><i>✽</i><span>Private chef</span><i>✽</i><span>Grill nights</span><i>✽</i>
+          </p>
+        </div>
+
+        <section class="em-section em-booking" aria-labelledby="em-booking-title">
+          <img
+    class="em-deco is-rings"
+    src="/eumasom-samples/designs/ember/art/rings.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap em-booking-row">
+            <div class="em-booking-copy">
+              <p class="em-eyebrow"><span>Private chef</span></p>
+              <h2 id="em-booking-title">Booking a private chef is easy. Just call or send a request</h2>
+              <p>From an intimate dinner at home to a party for fifty, our chefs cook in your space and leave it spotless.</p>
+              <ul class="em-checks">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Cuisines from local favourites to continental</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Menus planned with you, for any group size</li>
+              </ul>
+              <p class="em-request">
+                <span>Booking request</span>
+                <a href="tel:+2348012345678">+234 801 234 5678</a>
+              </p>
+              <a class="em-button" href="#reserve">Make a reservation</a>
+            </div>
+            <div class="em-booking-photos">
+              <figure data-lightbox>
+                    <img src="/eumasom-samples/designs/ember/reference/b1.webp" alt="" loading="lazy" />
+                  </figure><figure data-lightbox>
+                    <img src="/eumasom-samples/designs/ember/reference/b2.webp" alt="" loading="lazy" />
+                  </figure><figure data-lightbox>
+                    <img src="/eumasom-samples/designs/ember/reference/b3.webp" alt="" loading="lazy" />
+                  </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="em-section em-food" id="menu" aria-labelledby="em-food-title">
+          <img
+    class="em-deco is-chilli"
+    src="/eumasom-samples/designs/ember/art/chilli.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap">
+            <header class="em-heading">
+              <p class="em-eyebrow"><span>Best food menu</span></p>
+              <h2 id="em-food-title">Crafting Culinary Experiences Beyond Ordinary</h2>
+            </header>
+            <div class="em-tabs">
+              <input
+                    class="em-tab-input"
+                    type="radio"
+                    name="em-tab"
+                    id="em-tab-0"
+                    checked
+                  /><input
+                    class="em-tab-input"
+                    type="radio"
+                    name="em-tab"
+                    id="em-tab-1"
+                    
+                  /><input
+                    class="em-tab-input"
+                    type="radio"
+                    name="em-tab"
+                    id="em-tab-2"
+                    
+                  /><input
+                    class="em-tab-input"
+                    type="radio"
+                    name="em-tab"
+                    id="em-tab-3"
+                    
+                  /><input
+                    class="em-tab-input"
+                    type="radio"
+                    name="em-tab"
+                    id="em-tab-4"
+                    
+                  />
+              <div class="em-tab-row" role="presentation">
+                      <label class="em-tab" for="em-tab-0">
+                            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <path
+    d="M6 36h36M9 33a15 15 0 0 1 30 0Z"
+    stroke="currentColor"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <circle cx="24" cy="15" r="2.4" stroke="currentColor" stroke-width="2.2" />
+  <path
+    d="M17 9c0-2 2-2 2-4M24 8c0-2 2-2 2-4M31 9c0-2 2-2 2-4"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg><span>All</span>
+                          </label><label class="em-tab" for="em-tab-1">
+                            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+    <path
+      d="M8 20h26v8a11 11 0 0 1-11 11h-4A11 11 0 0 1 8 28Z M34 23h3a5 5 0 0 1 0 10h-4 M6 42h30"
+      stroke="currentColor"
+      stroke-width="2.2"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M16 15c0-3 3-3 3-6M23 15c0-3 3-3 3-6"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+    />
+  </svg><span>Breakfast</span>
+                          </label><label class="em-tab" for="em-tab-2">
+                            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+    <path
+      d="M6 22a12 9 0 0 1 24 0Z M6 26h24 M7 30h22l-2 6H9Z"
+      stroke="currentColor"
+      stroke-width="2.2"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M33 16h9l-2 26h-5Z M37 16l2-8"
+      stroke="currentColor"
+      stroke-width="2.2"
+      stroke-linejoin="round"
+    />
+  </svg><span>Lunch</span>
+                          </label><label class="em-tab" for="em-tab-3">
+                            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+    <path
+      d="M6 40h36M9 37a13 13 0 0 1 26 0"
+      stroke="currentColor"
+      stroke-width="2.2"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M37 37V22c0-4 2-7 4-9v24 M14 8v8a3 3 0 0 0 6 0V8 M17 16v8"
+      stroke="currentColor"
+      stroke-width="2.2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </svg><span>Dinner</span>
+                          </label><label class="em-tab" for="em-tab-4">
+                            <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+    <circle cx="24" cy="24" r="17" stroke="currentColor" stroke-width="2.2" />
+    <path d="M24 7v34M7 24h34M12 12l24 24M36 12 12 36" stroke="currentColor" stroke-width="1.6" />
+  </svg><span>Pizza</span>
+                          </label>
+                    </div>
+              <div class="em-panel" data-panel="0">
+                    <article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="0"
+    aria-label="See Chicken Suya Skewers in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m1.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Chicken Suya Skewers</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Grilled chicken and peppers with a smoky spice rub.</p>
+      <p class="em-price">₦9,500</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add Chicken Suya Skewers to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="1"
+    aria-label="See Steak and Wedges in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m2.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Steak and Wedges</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Grilled beef with potato wedges, salad and three dips.</p>
+      <p class="em-price">₦18,000</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="1"
+    data-testid="add-1"
+    aria-label="Add Steak and Wedges to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="2"
+    aria-label="See Spicy Pepperoni Pizza in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m3.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Spicy Pepperoni Pizza</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Stone-baked with pepperoni, olives and fresh basil.</p>
+      <p class="em-price">₦12,000</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="2"
+    
+    aria-label="Add Spicy Pepperoni Pizza to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="3"
+    aria-label="See Grill Sharing Board in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m4.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Grill Sharing Board</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Steak, wedges, vegetables and sauces to share.</p>
+      <p class="em-price">₦22,000</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="3"
+    
+    aria-label="Add Grill Sharing Board to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="4"
+    aria-label="See Chicken Penne in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m5.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Chicken Penne</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Penne in a rich tomato sauce with chicken and herbs.</p>
+      <p class="em-price">₦10,500</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="4"
+    
+    aria-label="Add Chicken Penne to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="5"
+    aria-label="See Chicken Egg Salad in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m6.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Chicken Egg Salad</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Crisp greens, grilled chicken, egg and a light dressing.</p>
+      <p class="em-price">₦8,500</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="5"
+    
+    aria-label="Add Chicken Egg Salad to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article>
+                  </div><div class="em-panel" data-panel="1">
+                    <article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="5"
+    aria-label="See Chicken Egg Salad in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m6.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Chicken Egg Salad</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Crisp greens, grilled chicken, egg and a light dressing.</p>
+      <p class="em-price">₦8,500</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="5"
+    
+    aria-label="Add Chicken Egg Salad to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="0"
+    aria-label="See Chicken Suya Skewers in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m1.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Chicken Suya Skewers</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Grilled chicken and peppers with a smoky spice rub.</p>
+      <p class="em-price">₦9,500</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add Chicken Suya Skewers to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article>
+                  </div><div class="em-panel" data-panel="2">
+                    <article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="4"
+    aria-label="See Chicken Penne in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m5.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Chicken Penne</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Penne in a rich tomato sauce with chicken and herbs.</p>
+      <p class="em-price">₦10,500</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="4"
+    
+    aria-label="Add Chicken Penne to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="5"
+    aria-label="See Chicken Egg Salad in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m6.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Chicken Egg Salad</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Crisp greens, grilled chicken, egg and a light dressing.</p>
+      <p class="em-price">₦8,500</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="5"
+    
+    aria-label="Add Chicken Egg Salad to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="0"
+    aria-label="See Chicken Suya Skewers in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m1.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Chicken Suya Skewers</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Grilled chicken and peppers with a smoky spice rub.</p>
+      <p class="em-price">₦9,500</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add Chicken Suya Skewers to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="2"
+    aria-label="See Spicy Pepperoni Pizza in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m3.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Spicy Pepperoni Pizza</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Stone-baked with pepperoni, olives and fresh basil.</p>
+      <p class="em-price">₦12,000</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="2"
+    
+    aria-label="Add Spicy Pepperoni Pizza to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article>
+                  </div><div class="em-panel" data-panel="3">
+                    <article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="1"
+    aria-label="See Steak and Wedges in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m2.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Steak and Wedges</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Grilled beef with potato wedges, salad and three dips.</p>
+      <p class="em-price">₦18,000</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="1"
+    data-testid="add-1"
+    aria-label="Add Steak and Wedges to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="3"
+    aria-label="See Grill Sharing Board in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m4.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Grill Sharing Board</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Steak, wedges, vegetables and sauces to share.</p>
+      <p class="em-price">₦22,000</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="3"
+    
+    aria-label="Add Grill Sharing Board to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="4"
+    aria-label="See Chicken Penne in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m5.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Chicken Penne</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Penne in a rich tomato sauce with chicken and herbs.</p>
+      <p class="em-price">₦10,500</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="4"
+    
+    aria-label="Add Chicken Penne to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article><article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="0"
+    aria-label="See Chicken Suya Skewers in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m1.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Chicken Suya Skewers</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Grilled chicken and peppers with a smoky spice rub.</p>
+      <p class="em-price">₦9,500</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add Chicken Suya Skewers to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article>
+                  </div><div class="em-panel" data-panel="4">
+                    <article class="em-dish">
+    <button
+    class="kit-view em-dish-photo"
+    type="button"
+    data-view="2"
+    aria-label="See Spicy Pepperoni Pizza in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m3.webp" alt="" loading="lazy" />
+  </button>
+    <div class="em-dish-copy">
+      <h3>Spicy Pepperoni Pizza</h3>
+      <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+      <p>Stone-baked with pepperoni, olives and fresh basil.</p>
+      <p class="em-price">₦12,000</p>
+      <button
+    class="em-button is-small"
+    type="button"
+    data-add="2"
+    
+    aria-label="Add Spicy Pepperoni Pizza to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+  </article>
+                  </div>
+            </div>
+            <p class="em-center"><a class="em-button" href="#all-products" data-catalog-open>View more</a></p>
+          </div>
+        </section>
+
+        <section class="em-reserve" id="reserve" aria-labelledby="em-reserve-title">
+          <img class="em-reserve-bg" src="/eumasom-samples/designs/ember/reference/room.webp" alt="" loading="lazy" />
+          <div class="em-wrap em-reserve-row">
+            <div class="em-reserve-copy">
+              <p class="em-eyebrow"><span>Reservation</span></p>
+              <h2 id="em-reserve-title">Elevating Food Experiences One Dish at a Time</h2>
+              <p>Our catering is available for weddings, office gatherings and more. We can shape the menu around your event, and our chefs are happy to make changes.</p>
+            </div>
+            <form class="em-form" data-preview-form>
+              <h3>Reserve a table</h3>
+              <label>
+                <span class="em-hidden">Full name</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.8"/><path d="M4.5 20.5c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/></svg>
+                <input type="text" placeholder="Full name" autocomplete="name" required />
+              </label>
+              <label>
+                <span class="em-hidden">Date</span>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8" />
+  <path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+</svg>
+                <input type="date" required />
+              </label>
+              <label>
+                <span class="em-hidden">Phone number</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+                <input type="tel" placeholder="Phone number" autocomplete="tel" required />
+              </label>
+              <label>
+                <span class="em-hidden">Email address</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg>
+                <input type="email" placeholder="Email address" autocomplete="email" />
+              </label>
+              <button class="em-button is-wide" type="submit">Reserve now</button>
+              <p class="kit-sent" data-sent role="status">Thank you. We will call you to confirm your table.</p>
+            </form>
+          </div>
+        </section>
+
+        <section class="em-section em-voices" aria-labelledby="em-voices-title">
+          <div class="em-wrap" data-carousel-root>
+            <header class="em-heading">
+              <p class="em-eyebrow"><span>Testimonials</span></p>
+              <h2 id="em-voices-title">Crafting Memories Through Exquisite Food</h2>
+            </header>
+            <div class="em-quote-row">
+              <button
+                      class="em-arrow"
+                      type="button"
+                      data-carousel-step="-1"
+                      aria-label="Previous"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+                    </button>
+              <div class="em-quotes" data-carousel tabindex="0">
+                <blockquote class="em-quote ">
+                      <img src="/eumasom-samples/designs/ember/reference/face.webp" alt="" loading="lazy" />
+                      <div>
+                        <span class="em-quote-mark"><svg viewBox="0 0 48 40" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M4 40V22C4 10 10 3 20 0l2 5c-6 3-9 8-9 14h9v21Zm24 0V22c0-12 6-19 16-22l2 5c-6 3-9 8-9 14h9v21Z"
+  />
+</svg></span>
+                        <footer>
+                          <strong>Tunde Bakare</strong>
+                          <span>Guest</span>
+                        </footer>
+                        <p>We came for a birthday dinner and stayed for hours. The steak was perfect, the staff were warm and the room felt special.</p>
+                        <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+                      </div>
+                    </blockquote><blockquote class="em-quote is-plain">
+                      
+                      <div>
+                        <span class="em-quote-mark"><svg viewBox="0 0 48 40" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M4 40V22C4 10 10 3 20 0l2 5c-6 3-9 8-9 14h9v21Zm24 0V22c0-12 6-19 16-22l2 5c-6 3-9 8-9 14h9v21Z"
+  />
+</svg></span>
+                        <footer>
+                          <strong>Amaka Obi</strong>
+                          <span>Guest</span>
+                        </footer>
+                        <p>The private chef service made our anniversary. Every course arrived beautifully and the kitchen was spotless after.</p>
+                        <p class="em-stars" aria-label="Rated 5 out of 5">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
+      </p>
+                      </div>
+                    </blockquote>
+              </div>
+              <button
+                      class="em-arrow"
+                      type="button"
+                      data-carousel-step="1"
+                      aria-label="Next"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+                    </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="em-section em-stories" aria-labelledby="em-stories-title">
+          <img
+    class="em-deco is-sushi"
+    src="/eumasom-samples/designs/ember/art/sushi.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+          <div class="em-wrap">
+            <header class="em-heading">
+              <p class="em-eyebrow"><span>Events</span></p>
+              <h2 id="em-stories-title">Passion for Food, Excellence in Every Bite</h2>
+            </header>
+            <ul class="em-cards">
+              <li class="em-card">
+                    <figure data-lightbox>
+                      <img src="/eumasom-samples/designs/ember/reference/n1.webp" alt="" loading="lazy" />
+                      <figcaption>Dinners</figcaption>
+                    </figure>
+                    <div class="em-card-body">
+                      <h3>Where every meal is a little adventure</h3>
+                      <p>We host groups of any size. Just give us a little notice.</p>
+                      <a href="#reserve" aria-label="Where every meal is a little adventure"
+                        ><span>Find out more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
+                      >
+                    </div>
+                  </li><li class="em-card">
+                    <figure data-lightbox>
+                      <img src="/eumasom-samples/designs/ember/reference/n2.webp" alt="" loading="lazy" />
+                      <figcaption>Parties</figcaption>
+                    </figure>
+                    <div class="em-card-body">
+                      <h3>Grill nights for friends and family</h3>
+                      <p>Skewers, wraps and sides cooked fresh for your guests.</p>
+                      <a href="#reserve" aria-label="Grill nights for friends and family"
+                        ><span>Find out more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
+                      >
+                    </div>
+                  </li><li class="em-card">
+                    <figure data-lightbox>
+                      <img src="/eumasom-samples/designs/ember/reference/n3.webp" alt="" loading="lazy" />
+                      <figcaption>Catering</figcaption>
+                    </figure>
+                    <div class="em-card-body">
+                      <h3>Pizza and platters for the office</h3>
+                      <p>Hot food delivered on time for meetings and launches.</p>
+                      <a href="#reserve" aria-label="Pizza and platters for the office"
+                        ><span>Find out more</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a
+                      >
+                    </div>
+                  </li>
+            </ul>
+          </div>
+        </section>
+
+        
+      </main>
+
+      <footer class="em-foot" id="contact">
+        <img
+    class="em-deco is-side-l"
+    src="/eumasom-samples/designs/ember/art/side-l.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  /> <img
+    class="em-deco is-side-r"
+    src="/eumasom-samples/designs/ember/art/side-r.webp"
+    alt=""
+    loading="lazy"
+    aria-hidden="true"
+  />
+        <div class="em-wrap em-foot-grid">
+          <div class="em-foot-brand">
+            <a class="em-brand" href="#top">
+              <span class="em-mark"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <path
+    d="M6 36h36M9 33a15 15 0 0 1 30 0Z"
+    stroke="currentColor"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <circle cx="24" cy="15" r="2.4" stroke="currentColor" stroke-width="2.2" />
+  <path
+    d="M17 9c0-2 2-2 2-4M24 8c0-2 2-2 2-4M31 9c0-2 2-2 2-4"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg></span>
+              <span class="em-brand-name">Ember House</span>
+            </a>
+            <p>A warm dining room in Lagos for long dinners, celebrations and food made with care.</p>
+          </div>
+          <nav aria-label="Quick links">
+            <h3>Quick links</h3>
+            <a href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Home</a><a href="#about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>About</a><a href="#all-products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Menu</a><a href="#reserve"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Reservation</a><a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Contact</a>
+          </nav>
+          <div>
+            <h3>Our services</h3>
+            <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Fine dining</p><p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Private chef</p><p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Outdoor catering</p><p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Office lunches</p><p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Banquet hall</p>
+          </div>
+          <div class="em-foot-picks">
+            <h3>Popular now</h3>
+            <div class="em-foot-pick">
+                  <button
+    class="kit-view em-foot-pick-photo"
+    type="button"
+    data-view="1"
+    aria-label="See Steak and Wedges in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m2.webp" alt="" loading="lazy" />
+  </button>
+                  <p><span>₦18,000</span><strong>Steak and Wedges</strong></p>
+                </div><div class="em-foot-pick">
+                  <button
+    class="kit-view em-foot-pick-photo"
+    type="button"
+    data-view="4"
+    aria-label="See Chicken Penne in full"
+  >
+    <img src="/eumasom-samples/designs/ember/reference/m5.webp" alt="" loading="lazy" />
+  </button>
+                  <p><span>₦10,500</span><strong>Chicken Penne</strong></p>
+                </div>
+          </div>
+        </div>
+        <div class="em-wrap em-foot-info">
+          <div>
+            <span class="em-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+            <div>
+              <h3>Location</h3>
+              <p>22 Admiralty Way, Lekki Phase 1, Lagos</p>
+            </div>
+          </div>
+          <div>
+            <span class="em-info-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8" />
+  <path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+</svg></span>
+            <div>
+              <h3>Opening hours</h3>
+              <p>Mon to Sat: 8am to 10pm</p><p>Sunday: Closed</p>
+            </div>
+          </div>
+          <div>
+            <span class="em-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+            <div>
+              <h3>Contact us</h3>
+              <p>hello@emberhouse.ng</p><p>+234 801 234 5678</p>
+              <p><a href="#contact">Chat with us</a></p>
+            </div>
+          </div>
+        </div>
+        <p class="em-foot-base">© 2026 Ember House. All rights reserved.</p>
+      </footer>
+    </div>
+    <dialog class="shop-viewer" data-viewer aria-label="Product photo">
+    <button class="shop-viewer-close" type="button" data-viewer-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button
+      class="shop-viewer-step is-prev"
+      type="button"
+      data-viewer-step="-1"
+      aria-label="Previous piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+    </button>
+    <figure>
+      <img src="" alt="" data-viewer-photo />
+      <figcaption>
+        <span><strong data-viewer-name></strong><em data-viewer-price></em></span>
+        <button class="shop-viewer-add viewer-add" type="button" data-viewer-add>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-viewer-add-label>Add to bag</span>
+  </button>
+      </figcaption>
+    </figure>
+    <button
+      class="shop-viewer-step is-next"
+      type="button"
+      data-viewer-step="1"
+      aria-label="Next piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+    </button>
+  </dialog> <dialog
+    class="catalog"
+    id="all-products"
+    data-catalog
+    aria-labelledby="catalog-title"
+  >
+    <header class="catalog-bar">
+      <button class="catalog-back" type="button" data-catalog-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span>Back to shop</span>
+      </button>
+      <p class="catalog-shop">Ember House</p>
+      <button class="catalog-bag" type="button" data-cart-open aria-label="Bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <div class="catalog-body">
+      <div class="catalog-head">
+        <div>
+          <h2 id="catalog-title">All products</h2>
+          <p>6 pieces. Tap a photo to see it in full.</p>
+        </div>
+        <div class="catalog-sort" role="group" aria-label="Sort products">
+          <button type="button" data-catalog-sort="featured" aria-pressed="true">Featured</button>
+          <button type="button" data-catalog-sort="low" aria-pressed="false">Lowest price</button>
+          <button type="button" data-catalog-sort="high" aria-pressed="false">Highest price</button>
+        </div>
+      </div>
+
+      <ul class="catalog-grid" data-catalog-grid>
+        <li
+              data-order="0"
+              data-price="9500"
+              style="--i: 0"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="0"
+                  aria-label="See Chicken Suya Skewers in full"
+                >
+                  <img src="/eumasom-samples/designs/ember/reference/m1.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="0"
+                  aria-label="Add Chicken Suya Skewers to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Chicken Suya Skewers</h3>
+              <p>$9500.00</p>
+            </li><li
+              data-order="1"
+              data-price="18000"
+              style="--i: 1"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="1"
+                  aria-label="See Steak and Wedges in full"
+                >
+                  <img src="/eumasom-samples/designs/ember/reference/m2.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="1"
+                  aria-label="Add Steak and Wedges to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Steak and Wedges</h3>
+              <p>$18000.00</p>
+            </li><li
+              data-order="2"
+              data-price="12000"
+              style="--i: 2"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="2"
+                  aria-label="See Spicy Pepperoni Pizza in full"
+                >
+                  <img src="/eumasom-samples/designs/ember/reference/m3.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="2"
+                  aria-label="Add Spicy Pepperoni Pizza to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Spicy Pepperoni Pizza</h3>
+              <p>$12000.00</p>
+            </li><li
+              data-order="3"
+              data-price="22000"
+              style="--i: 3"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="3"
+                  aria-label="See Grill Sharing Board in full"
+                >
+                  <img src="/eumasom-samples/designs/ember/reference/m4.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="3"
+                  aria-label="Add Grill Sharing Board to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Grill Sharing Board</h3>
+              <p>$22000.00</p>
+            </li><li
+              data-order="4"
+              data-price="10500"
+              style="--i: 4"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="4"
+                  aria-label="See Chicken Penne in full"
+                >
+                  <img src="/eumasom-samples/designs/ember/reference/m5.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="4"
+                  aria-label="Add Chicken Penne to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Chicken Penne</h3>
+              <p>$10500.00</p>
+            </li><li
+              data-order="5"
+              data-price="8500"
+              style="--i: 5"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="5"
+                  aria-label="See Chicken Egg Salad in full"
+                >
+                  <img src="/eumasom-samples/designs/ember/reference/m6.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="5"
+                  aria-label="Add Chicken Egg Salad to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Chicken Egg Salad</h3>
+              <p>$8500.00</p>
+            </li>
+      </ul>
+    </div>
+
+    <p class="catalog-toast" data-catalog-toast role="status" aria-live="polite">
+      <span data-catalog-toast-text>Added to your bag</span>
+      <button type="button" data-cart-open>View bag</button>
+    </p>
+  </dialog>
+    <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
+    <div class="shop-checkout-head">
+      <h2 id="checkout-title" data-checkout-title>Your bag</h2>
+      <button type="button" data-checkout-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="shop-checkout-body">
+      <section data-stage="1">
+        <ul class="plain shop-bag" data-bag></ul>
+      </section>
+      <section data-stage="2" hidden>
+        <p class="shop-hint">This is a preview. Nothing you type here is sent anywhere.</p>
+        <label>Full name<input type="text" autocomplete="off" value="Chiamaka Obi" /></label>
+        <label>Phone number<input type="tel" autocomplete="off" value="0803 000 0000" /></label>
+        <label
+          >Delivery address<input type="text" autocomplete="off" value="14 Admiralty Way, Lekki"
+        /></label>
+      </section>
+      <section data-stage="3" hidden>
+        <div class="shop-pay-options">
+          <button type="button" aria-pressed="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg> Card<small>Verve, Visa, Mastercard</small>
+          </button>
+          <button type="button" aria-pressed="false">
+            Bank transfer<small>Confirmed automatically</small>
+          </button>
+        </div>
+        <div class="shop-card-form" aria-hidden="true">
+          <span>Card number</span><strong>5399 •••• •••• 2041</strong> <span>Expiry</span
+          ><strong>08/28</strong>
+        </div>
+        <p class="shop-hint">Preview only: no payment is taken.</p>
+      </section>
+      <section data-stage="4" hidden>
+        <div class="shop-done">
+          <span class="shop-done-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+          <h3>Payment confirmed</h3>
+          <p data-order-ref></p>
+          <p class="shop-hint">
+            Confirmed by the bank, not a screenshot. Your receipt is on its way.
+          </p>
+        </div>
+      </section>
+      <dl class="shop-totals" data-totals></dl>
+    </div>
+    <div class="shop-checkout-foot">
+      <button class="shop-button" type="button" data-checkout-next data-testid="checkout-next">
+        Checkout
+      </button>
+    </div>
+  </dialog>
+    <script type="application/json" id="shop-data">
+      {"name":"Ember House","seed":"Ember House","delivery":4,"currency":"USD","items":[{"name":"Chicken Suya Skewers","price":9500,"example":false,"photo":"/eumasom-samples/designs/ember/reference/m1.webp"},{"name":"Steak and Wedges","price":18000,"example":false,"photo":"/eumasom-samples/designs/ember/reference/m2.webp"},{"name":"Spicy Pepperoni Pizza","price":12000,"example":false,"photo":"/eumasom-samples/designs/ember/reference/m3.webp"},{"name":"Grill Sharing Board","price":22000,"example":false,"photo":"/eumasom-samples/designs/ember/reference/m4.webp"},{"name":"Chicken Penne","price":10500,"example":false,"photo":"/eumasom-samples/designs/ember/reference/m5.webp"},{"name":"Chicken Egg Salad","price":8500,"example":false,"photo":"/eumasom-samples/designs/ember/reference/m6.webp"}]}
+    </script>
+      </body>
+    </html>
