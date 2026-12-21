@@ -1,0 +1,819 @@
+<!doctype html>
+    <html
+      lang="en-NG"
+      data-template="zest"
+      
+      data-kit
+      
+      class="no-js"
+    >
+      <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <!-- Kept out of search engines on every host, including ones that cannot send headers. -->
+        <meta name="robots" content="noindex, nofollow, noarchive" />
+        <title>Zest · design reference</title>
+        <meta name="description" content="The reference design for the Zest restaurant template." />
+        <meta name="theme-color" content="#17150f" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Zest · design reference" />
+        <meta property="og:description" content="The reference design for the Zest restaurant template." />
+        
+        
+        <link rel="icon" href="/eumasom-samples/assets/favicon.svg?v=9ffccbf7f7" type="image/svg+xml" />
+        <link rel="icon" href="/eumasom-samples/assets/favicon-32.png?v=99d11c6aa5" sizes="32x32" type="image/png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&amp;family=Raleway:wght@400;500;600;700&amp;display=swap"
+        />
+        <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/zest.css?v=a0fd5d26d6" />
+        
+        
+        <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
+        <script src="/eumasom-samples/assets/shop.js?v=4d0bd0bb30" defer></script>
+      </head>
+      <body>
+        
+    <div class="zs-page" id="top">
+      <header class="zs-head">
+        <div class="zs-wrap zs-head-row">
+          <a class="zs-brand" href="#top" aria-label="Sunny Plate, back to the top">
+            <span class="zs-tile"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="3" />
+  <circle cx="24" cy="24" r="4.5" stroke="currentColor" stroke-width="2.4" />
+  <path
+    d="M8 10v9a3 3 0 0 0 3 3v16M8 10v7M11 10v7M14 10v9a3 3 0 0 1-3 3M38 10c-3 2-4 6-4 10 0 3 2 4 4 4v14"
+    stroke="currentColor"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg></span>
+            <span class="zs-brand-name">Sunny Plate</span>
+          </a>
+          <nav class="zs-nav" aria-label="Main">
+            <a href="#top" class="is-current"
+                  >Home</a
+                ><a href="#about" class=""
+                  >About</a
+                ><a href="#services" class=""
+                  >Services</a
+                ><a href="#all-products" class=""
+                  >Menu</a
+                ><a href="#contact" class=""
+                  >Contact</a
+                >
+          </nav>
+          <div class="zs-head-end">
+            <button
+    class="zs-bag"
+    type="button"
+    data-cart-open
+    data-testid="cart-open"
+    aria-label="Bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="kit-count" data-cart-count>0</span>
+  </button>
+            <details class="zs-menu">
+              <summary class="zs-tile is-menu" aria-label="Open the menu"><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+</svg></summary>
+              <nav class="zs-menu-panel" aria-label="Menu">
+                <a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#all-products">Menu</a><a href="#contact">Contact</a>
+              </nav>
+            </details>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="zs-hero" aria-labelledby="zs-hero-title">
+          <div class="zs-hero-art " data-lightbox>
+            <img src="/eumasom-samples/designs/zest/reference/hero.webp" alt="" fetchpriority="high" />
+          </div>
+          <div class="zs-wrap zs-hero-copy">
+            <h1 id="zs-hero-title">Where the food’s as good as the root beer.</h1>
+            <p>Fresh breakfasts, big lunches and cosy dinners, cooked to order and served with a smile.</p>
+            <a class="zs-button is-solid" href="#all-products" data-catalog-open data-testid="hero-shop">Order now</a>
+            <div class="zs-hero-foot">
+              <p class="zs-social">
+                      <a
+                            href="https://www.facebook.com/"
+                            target="_blank"
+                            rel="noopener"
+                            aria-label="Facebook"
+                            ><svg viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      fill="currentColor"
+      d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V9c0-.6.4-1 1-1Z"
+    />
+  </svg></a
+                          ><a
+                            href="https://x.com/"
+                            target="_blank"
+                            rel="noopener"
+                            aria-label="Twitter"
+                            ><svg viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      fill="currentColor"
+      d="M22 6c-.7.3-1.5.6-2.3.7A4 4 0 0 0 21.4 4.5a8 8 0 0 1-2.5 1 4 4 0 0 0-6.9 3.6A11.4 11.4 0 0 1 3.7 4.9a4 4 0 0 0 1.2 5.4 4 4 0 0 1-1.8-.5 4 4 0 0 0 3.2 4 4 4 0 0 1-1.8.1 4 4 0 0 0 3.8 2.8A8 8 0 0 1 2 18.3 11.4 11.4 0 0 0 8.2 20c7.4 0 11.5-6.2 11.5-11.5v-.5C20.5 7.4 21.3 6.8 22 6Z"
+    />
+  </svg></a
+                          ><a
+                            href="https://www.linkedin.com/"
+                            target="_blank"
+                            rel="noopener"
+                            aria-label="LinkedIn"
+                            ><svg viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      fill="currentColor"
+      d="M5 3.5A2 2 0 1 1 5 7.5a2 2 0 0 1 0-4ZM3.3 9h3.4v11H3.3Zm5.6 0h3.3v1.5c.5-.9 1.7-1.8 3.4-1.8 3.6 0 4.2 2.3 4.2 5.4V20h-3.4v-5.2c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V20H8.9Z"
+    />
+  </svg></a
+                          >
+                    </p>
+              <p class="zs-count" aria-hidden="true"><span>01</span><i></i><span>05</span></p>
+            </div>
+          </div>
+        </section>
+
+        <section class="zs-about" id="about" aria-labelledby="zs-about-title">
+          <header class="zs-heading">
+            <h2 id="zs-about-title">About Our Restaurant</h2>
+            <p>A neighbourhood kitchen that cooks everything fresh, every single day.</p>
+          </header>
+          <div class="zs-about-row">
+            <div class="zs-about-art " data-lightbox>
+              <img src="/eumasom-samples/designs/zest/reference/bowl.webp" alt="" loading="lazy" />
+            </div>
+            <div class="zs-about-copy">
+              <p>Sunny Plate started as a small breakfast counter and grew into a full kitchen loved for honest, colourful food. Every bowl, plate and platter is made when you order it.</p><p>We buy from local farms and markets each morning, so the menu follows the season, and the flavours always taste like home.</p>
+              <a class="zs-button is-solid" href="#menu">See our menu</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="zs-services" id="services" aria-labelledby="zs-services-title">
+          <div class="zs-wrap">
+            <header class="zs-heading">
+              <h2 id="zs-services-title">Our Services</h2>
+              <p>Something for every craving, from crispy chicken to something sweet.</p>
+            </header>
+            <ul class="zs-service-grid ">
+              <li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/designs/zest/reference/i1.webp" alt="" loading="lazy" />
+                      <span>Chicken fry</span>
+                    </a>
+                  </li><li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/designs/zest/reference/i2.webp" alt="" loading="lazy" />
+                      <span>Burger</span>
+                    </a>
+                  </li><li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/designs/zest/reference/i3.webp" alt="" loading="lazy" />
+                      <span>Pizza</span>
+                    </a>
+                  </li><li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/designs/zest/reference/i4.webp" alt="" loading="lazy" />
+                      <span>Sandwich</span>
+                    </a>
+                  </li><li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/designs/zest/reference/i5.webp" alt="" loading="lazy" />
+                      <span>Dry cake</span>
+                    </a>
+                  </li><li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/designs/zest/reference/i6.webp" alt="" loading="lazy" />
+                      <span>Hot dog</span>
+                    </a>
+                  </li><li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/designs/zest/reference/i7.webp" alt="" loading="lazy" />
+                      <span>Popcorn</span>
+                    </a>
+                  </li><li>
+                    <a class="zs-service" href="#all-products" data-catalog-open>
+                      <img src="/eumasom-samples/designs/zest/reference/i8.webp" alt="" loading="lazy" />
+                      <span>Ice-cream</span>
+                    </a>
+                  </li>
+            </ul>
+            <p class="zs-center"><a class="zs-button is-solid" href="#all-products" data-catalog-open>View more</a></p>
+          </div>
+        </section>
+
+        <section class="zs-food" id="menu" aria-labelledby="zs-food-title">
+          <div class="zs-wrap">
+            <header class="zs-heading">
+              <h2 id="zs-food-title">Our Food Menu</h2>
+              <p>Pick a time of day and see what we are cooking.</p>
+            </header>
+            <div class="zs-tabs">
+              <input
+                    class="zs-tab-input"
+                    type="radio"
+                    name="zs-tab"
+                    id="zs-tab-0"
+                    checked
+                  /><input
+                    class="zs-tab-input"
+                    type="radio"
+                    name="zs-tab"
+                    id="zs-tab-1"
+                    
+                  /><input
+                    class="zs-tab-input"
+                    type="radio"
+                    name="zs-tab"
+                    id="zs-tab-2"
+                    
+                  />
+              <div class="zs-tab-row" role="presentation">
+                      <label class="zs-tab" for="zs-tab-0">Breakfast</label><label class="zs-tab" for="zs-tab-1">Lunch</label><label class="zs-tab" for="zs-tab-2">Dinner</label>
+                    </div>
+              <div class="zs-panel" data-panel="0">
+                    <article class="zs-dish ">
+    <div class="zs-dish-copy">
+      <h3>Garden Egg Bowl</h3>
+      <p>A sunny-side egg on crisp greens, cherry tomatoes and basil, finished with cracked pepper and olive oil.</p>
+      <p class="zs-price">$9.00</p>
+      <button
+    class="zs-button is-solid zs-dish-add"
+    type="button"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add Garden Egg Bowl to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+    <button
+    class="kit-view zs-dish-photo"
+    type="button"
+    data-view="0"
+    aria-label="See Garden Egg Bowl in full"
+  >
+    <img src="/eumasom-samples/designs/zest/reference/m1.webp" alt="" loading="lazy" />
+  </button>
+  </article><article class="zs-dish is-flipped">
+    <div class="zs-dish-copy">
+      <h3>Avocado Toast</h3>
+      <p>Seeded rye with ripe avocado, a soft-boiled egg and a squeeze of lime. Light, bright and filling.</p>
+      <p class="zs-price">$8.00</p>
+      <button
+    class="zs-button is-outline zs-dish-add"
+    type="button"
+    data-add="1"
+    data-testid="add-1"
+    aria-label="Add Avocado Toast to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+    <button
+    class="kit-view zs-dish-photo"
+    type="button"
+    data-view="1"
+    aria-label="See Avocado Toast in full"
+  >
+    <img src="/eumasom-samples/designs/zest/reference/m2.webp" alt="" loading="lazy" />
+  </button>
+  </article><article class="zs-dish ">
+    <div class="zs-dish-copy">
+      <h3>Smashed Egg Stack</h3>
+      <p>Toasted sourdough, mushrooms, smashed avocado and a runny egg with a little chilli.</p>
+      <p class="zs-price">$11.00</p>
+      <button
+    class="zs-button is-outline zs-dish-add"
+    type="button"
+    data-add="2"
+    
+    aria-label="Add Smashed Egg Stack to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+    <button
+    class="kit-view zs-dish-photo"
+    type="button"
+    data-view="2"
+    aria-label="See Smashed Egg Stack in full"
+  >
+    <img src="/eumasom-samples/designs/zest/reference/m3.webp" alt="" loading="lazy" />
+  </button>
+  </article>
+                  </div><div class="zs-panel" data-panel="1">
+                    <article class="zs-dish ">
+    <div class="zs-dish-copy">
+      <h3>Harvest Salad Bowl</h3>
+      <p>Roasted squash, avocado, peppers and herbs over fluffy rice with a lime dressing.</p>
+      <p class="zs-price">$12.00</p>
+      <button
+    class="zs-button is-solid zs-dish-add"
+    type="button"
+    data-add="4"
+    
+    aria-label="Add Harvest Salad Bowl to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+    <button
+    class="kit-view zs-dish-photo"
+    type="button"
+    data-view="4"
+    aria-label="See Harvest Salad Bowl in full"
+  >
+    <img src="/eumasom-samples/designs/zest/reference/bowl.webp" alt="" loading="lazy" />
+  </button>
+  </article><article class="zs-dish is-flipped">
+    <div class="zs-dish-copy">
+      <h3>Garden Egg Bowl</h3>
+      <p>A sunny-side egg on crisp greens, cherry tomatoes and basil, finished with cracked pepper and olive oil.</p>
+      <p class="zs-price">$9.00</p>
+      <button
+    class="zs-button is-outline zs-dish-add"
+    type="button"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add Garden Egg Bowl to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+    <button
+    class="kit-view zs-dish-photo"
+    type="button"
+    data-view="0"
+    aria-label="See Garden Egg Bowl in full"
+  >
+    <img src="/eumasom-samples/designs/zest/reference/m1.webp" alt="" loading="lazy" />
+  </button>
+  </article><article class="zs-dish ">
+    <div class="zs-dish-copy">
+      <h3>Fruit Breakfast Platter</h3>
+      <p>Fresh dragon fruit, mango, kiwi and berries with pancakes and honey, made to share.</p>
+      <p class="zs-price">$14.00</p>
+      <button
+    class="zs-button is-outline zs-dish-add"
+    type="button"
+    data-add="3"
+    
+    aria-label="Add Fruit Breakfast Platter to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+    <button
+    class="kit-view zs-dish-photo"
+    type="button"
+    data-view="3"
+    aria-label="See Fruit Breakfast Platter in full"
+  >
+    <img src="/eumasom-samples/designs/zest/reference/hero.webp" alt="" loading="lazy" />
+  </button>
+  </article>
+                  </div><div class="zs-panel" data-panel="2">
+                    <article class="zs-dish ">
+    <div class="zs-dish-copy">
+      <h3>Smashed Egg Stack</h3>
+      <p>Toasted sourdough, mushrooms, smashed avocado and a runny egg with a little chilli.</p>
+      <p class="zs-price">$11.00</p>
+      <button
+    class="zs-button is-solid zs-dish-add"
+    type="button"
+    data-add="2"
+    
+    aria-label="Add Smashed Egg Stack to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+    <button
+    class="kit-view zs-dish-photo"
+    type="button"
+    data-view="2"
+    aria-label="See Smashed Egg Stack in full"
+  >
+    <img src="/eumasom-samples/designs/zest/reference/m3.webp" alt="" loading="lazy" />
+  </button>
+  </article><article class="zs-dish is-flipped">
+    <div class="zs-dish-copy">
+      <h3>Harvest Salad Bowl</h3>
+      <p>Roasted squash, avocado, peppers and herbs over fluffy rice with a lime dressing.</p>
+      <p class="zs-price">$12.00</p>
+      <button
+    class="zs-button is-outline zs-dish-add"
+    type="button"
+    data-add="4"
+    
+    aria-label="Add Harvest Salad Bowl to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+    <button
+    class="kit-view zs-dish-photo"
+    type="button"
+    data-view="4"
+    aria-label="See Harvest Salad Bowl in full"
+  >
+    <img src="/eumasom-samples/designs/zest/reference/bowl.webp" alt="" loading="lazy" />
+  </button>
+  </article><article class="zs-dish ">
+    <div class="zs-dish-copy">
+      <h3>Avocado Toast</h3>
+      <p>Seeded rye with ripe avocado, a soft-boiled egg and a squeeze of lime. Light, bright and filling.</p>
+      <p class="zs-price">$8.00</p>
+      <button
+    class="zs-button is-outline zs-dish-add"
+    type="button"
+    data-add="1"
+    data-testid="add-1"
+    aria-label="Add Avocado Toast to bag"
+  >
+    <span>Order now</span>
+  </button>
+    </div>
+    <button
+    class="kit-view zs-dish-photo"
+    type="button"
+    data-view="1"
+    aria-label="See Avocado Toast in full"
+  >
+    <img src="/eumasom-samples/designs/zest/reference/m2.webp" alt="" loading="lazy" />
+  </button>
+  </article>
+                  </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="zs-band" aria-labelledby="zs-band-title">
+          <div class="zs-wrap zs-band-row">
+            <div class="zs-phone" aria-hidden="true">
+              <div class="zs-phone-screen">
+                <p class="zs-phone-top"><span></span>Sunny Plate<span></span></p>
+                <img src="/eumasom-samples/designs/zest/reference/m3.webp" alt="" loading="lazy" />
+                <p class="zs-phone-bar"><i></i><b>Order</b></p>
+                <img
+                  src="/eumasom-samples/designs/zest/reference/m2.webp"
+                  alt=""
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="zs-band-copy">
+              <h2 id="zs-band-title">Order From Sunny Plate in <strong>Seconds</strong></h2>
+              <p>See every dish and price, pay safely online and track your order. It is all one tap away on your phone.</p>
+              <div class="zs-band-actions">
+                <a class="zs-pill" href="#all-products" data-catalog-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span>Order online</span></a>
+                <a class="zs-pill" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg><span>Chat with us</span></a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        
+      </main>
+
+      <footer class="zs-foot" id="contact">
+        <div class="zs-wrap zs-foot-grid">
+          <div class="zs-foot-brand">
+            <span class="zs-foot-logo"><svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+  <circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="3" />
+  <circle cx="24" cy="24" r="4.5" stroke="currentColor" stroke-width="2.4" />
+  <path
+    d="M8 10v9a3 3 0 0 0 3 3v16M8 10v7M11 10v7M14 10v9a3 3 0 0 1-3 3M38 10c-3 2-4 6-4 10 0 3 2 4 4 4v14"
+    stroke="currentColor"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg></span>
+            <p class="zs-foot-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>41/2 Admiralty Way, Lekki, Lagos</p>
+            <p class="zs-foot-line">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>+234 801 234 5678<br />+234 809 876 5432<br /></span>
+                  </p>
+            <p class="zs-foot-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg><a href="#contact">Chat with us</a></p>
+          </div>
+          <nav aria-label="Useful links">
+            <h3>Useful links</h3>
+            <a href="#top">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#all-products">Menu</a><a href="#contact">Contact</a>
+          </nav>
+          <div>
+            <h3>Our services</h3>
+            <p>Home delivery</p><p>Office delivery</p><p>Events</p><p>Pickup</p>
+          </div>
+          <form class="zs-news" data-preview-form>
+            <h3>Subscribe for our newsletter</h3>
+            <label>
+              <span class="zs-hidden">Your email</span>
+              <input type="email" placeholder="Your email here" autocomplete="email" required />
+            </label>
+            <button class="zs-button is-solid is-square" type="submit">Subscribe</button>
+            <p class="kit-sent" data-sent role="status">Thank you. You are on the list.</p>
+          </form>
+        </div>
+        <div class="zs-wrap zs-foot-base">
+          <p class="zs-social">
+                  <a
+                        href="https://www.facebook.com/"
+                        target="_blank"
+                        rel="noopener"
+                        aria-label="Facebook"
+                        ><svg viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      fill="currentColor"
+      d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V9c0-.6.4-1 1-1Z"
+    />
+  </svg></a
+                      ><a
+                        href="https://x.com/"
+                        target="_blank"
+                        rel="noopener"
+                        aria-label="Twitter"
+                        ><svg viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      fill="currentColor"
+      d="M22 6c-.7.3-1.5.6-2.3.7A4 4 0 0 0 21.4 4.5a8 8 0 0 1-2.5 1 4 4 0 0 0-6.9 3.6A11.4 11.4 0 0 1 3.7 4.9a4 4 0 0 0 1.2 5.4 4 4 0 0 1-1.8-.5 4 4 0 0 0 3.2 4 4 4 0 0 1-1.8.1 4 4 0 0 0 3.8 2.8A8 8 0 0 1 2 18.3 11.4 11.4 0 0 0 8.2 20c7.4 0 11.5-6.2 11.5-11.5v-.5C20.5 7.4 21.3 6.8 22 6Z"
+    />
+  </svg></a
+                      ><a
+                        href="https://www.linkedin.com/"
+                        target="_blank"
+                        rel="noopener"
+                        aria-label="LinkedIn"
+                        ><svg viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      fill="currentColor"
+      d="M5 3.5A2 2 0 1 1 5 7.5a2 2 0 0 1 0-4ZM3.3 9h3.4v11H3.3Zm5.6 0h3.3v1.5c.5-.9 1.7-1.8 3.4-1.8 3.6 0 4.2 2.3 4.2 5.4V20h-3.4v-5.2c0-1.3 0-2.9-1.8-2.9s-2.1 1.4-2.1 2.8V20H8.9Z"
+    />
+  </svg></a
+                      >
+                </p>
+          <p>© 2026 Sunny Plate. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+    <dialog class="shop-viewer" data-viewer aria-label="Product photo">
+    <button class="shop-viewer-close" type="button" data-viewer-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button
+      class="shop-viewer-step is-prev"
+      type="button"
+      data-viewer-step="-1"
+      aria-label="Previous piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+    </button>
+    <figure>
+      <img src="" alt="" data-viewer-photo />
+      <figcaption>
+        <span><strong data-viewer-name></strong><em data-viewer-price></em></span>
+        <button class="shop-viewer-add viewer-add" type="button" data-viewer-add>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-viewer-add-label>Add to bag</span>
+  </button>
+      </figcaption>
+    </figure>
+    <button
+      class="shop-viewer-step is-next"
+      type="button"
+      data-viewer-step="1"
+      aria-label="Next piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+    </button>
+  </dialog> <dialog
+    class="catalog"
+    id="all-products"
+    data-catalog
+    aria-labelledby="catalog-title"
+  >
+    <header class="catalog-bar">
+      <button class="catalog-back" type="button" data-catalog-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span>Back to shop</span>
+      </button>
+      <p class="catalog-shop">Sunny Plate</p>
+      <button class="catalog-bag" type="button" data-cart-open aria-label="Bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <div class="catalog-body">
+      <div class="catalog-head">
+        <div>
+          <h2 id="catalog-title">All products</h2>
+          <p>5 pieces. Tap a photo to see it in full.</p>
+        </div>
+        <div class="catalog-sort" role="group" aria-label="Sort products">
+          <button type="button" data-catalog-sort="featured" aria-pressed="true">Featured</button>
+          <button type="button" data-catalog-sort="low" aria-pressed="false">Lowest price</button>
+          <button type="button" data-catalog-sort="high" aria-pressed="false">Highest price</button>
+        </div>
+      </div>
+
+      <ul class="catalog-grid" data-catalog-grid>
+        <li
+              data-order="0"
+              data-price="9"
+              style="--i: 0"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="0"
+                  aria-label="See Garden Egg Bowl in full"
+                >
+                  <img src="/eumasom-samples/designs/zest/reference/m1.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="0"
+                  aria-label="Add Garden Egg Bowl to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Garden Egg Bowl</h3>
+              <p>$9.00</p>
+            </li><li
+              data-order="1"
+              data-price="8"
+              style="--i: 1"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="1"
+                  aria-label="See Avocado Toast in full"
+                >
+                  <img src="/eumasom-samples/designs/zest/reference/m2.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="1"
+                  aria-label="Add Avocado Toast to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Avocado Toast</h3>
+              <p>$8.00</p>
+            </li><li
+              data-order="2"
+              data-price="11"
+              style="--i: 2"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="2"
+                  aria-label="See Smashed Egg Stack in full"
+                >
+                  <img src="/eumasom-samples/designs/zest/reference/m3.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="2"
+                  aria-label="Add Smashed Egg Stack to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Smashed Egg Stack</h3>
+              <p>$11.00</p>
+            </li><li
+              data-order="3"
+              data-price="14"
+              style="--i: 3"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="3"
+                  aria-label="See Fruit Breakfast Platter in full"
+                >
+                  <img src="/eumasom-samples/designs/zest/reference/hero.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="3"
+                  aria-label="Add Fruit Breakfast Platter to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Fruit Breakfast Platter</h3>
+              <p>$14.00</p>
+            </li><li
+              data-order="4"
+              data-price="12"
+              style="--i: 4"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="4"
+                  aria-label="See Harvest Salad Bowl in full"
+                >
+                  <img src="/eumasom-samples/designs/zest/reference/bowl.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="4"
+                  aria-label="Add Harvest Salad Bowl to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Harvest Salad Bowl</h3>
+              <p>$12.00</p>
+            </li>
+      </ul>
+    </div>
+
+    <p class="catalog-toast" data-catalog-toast role="status" aria-live="polite">
+      <span data-catalog-toast-text>Added to your bag</span>
+      <button type="button" data-cart-open>View bag</button>
+    </p>
+  </dialog>
+    <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
+    <div class="shop-checkout-head">
+      <h2 id="checkout-title" data-checkout-title>Your bag</h2>
+      <button type="button" data-checkout-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="shop-checkout-body">
+      <section data-stage="1">
+        <ul class="plain shop-bag" data-bag></ul>
+      </section>
+      <section data-stage="2" hidden>
+        <p class="shop-hint">This is a preview. Nothing you type here is sent anywhere.</p>
+        <label>Full name<input type="text" autocomplete="off" value="Chiamaka Obi" /></label>
+        <label>Phone number<input type="tel" autocomplete="off" value="0803 000 0000" /></label>
+        <label
+          >Delivery address<input type="text" autocomplete="off" value="14 Admiralty Way, Lekki"
+        /></label>
+      </section>
+      <section data-stage="3" hidden>
+        <div class="shop-pay-options">
+          <button type="button" aria-pressed="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg> Card<small>Verve, Visa, Mastercard</small>
+          </button>
+          <button type="button" aria-pressed="false">
+            Bank transfer<small>Confirmed automatically</small>
+          </button>
+        </div>
+        <div class="shop-card-form" aria-hidden="true">
+          <span>Card number</span><strong>5399 •••• •••• 2041</strong> <span>Expiry</span
+          ><strong>08/28</strong>
+        </div>
+        <p class="shop-hint">Preview only: no payment is taken.</p>
+      </section>
+      <section data-stage="4" hidden>
+        <div class="shop-done">
+          <span class="shop-done-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+          <h3>Payment confirmed</h3>
+          <p data-order-ref></p>
+          <p class="shop-hint">
+            Confirmed by the bank, not a screenshot. Your receipt is on its way.
+          </p>
+        </div>
+      </section>
+      <dl class="shop-totals" data-totals></dl>
+    </div>
+    <div class="shop-checkout-foot">
+      <button class="shop-button" type="button" data-checkout-next data-testid="checkout-next">
+        Checkout
+      </button>
+    </div>
+  </dialog>
+    <script type="application/json" id="shop-data">
+      {"name":"Sunny Plate","seed":"Sunny Plate","delivery":4,"currency":"USD","items":[{"name":"Garden Egg Bowl","price":9,"example":false,"photo":"/eumasom-samples/designs/zest/reference/m1.webp"},{"name":"Avocado Toast","price":8,"example":false,"photo":"/eumasom-samples/designs/zest/reference/m2.webp"},{"name":"Smashed Egg Stack","price":11,"example":false,"photo":"/eumasom-samples/designs/zest/reference/m3.webp"},{"name":"Fruit Breakfast Platter","price":14,"example":false,"photo":"/eumasom-samples/designs/zest/reference/hero.webp"},{"name":"Harvest Salad Bowl","price":12,"example":false,"photo":"/eumasom-samples/designs/zest/reference/bowl.webp"}]}
+    </script>
+      </body>
+    </html>
