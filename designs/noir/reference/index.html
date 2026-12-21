@@ -1,0 +1,800 @@
+<!doctype html>
+    <html
+      lang="en-NG"
+      data-template="noir"
+      
+      data-kit
+      
+      class="no-js"
+    >
+      <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <!-- Kept out of search engines on every host, including ones that cannot send headers. -->
+        <meta name="robots" content="noindex, nofollow, noarchive" />
+        <title>Noir · design reference</title>
+        <meta name="description" content="The reference design for the Noir restaurant template." />
+        <meta name="theme-color" content="#17150f" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Noir · design reference" />
+        <meta property="og:description" content="The reference design for the Noir restaurant template." />
+        
+        
+        <link rel="icon" href="/eumasom-samples/assets/favicon.svg?v=9ffccbf7f7" type="image/svg+xml" />
+        <link rel="icon" href="/eumasom-samples/assets/favicon-32.png?v=99d11c6aa5" sizes="32x32" type="image/png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&amp;family=Playfair+Display:wght@500;600&amp;display=swap"
+        />
+        <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/noir.css?v=d061623c60" />
+        
+        
+        <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
+        <script src="/eumasom-samples/assets/shop.js?v=4d0bd0bb30" defer></script>
+      </head>
+      <body>
+        
+    <div class="nr-page" id="top">
+      <div class="nr-top">
+        <header class="nr-header">
+          <div class="nr-wrap nr-header-row">
+            <a class="nr-brand" href="#top">Velvet Table</a>
+            <nav class="nr-nav" aria-label="Main">
+              <a href="#top" class="is-current"
+                    >Home</a
+                  ><a href="#all-products" class=""
+                    >Menu</a
+                  ><a href="#about" class=""
+                    >About us</a
+                  ><a href="#chefs" class=""
+                    >Chefs</a
+                  ><a href="#contact" class=""
+                    >Contact</a
+                  >
+            </nav>
+            <div class="nr-header-end">
+              <button
+    class="nr-bag"
+    type="button"
+    data-cart-open
+    data-testid="cart-open"
+    aria-label="Bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="kit-count" data-cart-count>0</span>
+  </button> <a class="nr-pill is-head" href="#all-products" data-catalog-open
+    ><span>Order now</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i></a
+  >
+              <details class="nr-menu">
+                <summary aria-label="Open the menu"><i></i><i></i><i></i></summary>
+                <nav aria-label="Menu">
+                  <a href="#top">Home</a><a href="#all-products">Menu</a><a href="#about">About us</a><a href="#chefs">Chefs</a><a href="#contact">Contact</a>
+                </nav>
+              </details>
+            </div>
+          </div>
+        </header>
+
+        <section class="nr-hero" aria-labelledby="nr-hero-title">
+          <div class="nr-wrap nr-hero-row">
+            <div class="nr-hero-copy">
+              <h1 id="nr-hero-title">
+                <span>Savor Every</span> <span>Moment with</span>
+                <em>Every Bite</em>
+              </h1>
+              <svg class="nr-doodle" viewBox="0 0 200 60" fill="none" aria-hidden="true">
+  <path
+    d="M2 22C30 4 70 0 96 8c18 6 22 22 8 26-14 4-26-8-18-20 12-16 52-18 82 0 10 6 18 14 24 24"
+    stroke="currentColor"
+    stroke-width="1.6"
+    stroke-linecap="round"
+  />
+  <path
+    d="M184 30l8 10-12 2"
+    stroke="currentColor"
+    stroke-width="1.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
+              <p>Fine dining made with passion, fresh ingredients and flavours you will remember.</p>
+              <p class="nr-actions">
+                <a class="nr-pill " href="#reserve"
+    ><span>Reserve your table</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i></a
+  >
+                <a class="nr-text-link" href="#all-products" data-catalog-open data-testid="hero-shop">See the menu</a>
+              </p>
+            </div>
+            <div class="nr-plate " data-lightbox>
+              <img src="/eumasom-samples/designs/noir/reference/hero.webp" alt="" fetchpriority="high" />
+            </div>
+            <ul class="nr-highlights">
+              <li>
+                    <span class="nr-hl-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span>
+                    <div>
+                      <h3>Special events</h3>
+                      <p>Let us bring luxury to your special day</p>
+                    </div>
+                  </li><li>
+                    <span class="nr-hl-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      fill="currentColor"
+      d="M3 17h18v2H3Zm1-1a8 8 0 0 1 16 0Zm6.5-9.6a1.5 1.5 0 1 1 3 0V7h-3Z"
+    />
+  </svg></span>
+                    <div>
+                      <h3>Chef’s experience</h3>
+                      <p>A front-row seat to the kitchen at work</p>
+                    </div>
+                  </li><li>
+                    <span class="nr-hl-icon"><svg viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      fill="currentColor"
+      d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3-1-3 0-6 1-9Zm0 11c-1 1-2 2-2 3.5a2 2 0 0 0 4 0c0-1.5-1-2.5-2-3.5Z"
+    />
+  </svg></span>
+                    <div>
+                      <h3>Sticky wings</h3>
+                      <p>Crispy, saucy wings with toasted sesame</p>
+                    </div>
+                  </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+
+      <main>
+        <section class="nr-section" id="dishes" aria-labelledby="nr-dishes-title">
+          <div class="nr-wrap" data-carousel-root>
+            <header class="nr-head-row">
+    <h2 id="nr-dishes-title">Indulge in Culinary Artistry</h2>
+    <p>Our finest plates, cooked to perfection by chefs who love what they do.</p>
+  </header>
+            <ul class="nr-dishes" data-carousel tabindex="0">
+              <li class="nr-dish">
+                    <button
+    class="kit-view nr-dish-photo"
+    type="button"
+    data-view="0"
+    aria-label="See Mushroom Farfalle in full"
+  >
+    <img src="/eumasom-samples/designs/noir/reference/d1.webp" alt="" loading="lazy" />
+  </button>
+                    <div class="nr-dish-card">
+                      <h3>Mushroom Farfalle</h3>
+                      <div class="nr-dish-price">
+                        <p>₦24,000</p>
+                        <label class="nr-fav">
+                          <input type="checkbox" id="nr-fav-0" />
+                          <span class="nr-hidden">Keep Mushroom Farfalle as a favourite</span>
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+                        </label>
+                      </div>
+                      <div class="nr-dish-foot">
+                        <button
+    class="nr-pill is-small"
+    type="button"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add Mushroom Farfalle to bag"
+  >
+    <i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i><span>Order now</span>
+  </button>
+                        <p class="nr-rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>5.0</p>
+                      </div>
+                    </div>
+                  </li><li class="nr-dish">
+                    <button
+    class="kit-view nr-dish-photo"
+    type="button"
+    data-view="1"
+    aria-label="See Prawn Jollof Risotto in full"
+  >
+    <img src="/eumasom-samples/designs/noir/reference/d2.webp" alt="" loading="lazy" />
+  </button>
+                    <div class="nr-dish-card">
+                      <h3>Prawn Jollof Risotto</h3>
+                      <div class="nr-dish-price">
+                        <p>₦32,000</p>
+                        <label class="nr-fav">
+                          <input type="checkbox" id="nr-fav-1" />
+                          <span class="nr-hidden">Keep Prawn Jollof Risotto as a favourite</span>
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+                        </label>
+                      </div>
+                      <div class="nr-dish-foot">
+                        <button
+    class="nr-pill is-small"
+    type="button"
+    data-add="1"
+    data-testid="add-1"
+    aria-label="Add Prawn Jollof Risotto to bag"
+  >
+    <i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i><span>Order now</span>
+  </button>
+                        <p class="nr-rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>4.9</p>
+                      </div>
+                    </div>
+                  </li><li class="nr-dish">
+                    <button
+    class="kit-view nr-dish-photo"
+    type="button"
+    data-view="2"
+    aria-label="See Green Crêpe Plate in full"
+  >
+    <img src="/eumasom-samples/designs/noir/reference/d3.webp" alt="" loading="lazy" />
+  </button>
+                    <div class="nr-dish-card">
+                      <h3>Green Crêpe Plate</h3>
+                      <div class="nr-dish-price">
+                        <p>₦15,000</p>
+                        <label class="nr-fav">
+                          <input type="checkbox" id="nr-fav-2" />
+                          <span class="nr-hidden">Keep Green Crêpe Plate as a favourite</span>
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+                        </label>
+                      </div>
+                      <div class="nr-dish-foot">
+                        <button
+    class="nr-pill is-small"
+    type="button"
+    data-add="2"
+    
+    aria-label="Add Green Crêpe Plate to bag"
+  >
+    <i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i><span>Order now</span>
+  </button>
+                        <p class="nr-rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>5.0</p>
+                      </div>
+                    </div>
+                  </li><li class="nr-dish">
+                    <button
+    class="kit-view nr-dish-photo"
+    type="button"
+    data-view="3"
+    aria-label="See Sticky Sesame Wings in full"
+  >
+    <img src="/eumasom-samples/designs/noir/reference/hero.webp" alt="" loading="lazy" />
+  </button>
+                    <div class="nr-dish-card">
+                      <h3>Sticky Sesame Wings</h3>
+                      <div class="nr-dish-price">
+                        <p>₦14,000</p>
+                        <label class="nr-fav">
+                          <input type="checkbox" id="nr-fav-3" />
+                          <span class="nr-hidden">Keep Sticky Sesame Wings as a favourite</span>
+                          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z"/></svg>
+                        </label>
+                      </div>
+                      <div class="nr-dish-foot">
+                        <button
+    class="nr-pill is-small"
+    type="button"
+    data-add="3"
+    
+    aria-label="Add Sticky Sesame Wings to bag"
+  >
+    <i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i><span>Order now</span>
+  </button>
+                        <p class="nr-rating"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>4.9</p>
+                      </div>
+                    </div>
+                  </li>
+            </ul>
+            <div class="nr-arrows">
+    <button type="button" data-carousel-step="-1" aria-label="Previous">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M20 12H4m6-6-6 6 6 6"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+    <button type="button" data-carousel-step="1" aria-label="Next">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M4 12h16m-6-6 6 6-6 6"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+  </div>
+          </div>
+        </section>
+
+        <section class="nr-section" id="about" aria-labelledby="nr-serving-title">
+          <div class="nr-wrap nr-split">
+            <div class="nr-split-copy">
+              <h2 id="nr-serving-title">Serving You Better</h2>
+              <p>We offer more than great food. From online orders to private dinners, every part of your visit is looked after.</p>
+              <ul class="nr-features">
+                <li><span><svg viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      fill="currentColor"
+      d="M7 2h1.5v6a1.5 1.5 0 0 0 1 1.4V22h-2V9.4A1.5 1.5 0 0 0 6 8V2h1v5.5h0V2Zm-3 0h1v6c0 .6.4 1 1 1V2M17 2c2 1 3 4 3 7s-1 4-2.5 4.4V22h-2V2Z"
+    />
+  </svg></span>Online orders</li><li><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></span>Spotless kitchen</li><li><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <rect x="4" y="5" width="16" height="15" rx="2" stroke="currentColor" stroke-width="2" />
+    <path d="M4 10h16M9 3v4M15 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+  </svg></span>Table reservation</li><li><span><svg viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      fill="currentColor"
+      d="M3 17h18v2H3Zm1-1a8 8 0 0 1 16 0Zm6.5-9.6a1.5 1.5 0 1 1 3 0V7h-3Z"
+    />
+  </svg></span>Expert chefs</li><li><span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="2" />
+    <path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+  </svg></span>Open late</li><li><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg></span>Private dining</li>
+              </ul>
+              <a class="nr-pill " href="#reserve"
+    ><span>Book a table</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i></a
+  >
+            </div>
+            <div class="nr-pair">
+              <figure class="is-small" data-lightbox>
+                <img src="/eumasom-samples/designs/noir/reference/s1.webp" alt="" loading="lazy" />
+              </figure>
+              <figure class="is-large" data-lightbox>
+                <img src="/eumasom-samples/designs/noir/reference/s2.webp" alt="" loading="lazy" />
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="nr-section" aria-labelledby="nr-luxury-title">
+          <div class="nr-wrap nr-split is-flipped">
+            <div class="nr-collage">
+              <figure class="is-0" data-lightbox>
+                    <img src="/eumasom-samples/designs/noir/reference/l1.webp" alt="" loading="lazy" />
+                  </figure><figure class="is-1" data-lightbox>
+                    <img src="/eumasom-samples/designs/noir/reference/l2.webp" alt="" loading="lazy" />
+                  </figure><figure class="is-2" data-lightbox>
+                    <img src="/eumasom-samples/designs/noir/reference/l3.webp" alt="" loading="lazy" />
+                  </figure>
+            </div>
+            <div class="nr-split-copy">
+              <h2 id="nr-luxury-title" class="is-large">Luxury dining starts here</h2>
+              <p>Whether it is a quiet dinner for two or a grand celebration, we are here to make it special.</p>
+              <a class="nr-pill " href="#reserve"
+    ><span>Book a table</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i></a
+  >
+            </div>
+          </div>
+        </section>
+
+        <section class="nr-section" id="chefs" aria-labelledby="nr-chefs-title">
+                <div class="nr-wrap" data-carousel-root>
+                  <header class="nr-head-row">
+    <h2 id="nr-chefs-title">Crafted by Experts</h2>
+    <p>Every dish begins with skill and passion. Meet the people who turn fresh ingredients into art.</p>
+  </header>
+                  <ul class="nr-row" data-carousel tabindex="0">
+                    <li class="nr-chef">
+                          <figure data-lightbox>
+                            <img src="/eumasom-samples/designs/noir/reference/c1.webp" alt="" loading="lazy" />
+                          </figure>
+                          <h3>Daniel Eze</h3>
+                        </li><li class="nr-chef">
+                          <figure data-lightbox>
+                            <img src="/eumasom-samples/designs/noir/reference/c2.webp" alt="" loading="lazy" />
+                          </figure>
+                          <h3>Ada Nwankwo</h3>
+                        </li><li class="nr-chef">
+                          <figure data-lightbox>
+                            <img src="/eumasom-samples/designs/noir/reference/c3.webp" alt="" loading="lazy" />
+                          </figure>
+                          <h3>Samuel Okon</h3>
+                        </li>
+                  </ul>
+                  <div class="nr-arrows">
+    <button type="button" data-carousel-step="-1" aria-label="Previous">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M20 12H4m6-6-6 6 6 6"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+    <button type="button" data-carousel-step="1" aria-label="Next">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M4 12h16m-6-6 6 6-6 6"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+  </div>
+                </div>
+              </section>
+        <section class="nr-section" aria-labelledby="nr-voices-title">
+                <div class="nr-wrap" data-carousel-root>
+                  <header class="nr-head-row">
+    <h2 id="nr-voices-title">Praise from Our Guests</h2>
+    <p>Kind words from people who have shared a table with us.</p>
+  </header>
+                  <ul class="nr-row" data-carousel tabindex="0">
+                    <li class="nr-quote">
+                          <div class="nr-quote-who">
+                            <img src="/eumasom-samples/designs/noir/reference/f1.webp" alt="" loading="lazy" />
+                            <p><strong>Sophia M.</strong><span>Food writer</span></p>
+                          </div>
+                          <blockquote>“A truly memorable evening. From the room to the plating, everything was flawless.”</blockquote>
+                        </li><li class="nr-quote">
+                          <div class="nr-quote-who">
+                            <img src="/eumasom-samples/designs/noir/reference/f2.webp" alt="" loading="lazy" />
+                            <p><strong>David L.</strong><span>Regular guest</span></p>
+                          </div>
+                          <blockquote>“Every bite was a delight. You can taste the care in every dish.”</blockquote>
+                        </li><li class="nr-quote">
+                          <div class="nr-quote-who">
+                            <img src="/eumasom-samples/designs/noir/reference/f3.webp" alt="" loading="lazy" />
+                            <p><strong>Ama R.</strong><span>Guest</span></p>
+                          </div>
+                          <blockquote>“Wonderful service, bold flavours and a room that makes you feel special.”</blockquote>
+                        </li>
+                  </ul>
+                  <div class="nr-arrows">
+    <button type="button" data-carousel-step="-1" aria-label="Previous">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M20 12H4m6-6-6 6 6 6"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+    <button type="button" data-carousel-step="1" aria-label="Next">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path
+          d="M4 12h16m-6-6 6 6-6 6"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </button>
+  </div>
+                </div>
+              </section>
+
+        <section class="nr-section" id="reserve" aria-labelledby="nr-reserve-title">
+          <div class="nr-wrap nr-reserve">
+            <figure class="nr-reserve-photo" data-lightbox>
+              <img src="/eumasom-samples/designs/noir/reference/table.webp" alt="" loading="lazy" />
+            </figure>
+            <form class="nr-form" data-preview-form>
+              <h2 id="nr-reserve-title">Reserve Your Table</h2>
+              <label class="is-wide">
+                <span>Your name</span>
+                <input type="text" placeholder="Full name" autocomplete="name" required />
+              </label>
+              <label class="is-wide">
+                <span>Phone number</span>
+                <input type="tel" placeholder="Your phone number" autocomplete="tel" required />
+              </label>
+              <label class="is-wide">
+                <span>Guests</span>
+                <select required>
+                  <option value="">How many seats would you like?</option>
+                  <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10+</option>
+                </select>
+              </label>
+              <label>
+                <span>Date</span>
+                <input type="date" required />
+              </label>
+              <label>
+                <span>Time</span>
+                <input type="time" required />
+              </label>
+              <button class="nr-confirm" type="submit">Confirm reservation</button>
+              <p class="kit-sent" data-sent role="status">Thank you. We will call you to confirm your table.</p>
+            </form>
+          </div>
+        </section>
+
+        <section class="nr-section" aria-labelledby="nr-closing-title">
+          <div class="nr-wrap">
+            <div class="nr-closing">
+              <img src="/eumasom-samples/designs/noir/reference/band.webp" alt="" loading="lazy" />
+              <div class="nr-closing-copy">
+                <h2 id="nr-closing-title">Let Flavour Lead the Way</h2>
+                <p>Reserve your table today and enjoy a taste that lingers.</p>
+                <a class="nr-pill " href="#reserve"
+    ><span>Book a table</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></i></a
+  >
+              </div>
+            </div>
+          </div>
+        </section>
+
+        
+      </main>
+
+      <footer class="nr-foot" id="contact">
+        <div class="nr-wrap nr-foot-grid">
+          <div class="nr-foot-brand">
+            <p class="nr-foot-name">Velvet Table</p>
+            <p>Where taste meets elegance</p>
+            <h3>Visit us</h3>
+                    <p class="nr-social">
+                      <a
+                            href="https://www.instagram.com/"
+                            target="_blank"
+                            rel="noopener"
+                            aria-label="Instagram"
+                            ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"/></svg></a
+                          >
+                    </p>
+          </div>
+          <nav aria-label="Velvet Table">
+            <h3>Velvet Table</h3>
+            <a href="#top">Home</a><a href="#all-products">Menu</a><a href="#about">About us</a><a href="#chefs">Chefs</a><a href="#contact">Contact</a>
+            <a href="#reserve">Reserve Your Table</a>
+          </nav>
+          <div class="nr-foot-contact">
+            <h3>Connect with us</h3>
+            <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>5 Bourdillon Road, Ikoyi, Lagos</span></p>
+            <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>+234 801 234 5678</span></p>
+            <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg><span>reservations@velvettable.ng</span></p>
+            <p><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="2" />
+    <path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+  </svg><span>Mon to Sun: 12pm to 11:30pm</span></p>
+            <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v10H9l-4 4z"/></svg><a href="#contact">Chat with us</a></p>
+          </div>
+        </div>
+        <div class="nr-wrap nr-foot-base">
+          <p>© 2026 Velvet Table. All rights reserved.</p>
+          <p>
+            <a href="#all-products" data-catalog-open>Order online</a> | <a href="#contact">Chat with us</a> |
+            <a href="#top">Back to top</a>
+          </p>
+        </div>
+      </footer>
+    </div>
+    <dialog class="shop-viewer" data-viewer aria-label="Product photo">
+    <button class="shop-viewer-close" type="button" data-viewer-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button
+      class="shop-viewer-step is-prev"
+      type="button"
+      data-viewer-step="-1"
+      aria-label="Previous piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+    </button>
+    <figure>
+      <img src="" alt="" data-viewer-photo />
+      <figcaption>
+        <span><strong data-viewer-name></strong><em data-viewer-price></em></span>
+        <button class="shop-viewer-add viewer-add" type="button" data-viewer-add>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-viewer-add-label>Add to bag</span>
+  </button>
+      </figcaption>
+    </figure>
+    <button
+      class="shop-viewer-step is-next"
+      type="button"
+      data-viewer-step="1"
+      aria-label="Next piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+    </button>
+  </dialog> <dialog
+    class="catalog"
+    id="all-products"
+    data-catalog
+    aria-labelledby="catalog-title"
+  >
+    <header class="catalog-bar">
+      <button class="catalog-back" type="button" data-catalog-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span>Back to shop</span>
+      </button>
+      <p class="catalog-shop">Velvet Table</p>
+      <button class="catalog-bag" type="button" data-cart-open aria-label="Bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <div class="catalog-body">
+      <div class="catalog-head">
+        <div>
+          <h2 id="catalog-title">All products</h2>
+          <p>4 pieces. Tap a photo to see it in full.</p>
+        </div>
+        <div class="catalog-sort" role="group" aria-label="Sort products">
+          <button type="button" data-catalog-sort="featured" aria-pressed="true">Featured</button>
+          <button type="button" data-catalog-sort="low" aria-pressed="false">Lowest price</button>
+          <button type="button" data-catalog-sort="high" aria-pressed="false">Highest price</button>
+        </div>
+      </div>
+
+      <ul class="catalog-grid" data-catalog-grid>
+        <li
+              data-order="0"
+              data-price="24000"
+              style="--i: 0"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="0"
+                  aria-label="See Mushroom Farfalle in full"
+                >
+                  <img src="/eumasom-samples/designs/noir/reference/d1.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="0"
+                  aria-label="Add Mushroom Farfalle to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Mushroom Farfalle</h3>
+              <p>$24000.00</p>
+            </li><li
+              data-order="1"
+              data-price="32000"
+              style="--i: 1"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="1"
+                  aria-label="See Prawn Jollof Risotto in full"
+                >
+                  <img src="/eumasom-samples/designs/noir/reference/d2.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="1"
+                  aria-label="Add Prawn Jollof Risotto to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Prawn Jollof Risotto</h3>
+              <p>$32000.00</p>
+            </li><li
+              data-order="2"
+              data-price="15000"
+              style="--i: 2"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="2"
+                  aria-label="See Green Crêpe Plate in full"
+                >
+                  <img src="/eumasom-samples/designs/noir/reference/d3.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="2"
+                  aria-label="Add Green Crêpe Plate to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Green Crêpe Plate</h3>
+              <p>$15000.00</p>
+            </li><li
+              data-order="3"
+              data-price="14000"
+              style="--i: 3"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="3"
+                  aria-label="See Sticky Sesame Wings in full"
+                >
+                  <img src="/eumasom-samples/designs/noir/reference/hero.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="3"
+                  aria-label="Add Sticky Sesame Wings to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Sticky Sesame Wings</h3>
+              <p>$14000.00</p>
+            </li>
+      </ul>
+    </div>
+
+    <p class="catalog-toast" data-catalog-toast role="status" aria-live="polite">
+      <span data-catalog-toast-text>Added to your bag</span>
+      <button type="button" data-cart-open>View bag</button>
+    </p>
+  </dialog>
+    <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
+    <div class="shop-checkout-head">
+      <h2 id="checkout-title" data-checkout-title>Your bag</h2>
+      <button type="button" data-checkout-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="shop-checkout-body">
+      <section data-stage="1">
+        <ul class="plain shop-bag" data-bag></ul>
+      </section>
+      <section data-stage="2" hidden>
+        <p class="shop-hint">This is a preview. Nothing you type here is sent anywhere.</p>
+        <label>Full name<input type="text" autocomplete="off" value="Chiamaka Obi" /></label>
+        <label>Phone number<input type="tel" autocomplete="off" value="0803 000 0000" /></label>
+        <label
+          >Delivery address<input type="text" autocomplete="off" value="14 Admiralty Way, Lekki"
+        /></label>
+      </section>
+      <section data-stage="3" hidden>
+        <div class="shop-pay-options">
+          <button type="button" aria-pressed="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg> Card<small>Verve, Visa, Mastercard</small>
+          </button>
+          <button type="button" aria-pressed="false">
+            Bank transfer<small>Confirmed automatically</small>
+          </button>
+        </div>
+        <div class="shop-card-form" aria-hidden="true">
+          <span>Card number</span><strong>5399 •••• •••• 2041</strong> <span>Expiry</span
+          ><strong>08/28</strong>
+        </div>
+        <p class="shop-hint">Preview only: no payment is taken.</p>
+      </section>
+      <section data-stage="4" hidden>
+        <div class="shop-done">
+          <span class="shop-done-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+          <h3>Payment confirmed</h3>
+          <p data-order-ref></p>
+          <p class="shop-hint">
+            Confirmed by the bank, not a screenshot. Your receipt is on its way.
+          </p>
+        </div>
+      </section>
+      <dl class="shop-totals" data-totals></dl>
+    </div>
+    <div class="shop-checkout-foot">
+      <button class="shop-button" type="button" data-checkout-next data-testid="checkout-next">
+        Checkout
+      </button>
+    </div>
+  </dialog>
+    <script type="application/json" id="shop-data">
+      {"name":"Velvet Table","seed":"Velvet Table","delivery":4,"currency":"USD","items":[{"name":"Mushroom Farfalle","price":24000,"example":false,"photo":"/eumasom-samples/designs/noir/reference/d1.webp"},{"name":"Prawn Jollof Risotto","price":32000,"example":false,"photo":"/eumasom-samples/designs/noir/reference/d2.webp"},{"name":"Green Crêpe Plate","price":15000,"example":false,"photo":"/eumasom-samples/designs/noir/reference/d3.webp"},{"name":"Sticky Sesame Wings","price":14000,"example":false,"photo":"/eumasom-samples/designs/noir/reference/hero.webp"}]}
+    </script>
+      </body>
+    </html>
