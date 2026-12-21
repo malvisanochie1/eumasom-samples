@@ -1,0 +1,986 @@
+<!doctype html>
+    <html
+      lang="en-NG"
+      data-template="stack"
+      
+      data-kit
+      
+      class="no-js"
+    >
+      <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <!-- Kept out of search engines on every host, including ones that cannot send headers. -->
+        <meta name="robots" content="noindex, nofollow, noarchive" />
+        <title>Stack · design reference</title>
+        <meta name="description" content="The reference design for the Stack burger shop template." />
+        <meta name="theme-color" content="#17150f" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Stack · design reference" />
+        <meta property="og:description" content="The reference design for the Stack burger shop template." />
+        
+        
+        <link rel="icon" href="/eumasom-samples/assets/favicon.svg?v=9ffccbf7f7" type="image/svg+xml" />
+        <link rel="icon" href="/eumasom-samples/assets/favicon-32.png?v=99d11c6aa5" sizes="32x32" type="image/png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&amp;family=Inter:wght@400;500;600&amp;family=Kanit:wght@500;600&amp;display=swap"
+        />
+        <link rel="stylesheet" href="/eumasom-samples/assets/demo.css?v=f20b0fcd77" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/shop.css?v=de71d339f1" />
+        <link rel="stylesheet" href="/eumasom-samples/assets/stack.css?v=8bba775064" />
+        
+        
+        <script src="/eumasom-samples/assets/demo.js?v=b49240b3c9" defer></script>
+        <script src="/eumasom-samples/assets/shop.js?v=4d0bd0bb30" defer></script>
+      </head>
+      <body>
+        
+    <div class="st-page" id="top">
+      <header class="st-head">
+        <div class="st-wrap st-head-row">
+          <a class="st-logo" href="#top" aria-label="Bunstack, back to the top"
+            >Bunstack</a
+          >
+          <nav class="st-nav" aria-label="Main">
+            <a href="#all-products">Menu</a><a href="#signature">Burgers</a><a href="#why">Why us</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+          </nav>
+          <div class="st-head-end">
+            <button
+    class="st-bag"
+    type="button"
+    data-cart-open
+    data-testid="cart-open"
+    aria-label="Bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="kit-count" data-cart-count>0</span>
+  </button>
+            <a class="st-button is-cream st-head-cta" href="#all-products" data-catalog-open>Order now</a>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="st-hero" aria-labelledby="st-hero-title">
+          <div class="st-hero-stage" style="--st-len: 12">
+            <h1 id="st-hero-title"><span>Crafted</span><span>Burgers</span><span>With Premium</span><span>Taste</span></h1>
+            <div class="st-hero-art " data-lightbox>
+              <img src="/eumasom-samples/designs/stack/reference/hero.webp" alt="" fetchpriority="high" />
+            </div>
+            <a class="st-badge st-hero-badge" href="#all-products" data-catalog-open data-testid="hero-shop"
+              ><svg class="st-badge-ring" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <path id="st-hero-ring" d="M50 50m-36 0a36 36 0 1 1 72 0a36 36 0 1 1-72 0" />
+      </defs>
+      <text><textPath href="#st-hero-ring" textLength="224">Order now · Order now · </textPath></text>
+    </svg>
+    <span class="st-badge-core"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <path
+    d="M4 8a2 2 0 0 0 2-2h12a2 2 0 0 0 2 2v8a2 2 0 0 0-2 2H6a2 2 0 0 0-2-2Z"
+    stroke="currentColor"
+    stroke-width="1.8"
+    stroke-linejoin="round"
+  />
+  <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+</svg></span><span
+                class="st-visually-hidden"
+                >Order now</span
+              ></a
+            >
+          </div>
+          <div class="st-hero-foot">
+            <svg class="st-cloud is-hero" viewBox="0 0 1440 300" aria-hidden="true">
+    <ellipse cx="720" cy="150" rx="760" ry="72" />
+    <rect x="356" y="0" width="728" height="300" rx="150" />
+  </svg>
+            <div class="st-ticker" aria-label="Flat 20% off on your first visit, Bunstack, One bite addicted, Burgers, Tasty, Super juicy">
+              <div class="st-ticker-track" aria-hidden="true">
+                <span>Flat 20% off on your first visit</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Bunstack</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>One bite addicted</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Burgers</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Tasty</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Super juicy</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Flat 20% off on your first visit</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Bunstack</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>One bite addicted</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Burgers</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Tasty</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg><span>Super juicy</span><svg viewBox="0 0 24 24" aria-hidden="true">
+  <path
+    fill="currentColor"
+    d="M12 2c.6 4.4 1.7 6.3 3.2 7.2 1.5.9 3.6 1.2 6.8 2.8-3.2 1.6-5.3 1.9-6.8 2.8C13.7 15.7 12.6 17.6 12 22c-.6-4.4-1.7-6.3-3.2-7.2C7.3 13.9 5.2 13.6 2 12c3.2-1.6 5.3-1.9 6.8-2.8C10.3 8.3 11.4 6.4 12 2Z"
+  />
+</svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="st-signature" id="signature" aria-labelledby="st-sig-title">
+          <div class="st-wrap">
+            <header class="st-heading">
+              <h2 id="st-sig-title">Our Signature Burgers</h2>
+              <p>Discover our most-loved burgers, crafted with premium ingredients and bold flavours that keep customers coming back for more.</p>
+            </header>
+            <div class="st-sig-row">
+              <article class="st-sig ">
+    <div class="st-sig-art">
+      <span class="st-sig-arch"></span>
+      <button
+    class="kit-view st-sig-photo"
+    type="button"
+    data-view="0"
+    aria-label="See Cheese Lava Beast in full"
+  >
+    <img src="/eumasom-samples/designs/stack/reference/b1.webp" alt="" loading="lazy" />
+  </button>
+      <span class="st-badge is-small">
+        <svg class="st-badge-ring" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <path id="st-sig-ring-0" d="M50 50m-36 0a36 36 0 1 1 72 0a36 36 0 1 1-72 0" />
+      </defs>
+      <text><textPath href="#st-sig-ring-0" textLength="224">Number One · Our favourite · </textPath></text>
+    </svg>
+    <span class="st-badge-core"><b>1</b></span>
+      </span>
+    </div>
+    <div class="st-pill">
+      <h3>Cheese Lava Beast</h3>
+      <button
+    class="st-add"
+    type="button"
+    data-add="0"
+    data-testid="add-0"
+    aria-label="Add Cheese Lava Beast to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+    </div>
+    <p class="st-sig-price">$14.00</p>
+  </article><article class="st-sig ">
+    <div class="st-sig-art">
+      <span class="st-sig-arch"></span>
+      <button
+    class="kit-view st-sig-photo"
+    type="button"
+    data-view="1"
+    aria-label="See Ultimate Drip Stack in full"
+  >
+    <img src="/eumasom-samples/designs/stack/reference/b2.webp" alt="" loading="lazy" />
+  </button>
+      <span class="st-badge is-small">
+        <svg class="st-badge-ring" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <path id="st-sig-ring-1" d="M50 50m-36 0a36 36 0 1 1 72 0a36 36 0 1 1-72 0" />
+      </defs>
+      <text><textPath href="#st-sig-ring-1" textLength="224">Number Two · Our favourite · </textPath></text>
+    </svg>
+    <span class="st-badge-core"><b>2</b></span>
+      </span>
+    </div>
+    <div class="st-pill">
+      <h3>Ultimate Drip Stack</h3>
+      <button
+    class="st-add"
+    type="button"
+    data-add="1"
+    data-testid="add-1"
+    aria-label="Add Ultimate Drip Stack to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+    </div>
+    <p class="st-sig-price">$16.00</p>
+  </article><article class="st-sig ">
+    <div class="st-sig-art">
+      <span class="st-sig-arch"></span>
+      <button
+    class="kit-view st-sig-photo"
+    type="button"
+    data-view="2"
+    aria-label="See Smoky Black Bun in full"
+  >
+    <img src="/eumasom-samples/designs/stack/reference/b3.webp" alt="" loading="lazy" />
+  </button>
+      <span class="st-badge is-small">
+        <svg class="st-badge-ring" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <path id="st-sig-ring-2" d="M50 50m-36 0a36 36 0 1 1 72 0a36 36 0 1 1-72 0" />
+      </defs>
+      <text><textPath href="#st-sig-ring-2" textLength="224">Number Three · Our favourite · </textPath></text>
+    </svg>
+    <span class="st-badge-core"><b>3</b></span>
+      </span>
+    </div>
+    <div class="st-pill">
+      <h3>Smoky Black Bun</h3>
+      <button
+    class="st-add"
+    type="button"
+    data-add="2"
+    
+    aria-label="Add Smoky Black Bun to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+    </div>
+    <p class="st-sig-price">$15.00</p>
+  </article>
+            </div>
+            <p class="st-center">
+              <a class="st-button is-cream" href="#all-products" data-catalog-open>Get your burger</a>
+            </p>
+          </div>
+        </section>
+
+        <section class="st-why" id="why" aria-labelledby="st-why-title">
+          <svg
+    class="st-edge is-top"
+    viewBox="0 0 1440 120"
+    preserveAspectRatio="none"
+    aria-hidden="true"
+  >
+    <path
+      d="M0 120V96C0 70 18 54 60 52l260-6c30-1 42-10 54-24C394 6 418 0 470 0h500c52 0 76 6 96 22 12 14 24 23 54 24l260 6c42 2 60 18 60 44v24Z"
+    />
+  </svg>
+          <div class="st-why-body">
+            <div class="st-wrap">
+              <div class="st-why-head">
+                <h2 id="st-why-title">Why People Love Our Burgers</h2>
+                <p>We don’t just make burgers, we craft unforgettable flavours using premium ingredients, bold recipes and perfectly grilled patties in every bite.</p>
+              </div>
+              <div class="st-why-row">
+                <div class="st-why-art">
+                  <svg class="st-leaf is-a" viewBox="0 0 80 60" aria-hidden="true">
+    <defs>
+      <linearGradient id="st-leaf-is-a" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8fd14f" />
+        <stop offset="1" stop-color="#2f8a1f" />
+      </linearGradient>
+    </defs>
+    <path d="M4 52C10 22 34 4 76 6 70 40 44 58 4 52Z" fill="url(#st-leaf-is-a)" />
+    <path
+      d="M6 50C26 38 44 26 70 10"
+      stroke="#c9f09a"
+      stroke-width="1.6"
+      fill="none"
+      stroke-linecap="round"
+      opacity="0.7"
+    />
+  </svg> <svg class="st-leaf is-b" viewBox="0 0 80 60" aria-hidden="true">
+    <defs>
+      <linearGradient id="st-leaf-is-b" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8fd14f" />
+        <stop offset="1" stop-color="#2f8a1f" />
+      </linearGradient>
+    </defs>
+    <path d="M4 52C10 22 34 4 76 6 70 40 44 58 4 52Z" fill="url(#st-leaf-is-b)" />
+    <path
+      d="M6 50C26 38 44 26 70 10"
+      stroke="#c9f09a"
+      stroke-width="1.6"
+      fill="none"
+      stroke-linecap="round"
+      opacity="0.7"
+    />
+  </svg> <svg class="st-tomato is-a" viewBox="0 0 100 100" aria-hidden="true">
+    <circle cx="50" cy="50" r="47" fill="#e5412b" />
+    <circle cx="50" cy="50" r="40" fill="#f2603f" />
+    <g fill="#e3472f">
+      <path d="M50 18c6 0 9 10 0 24-9-14-6-24 0-24Z" />
+      <path d="M50 82c6 0 9-10 0-24-9 14-6 24 0 24Z" />
+      <path d="M18 50c0-6 10-9 24 0-14 9-24 6-24 0Z" />
+      <path d="M82 50c0-6-10-9-24 0 14 9 24 6 24 0Z" />
+    </g>
+    <g fill="#ffd48a">
+      <ellipse cx="38" cy="36" rx="3" ry="4.5" transform="rotate(-40 38 36)" />
+      <ellipse cx="62" cy="36" rx="3" ry="4.5" transform="rotate(40 62 36)" />
+      <ellipse cx="38" cy="64" rx="3" ry="4.5" transform="rotate(40 38 64)" />
+      <ellipse cx="62" cy="64" rx="3" ry="4.5" transform="rotate(-40 62 64)" />
+    </g>
+    <circle cx="50" cy="50" r="6" fill="#f7845f" />
+  </svg> <svg class="st-tomato is-b" viewBox="0 0 100 100" aria-hidden="true">
+    <circle cx="50" cy="50" r="47" fill="#e5412b" />
+    <circle cx="50" cy="50" r="40" fill="#f2603f" />
+    <g fill="#e3472f">
+      <path d="M50 18c6 0 9 10 0 24-9-14-6-24 0-24Z" />
+      <path d="M50 82c6 0 9-10 0-24-9 14-6 24 0 24Z" />
+      <path d="M18 50c0-6 10-9 24 0-14 9-24 6-24 0Z" />
+      <path d="M82 50c0-6-10-9-24 0 14 9 24 6 24 0Z" />
+    </g>
+    <g fill="#ffd48a">
+      <ellipse cx="38" cy="36" rx="3" ry="4.5" transform="rotate(-40 38 36)" />
+      <ellipse cx="62" cy="36" rx="3" ry="4.5" transform="rotate(40 62 36)" />
+      <ellipse cx="38" cy="64" rx="3" ry="4.5" transform="rotate(40 38 64)" />
+      <ellipse cx="62" cy="64" rx="3" ry="4.5" transform="rotate(-40 62 64)" />
+    </g>
+    <circle cx="50" cy="50" r="6" fill="#f7845f" />
+  </svg>
+                  <div class="st-why-photo " data-lightbox>
+                    <img src="/eumasom-samples/designs/stack/reference/why.webp" alt="" loading="lazy" />
+                  </div>
+                  <svg class="st-leaf is-c" viewBox="0 0 80 60" aria-hidden="true">
+    <defs>
+      <linearGradient id="st-leaf-is-c" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8fd14f" />
+        <stop offset="1" stop-color="#2f8a1f" />
+      </linearGradient>
+    </defs>
+    <path d="M4 52C10 22 34 4 76 6 70 40 44 58 4 52Z" fill="url(#st-leaf-is-c)" />
+    <path
+      d="M6 50C26 38 44 26 70 10"
+      stroke="#c9f09a"
+      stroke-width="1.6"
+      fill="none"
+      stroke-linecap="round"
+      opacity="0.7"
+    />
+  </svg> <svg class="st-leaf is-d" viewBox="0 0 80 60" aria-hidden="true">
+    <defs>
+      <linearGradient id="st-leaf-is-d" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8fd14f" />
+        <stop offset="1" stop-color="#2f8a1f" />
+      </linearGradient>
+    </defs>
+    <path d="M4 52C10 22 34 4 76 6 70 40 44 58 4 52Z" fill="url(#st-leaf-is-d)" />
+    <path
+      d="M6 50C26 38 44 26 70 10"
+      stroke="#c9f09a"
+      stroke-width="1.6"
+      fill="none"
+      stroke-linecap="round"
+      opacity="0.7"
+    />
+  </svg>
+                </div>
+                <ul class="st-points">
+                  <li>
+                        <h3><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path
+      d="M4 10a8 5 0 0 1 16 0Z M3 14h18 M5 17h14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2Z"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linejoin="round"
+    />
+  </svg>Fresh and premium</h3>
+                        <p>We carefully select fresh, high-quality ingredients every day, from premium beef patties and crisp vegetables to soft, freshly baked buns.</p>
+                      </li><li>
+                        <h3><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <rect x="3" y="5" width="18" height="14" rx="1.5" stroke="currentColor" stroke-width="1.7" />
+    <path d="M3 10h18M3 14h18M9 5v14M15 5v14" stroke="currentColor" stroke-width="1.7" />
+  </svg>Perfectly grilled every time</h3>
+                        <p>Each burger is grilled with care to lock in the juices and give it a delicious smoky aroma.</p>
+                      </li><li>
+                        <h3><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path
+      d="M13 2 4 14h7l-1 8 9-12h-7Z"
+      stroke="currentColor"
+      stroke-width="1.7"
+      stroke-linejoin="round"
+    />
+  </svg>Fast &amp; friendly service</h3>
+                        <p>Enjoy quick preparation without compromising quality, served by a team that cares about your experience.</p>
+                      </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <svg
+    class="st-edge is-bottom"
+    viewBox="0 0 1440 120"
+    preserveAspectRatio="none"
+    aria-hidden="true"
+  >
+    <path
+      d="M0 120V96C0 70 18 54 60 52l260-6c30-1 42-10 54-24C394 6 418 0 470 0h500c52 0 76 6 96 22 12 14 24 23 54 24l260 6c42 2 60 18 60 44v24Z"
+    />
+  </svg>
+        </section>
+
+        <section class="st-preview" id="menu-preview" aria-labelledby="st-preview-title">
+          <div class="st-wrap">
+            <header class="st-heading">
+              <h2 id="st-preview-title">Menu Preview</h2>
+              <p>A taste of what is cooking: burgers, crispy sides and ice-cold drinks.</p>
+            </header>
+            <div class="st-preview-row">
+              <article class="st-circle ">
+                    <button
+    class="kit-view st-circle-photo"
+    type="button"
+    data-view="3"
+    aria-label="See Fries &amp; Sides in full"
+  >
+    <img src="/eumasom-samples/designs/stack/reference/m1.webp" alt="" loading="lazy" />
+  </button>
+                    <div class="st-pill is-small">
+                      <h3>Fries &amp; Sides</h3>
+                      <button
+    class="st-add"
+    type="button"
+    data-add="3"
+    
+    aria-label="Add Fries &amp; Sides to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+                    </div>
+                  </article><article class="st-circle is-lit">
+                    <button
+    class="kit-view st-circle-photo"
+    type="button"
+    data-view="4"
+    aria-label="See Burger in full"
+  >
+    <img src="/eumasom-samples/designs/stack/reference/m2.webp" alt="" loading="lazy" />
+  </button>
+                    <div class="st-pill is-small">
+                      <h3>Burger</h3>
+                      <button
+    class="st-add"
+    type="button"
+    data-add="4"
+    
+    aria-label="Add Burger to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+                    </div>
+                  </article><article class="st-circle ">
+                    <button
+    class="kit-view st-circle-photo"
+    type="button"
+    data-view="5"
+    aria-label="See Drink in full"
+  >
+    <img src="/eumasom-samples/designs/stack/reference/m3.webp" alt="" loading="lazy" />
+  </button>
+                    <div class="st-pill is-small">
+                      <h3>Drink</h3>
+                      <button
+    class="st-add"
+    type="button"
+    data-add="5"
+    
+    aria-label="Add Drink to bag"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+  </button>
+                    </div>
+                  </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="st-voices" id="reviews" aria-labelledby="st-voices-title">
+          <div class="st-wrap st-voices-inner" data-carousel-root>
+            <h2 id="st-voices-title">What Our Customers Say</h2>
+            <figure class="st-voices-photo" data-lightbox>
+              <img src="/eumasom-samples/designs/stack/reference/review.webp" alt="" loading="lazy" />
+            </figure>
+            <div class="st-quotes" data-carousel tabindex="0">
+              <blockquote class="st-quote">
+                    <p>“Hands down the best burger in town! The patties are super juicy and the cheese melts perfectly. I’m officially addicted.”</p>
+                    <footer>Daniel Okafor</footer>
+                  </blockquote><blockquote class="st-quote">
+                    <p>“The Smoky Black Bun is unreal. Crispy fries, cold drinks and the friendliest team. We come back every weekend.”</p>
+                    <footer>Amaka Eze</footer>
+                  </blockquote>
+            </div>
+            <div class="st-arrows">
+                    <button type="button" data-carousel-step="-1" aria-label="Previous">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+                    </button>
+                    <button type="button" data-carousel-step="1" aria-label="Next">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+                    </button>
+                  </div>
+          </div>
+        </section>
+
+        
+
+        <section class="st-visit" id="contact" aria-labelledby="st-visit-title">
+          <svg
+    class="st-edge is-top"
+    viewBox="0 0 1440 120"
+    preserveAspectRatio="none"
+    aria-hidden="true"
+  >
+    <path
+      d="M0 120V96C0 70 18 54 60 52l260-6c30-1 42-10 54-24C394 6 418 0 470 0h500c52 0 76 6 96 22 12 14 24 23 54 24l260 6c42 2 60 18 60 44v24Z"
+    />
+  </svg>
+          <div class="st-visit-body">
+            <div class="st-wrap">
+              <header class="st-heading is-dark">
+                <h2 id="st-visit-title">Come Enjoy With Us</h2>
+                <p>Come enjoy juicy handcrafted burgers made with premium ingredients, served hot and fresh in a comfortable, welcoming space.</p>
+              </header>
+              <div class="st-visit-stage">
+                <svg class="st-leaf is-e" viewBox="0 0 80 60" aria-hidden="true">
+    <defs>
+      <linearGradient id="st-leaf-is-e" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8fd14f" />
+        <stop offset="1" stop-color="#2f8a1f" />
+      </linearGradient>
+    </defs>
+    <path d="M4 52C10 22 34 4 76 6 70 40 44 58 4 52Z" fill="url(#st-leaf-is-e)" />
+    <path
+      d="M6 50C26 38 44 26 70 10"
+      stroke="#c9f09a"
+      stroke-width="1.6"
+      fill="none"
+      stroke-linecap="round"
+      opacity="0.7"
+    />
+  </svg> <svg class="st-leaf is-f" viewBox="0 0 80 60" aria-hidden="true">
+    <defs>
+      <linearGradient id="st-leaf-is-f" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8fd14f" />
+        <stop offset="1" stop-color="#2f8a1f" />
+      </linearGradient>
+    </defs>
+    <path d="M4 52C10 22 34 4 76 6 70 40 44 58 4 52Z" fill="url(#st-leaf-is-f)" />
+    <path
+      d="M6 50C26 38 44 26 70 10"
+      stroke="#c9f09a"
+      stroke-width="1.6"
+      fill="none"
+      stroke-linecap="round"
+      opacity="0.7"
+    />
+  </svg>
+                <img
+                          class="st-decor is-a"
+                          src="/eumasom-samples/designs/stack/reference/hero.webp"
+                          alt=""
+                          loading="lazy"
+                        />
+                        <img
+                          class="st-decor is-b"
+                          src="/eumasom-samples/designs/stack/reference/hero.webp"
+                          alt=""
+                          loading="lazy"
+                        />
+                <form class="st-form" data-preview-form>
+                  <label
+                    ><span class="st-visually-hidden">Full name</span
+                    ><input type="text" placeholder="Full name:" autocomplete="name" required
+                  /></label>
+                  <label
+                    ><span class="st-visually-hidden">Email address</span
+                    ><input type="email" placeholder="Email address:" autocomplete="email"
+                  /></label>
+                  <label
+                    ><span class="st-visually-hidden">Phone number</span
+                    ><input
+                      type="tel"
+                      placeholder="Phone number:"
+                      autocomplete="tel"
+                      inputmode="tel"
+                      required
+                  /></label>
+                  <label class="st-select"
+                    ><span class="st-visually-hidden">Guests</span
+                    ><select required>
+                      <option value="">Guests:</option>
+                      <option>1 person</option>
+                      <option>2 people</option>
+                      <option>3 to 4 people</option>
+                      <option>5 or more</option>
+                    </select></label
+                  >
+                  <label
+                    ><span class="st-visually-hidden">Date</span><input type="date" required
+                  /></label>
+                  <label
+                    ><span class="st-visually-hidden">Time</span><input type="time" required
+                  /></label>
+                  <button class="st-button is-cream is-wide" type="submit">Get your burger</button>
+                  <p class="kit-sent" data-sent role="status">Thank you. We will confirm your table shortly.</p>
+                </form>
+              </div>
+            </div>
+          </div>
+          <svg
+    class="st-edge is-bottom"
+    viewBox="0 0 1440 120"
+    preserveAspectRatio="none"
+    aria-hidden="true"
+  >
+    <path
+      d="M0 120V96C0 70 18 54 60 52l260-6c30-1 42-10 54-24C394 6 418 0 470 0h500c52 0 76 6 96 22 12 14 24 23 54 24l260 6c42 2 60 18 60 44v24Z"
+    />
+  </svg>
+        </section>
+      </main>
+
+      <footer class="st-foot">
+        <div class="st-wrap">
+          <div class="st-foot-intro">
+            <p class="st-logo">Bunstack</p>
+            <p>Serving freshly grilled, handcrafted burgers made with premium ingredients and bold flavours. Your go-to spot for juicy burgers, crispy fries and great vibes every day.</p>
+          </div>
+          <div class="st-foot-grid">
+            <nav aria-label="Quick links">
+              <h3>Quick links</h3>
+              <a href="#all-products">Menu</a><a href="#signature">Burgers</a><a href="#why">Why us</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+            </nav>
+            <nav aria-label="Follow us">
+                    <h3>Follow us</h3>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener"
+                          >Instagram</a
+                        ><a href="https://www.facebook.com/" target="_blank" rel="noopener"
+                          >Facebook</a
+                        ><a href="https://www.tiktok.com/" target="_blank" rel="noopener"
+                          >TikTok</a
+                        >
+                  </nav>
+            <div>
+              <h3>Contact us</h3>
+              <p>12 Admiralty Way, Lekki, Lagos</p><p>+234 801 234 5678</p><p>hello@bunstack.com</p>
+              <a href="#contact">Chat with us</a>
+            </div>
+            <div class="st-hours">
+                    <h3>Opening hours</h3>
+                    <p><strong>Monday – Friday</strong>10:00 AM – 10:00 PM</p><p><strong>Saturday – Sunday</strong>11:00 AM – 11:00 PM</p>
+                  </div>
+          </div>
+        </div>
+        <div class="st-foot-base">
+          <svg class="st-cloud is-foot" viewBox="0 0 1440 300" aria-hidden="true">
+    <ellipse cx="720" cy="150" rx="760" ry="72" />
+    <rect x="356" y="0" width="728" height="300" rx="150" />
+  </svg>
+          <p>© 2026 Bunstack. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+    <dialog class="shop-viewer" data-viewer aria-label="Product photo">
+    <button class="shop-viewer-close" type="button" data-viewer-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button
+      class="shop-viewer-step is-prev"
+      type="button"
+      data-viewer-step="-1"
+      aria-label="Previous piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+    </button>
+    <figure>
+      <img src="" alt="" data-viewer-photo />
+      <figcaption>
+        <span><strong data-viewer-name></strong><em data-viewer-price></em></span>
+        <button class="shop-viewer-add viewer-add" type="button" data-viewer-add>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span data-viewer-add-label>Add to bag</span>
+  </button>
+      </figcaption>
+    </figure>
+    <button
+      class="shop-viewer-step is-next"
+      type="button"
+      data-viewer-step="1"
+      aria-label="Next piece"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+    </button>
+  </dialog> <dialog
+    class="catalog"
+    id="all-products"
+    data-catalog
+    aria-labelledby="catalog-title"
+  >
+    <header class="catalog-bar">
+      <button class="catalog-back" type="button" data-catalog-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg><span>Back to shop</span>
+      </button>
+      <p class="catalog-shop">Bunstack</p>
+      <button class="catalog-bag" type="button" data-cart-open aria-label="Bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span data-cart-count>0</span>
+      </button>
+    </header>
+
+    <div class="catalog-body">
+      <div class="catalog-head">
+        <div>
+          <h2 id="catalog-title">All products</h2>
+          <p>6 pieces. Tap a photo to see it in full.</p>
+        </div>
+        <div class="catalog-sort" role="group" aria-label="Sort products">
+          <button type="button" data-catalog-sort="featured" aria-pressed="true">Featured</button>
+          <button type="button" data-catalog-sort="low" aria-pressed="false">Lowest price</button>
+          <button type="button" data-catalog-sort="high" aria-pressed="false">Highest price</button>
+        </div>
+      </div>
+
+      <ul class="catalog-grid" data-catalog-grid>
+        <li
+              data-order="0"
+              data-price="14"
+              style="--i: 0"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="0"
+                  aria-label="See Cheese Lava Beast in full"
+                >
+                  <img src="/eumasom-samples/designs/stack/reference/b1.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="0"
+                  aria-label="Add Cheese Lava Beast to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Cheese Lava Beast</h3>
+              <p>$14.00</p>
+            </li><li
+              data-order="1"
+              data-price="16"
+              style="--i: 1"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="1"
+                  aria-label="See Ultimate Drip Stack in full"
+                >
+                  <img src="/eumasom-samples/designs/stack/reference/b2.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="1"
+                  aria-label="Add Ultimate Drip Stack to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Ultimate Drip Stack</h3>
+              <p>$16.00</p>
+            </li><li
+              data-order="2"
+              data-price="15"
+              style="--i: 2"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="2"
+                  aria-label="See Smoky Black Bun in full"
+                >
+                  <img src="/eumasom-samples/designs/stack/reference/b3.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="2"
+                  aria-label="Add Smoky Black Bun to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Smoky Black Bun</h3>
+              <p>$15.00</p>
+            </li><li
+              data-order="3"
+              data-price="5"
+              style="--i: 3"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="3"
+                  aria-label="See Fries &amp; Sides in full"
+                >
+                  <img src="/eumasom-samples/designs/stack/reference/m1.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="3"
+                  aria-label="Add Fries &amp; Sides to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Fries &amp; Sides</h3>
+              <p>$5.00</p>
+            </li><li
+              data-order="4"
+              data-price="11"
+              style="--i: 4"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="4"
+                  aria-label="See Burger in full"
+                >
+                  <img src="/eumasom-samples/designs/stack/reference/m2.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="4"
+                  aria-label="Add Burger to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Burger</h3>
+              <p>$11.00</p>
+            </li><li
+              data-order="5"
+              data-price="3"
+              style="--i: 5"
+            >
+              <div class="catalog-photo">
+                <button
+                  class="catalog-view"
+                  type="button"
+                  data-view="5"
+                  aria-label="See Drink in full"
+                >
+                  <img src="/eumasom-samples/designs/stack/reference/m3.webp" alt="" loading="lazy" />
+                </button>
+                <button
+                  class="catalog-add"
+                  type="button"
+                  data-add="5"
+                  aria-label="Add Drink to bag"
+                >
+                  <span class="catalog-plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span
+                  ><span class="catalog-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+                </button>
+              </div>
+              <h3>Drink</h3>
+              <p>$3.00</p>
+            </li>
+      </ul>
+    </div>
+
+    <p class="catalog-toast" data-catalog-toast role="status" aria-live="polite">
+      <span data-catalog-toast-text>Added to your bag</span>
+      <button type="button" data-cart-open>View bag</button>
+    </p>
+  </dialog>
+    <dialog class="shop-checkout" data-checkout aria-labelledby="checkout-title">
+    <div class="shop-checkout-head">
+      <h2 id="checkout-title" data-checkout-title>Your bag</h2>
+      <button type="button" data-checkout-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <div class="shop-checkout-body">
+      <section data-stage="1">
+        <ul class="plain shop-bag" data-bag></ul>
+      </section>
+      <section data-stage="2" hidden>
+        <p class="shop-hint">This is a preview. Nothing you type here is sent anywhere.</p>
+        <label>Full name<input type="text" autocomplete="off" value="Chiamaka Obi" /></label>
+        <label>Phone number<input type="tel" autocomplete="off" value="0803 000 0000" /></label>
+        <label
+          >Delivery address<input type="text" autocomplete="off" value="14 Admiralty Way, Lekki"
+        /></label>
+      </section>
+      <section data-stage="3" hidden>
+        <div class="shop-pay-options">
+          <button type="button" aria-pressed="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/></svg> Card<small>Verve, Visa, Mastercard</small>
+          </button>
+          <button type="button" aria-pressed="false">
+            Bank transfer<small>Confirmed automatically</small>
+          </button>
+        </div>
+        <div class="shop-card-form" aria-hidden="true">
+          <span>Card number</span><strong>5399 •••• •••• 2041</strong> <span>Expiry</span
+          ><strong>08/28</strong>
+        </div>
+        <p class="shop-hint">Preview only: no payment is taken.</p>
+      </section>
+      <section data-stage="4" hidden>
+        <div class="shop-done">
+          <span class="shop-done-tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+          <h3>Payment confirmed</h3>
+          <p data-order-ref></p>
+          <p class="shop-hint">
+            Confirmed by the bank, not a screenshot. Your receipt is on its way.
+          </p>
+        </div>
+      </section>
+      <dl class="shop-totals" data-totals></dl>
+    </div>
+    <div class="shop-checkout-foot">
+      <button class="shop-button" type="button" data-checkout-next data-testid="checkout-next">
+        Checkout
+      </button>
+    </div>
+  </dialog>
+    <script type="application/json" id="shop-data">
+      {"name":"Bunstack","seed":"Bunstack","delivery":4,"currency":"USD","items":[{"name":"Cheese Lava Beast","price":14,"example":false,"photo":"/eumasom-samples/designs/stack/reference/b1.webp"},{"name":"Ultimate Drip Stack","price":16,"example":false,"photo":"/eumasom-samples/designs/stack/reference/b2.webp"},{"name":"Smoky Black Bun","price":15,"example":false,"photo":"/eumasom-samples/designs/stack/reference/b3.webp"},{"name":"Fries \u0026 Sides","price":5,"example":false,"photo":"/eumasom-samples/designs/stack/reference/m1.webp"},{"name":"Burger","price":11,"example":false,"photo":"/eumasom-samples/designs/stack/reference/m2.webp"},{"name":"Drink","price":3,"example":false,"photo":"/eumasom-samples/designs/stack/reference/m3.webp"}]}
+    </script>
+      </body>
+    </html>
